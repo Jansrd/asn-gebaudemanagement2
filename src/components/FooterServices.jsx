@@ -1,14 +1,10 @@
 import { Link } from "react-router-dom";
 
-const FooterServices = ({ title, onScroll }) => {
+const FooterServices = ({ title }) => {
   return (
-    <div className="footer-services">
-      <li>
-        <Link to="/dienstleistungen" onClick={onScroll}>
-          {title}
-        </Link>
-      </li>
-    </div>
+    <li>
+      <Link to="/dienstleistungen">{title}</Link>
+    </li>
   );
 };
 

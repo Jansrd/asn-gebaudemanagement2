@@ -12,6 +12,11 @@ User-visible changes to asn-ulm.de and why they were made. Newest first.
   URL (e.g. `/%zz`) showed a blank page. Both now render correctly.
 
 ### Changed
+- Service texts: fixed the typos "dafÜr", "hartnackige" and "Baureiningung".
+- Footer: the copyright year is now the current year instead of a fixed 2024.
+- Internal cleanup with no visible change: one scroll-to-top on page change instead of six copies,
+  the header's scroll listener is removed when it unmounts, the two social-icon components are one,
+  and the footer service list is valid HTML.
 - Home page map: the embedded Google Maps map is replaced by a map image (OpenStreetMap) with a
   "Route in Google Maps öffnen" link. Visitors' browsers no longer contact Google just by opening the
   page; Google Maps opens only when they click. (Privacy: the embed sent every visitor's IP address

@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import asn_logo from "../../assets/images/asn_logo.png";
 import Navigation from "./Navigation";
 import { GiHamburgerMenu } from "react-icons/gi";
@@ -10,26 +10,24 @@ export default function HeaderBottom() {
   const [logoVisibility, setLogoVisibility] = useState("visible");
   const [clicked, setClicked] = useState(false);
 
-  function onScroll() {
-    if (window.scrollY > 0) {
-      setHeaderHeight(true);
-      setLogoVisibility("hidden");
-    } else {
-      setHeaderHeight(false);
-      setLogoVisibility("visible");
+  useEffect(() => {
+    function onScroll() {
+      if (window.scrollY > 0) {
+        setHeaderHeight(true);
+        setLogoVisibility("hidden");
+      } else {
+        setHeaderHeight(false);
+        setLogoVisibility("visible");
+      }
     }
-  }
 
-  window.addEventListener("scroll", onScroll);
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   function handleClick() {
     setClicked(!clicked);
   }
-
-  const scrollUp = () => {
-    window.scrollTo(0, 0);
-    setClicked(!clicked);
-  };
 
   return (
     <div className="header-bottom" id="header-bottom">
@@ -48,7 +46,7 @@ export default function HeaderBottom() {
           style={{ visibility: logoVisibility }}
         />
         <Navigation />
-        {clicked ? <MobileMenu onScrollUp={scrollUp} /> : null}
+        {clicked ? <MobileMenu onNavigate={handleClick} /> : null}
 
         {!clicked ? (
           <GiHamburgerMenu

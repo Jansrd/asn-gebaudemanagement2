@@ -69,3 +69,14 @@ In the browser at `/datenschutzerklärung`, desktop and phone width:
 - [ ] The headings under "Ergänzende Hinweise" look right; "Stand: Dezember 2026" is at the end.
 - [ ] Links are green, open in a new tab, and don't overflow on a phone.
 - [ ] The page opens from the footer link and from the contact form's privacy link.
+
+## Cleanup batch (branch fix/cleanup)
+- [ ] Scrolled down, click a header link, a footer link and a service card, including one that
+      points to the page you're on: each ends at the top of the page.
+- [ ] Scroll, go to another page, press Back: the browser behaves as before (no forced jump to top).
+- [ ] Mobile menu: tap another page, then the current one; the menu closes and the page is at the top.
+- [ ] Header still shrinks and hides the logo when scrolling, and restores at the top.
+- [ ] The arrow button on the home page still scrolls smoothly to the services.
+- [ ] Social icons in header, footer and mobile menu are the same size as before.
+- [ ] Footer service list has the same spacing; the footer shows the current year.
+- [ ] Service texts read "dafür", "hartnäckige", "Baureinigung".
