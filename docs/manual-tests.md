@@ -80,3 +80,11 @@ In the browser at `/datenschutzerklärung`, desktop and phone width:
 - [ ] Social icons in header, footer and mobile menu are the same size as before.
 - [ ] Footer service list has the same spacing; the footer shows the current year.
 - [ ] Service texts read "dafür", "hartnäckige", "Baureinigung".
+
+## Wording and company.js (branch fix/wording)
+- [ ] Header at phone, tablet and desktop width: "Kontaktieren Sie uns: +49 …" doesn't wrap badly.
+- [ ] Footer: both buttons fit; "Senden bei Ulm" opens the map, the other goes to /kontakt.
+- [ ] Home and Kontakt: the heading "Kontaktieren Sie uns" fits on a narrow phone.
+- [ ] WhatsApp icon opens a chat with +49 17684560147.
+- [ ] With the test EmailJS IDs only: a forced send failure (offline) shows the phone number and email.
+- [ ] Phone number and email are unchanged on Kontakt, Impressum and Datenschutzerklärung.

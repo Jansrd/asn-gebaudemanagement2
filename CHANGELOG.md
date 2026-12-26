@@ -12,6 +12,11 @@ User-visible changes to asn-ulm.de and why they were made. Newest first.
   URL (e.g. `/%zz`) showed a blank page. Both now render correctly.
 
 ### Changed
+- Wording: consistent "Sie" ("Kontaktieren Sie uns"), "ASN Gebäudemanagement" without hyphen,
+  "E-Mail-Adresse", "qualitativ hochwertige", missing commas, "Ulm und darüber hinaus", and the
+  footer button now reads "Senden bei Ulm" (was "Ulm, Germany"; the business is in Senden).
+- Phone number, email and the shared about text now live in one place (`src/company.js`), so a
+  change is made once instead of in up to seven files.
 - Service texts: fixed the typos "dafÜr", "hartnackige" and "Baureiningung".
 - Footer: the copyright year is now the current year instead of a fixed 2024.
 - Internal cleanup with no visible change: one scroll-to-top on page change instead of six copies,
