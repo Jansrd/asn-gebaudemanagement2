@@ -79,6 +79,8 @@ In the browser at `/datenschutzerklärung`, desktop and phone width:
 - [x] Long headings (sections 9, 11, 13, 15) wrap acceptably (`word-break: break-all` may split words).
       Done 2026-12-26 (375px and desktop).
 - [ ] Address block, bullet lists and the "a) …" definition lines are spaced sensibly.
+      2026-12-26: definitions (section 1) and rights (section 6) fine; no bullet lists on the page.
+      Open: address block, plus a mid-word split in heading 3 and wide word gaps at 375px (fix/privacy-layout).
 - [ ] The headings under "Ergänzende Hinweise" look right; "Stand: Dezember 2026" is at the end.
 - [ ] Links are green, open in a new tab, and don't overflow on a phone.
 - [ ] The page opens from the footer link and from the contact form's privacy link.
