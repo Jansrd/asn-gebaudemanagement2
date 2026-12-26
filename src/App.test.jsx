@@ -38,9 +38,12 @@ test("link clicks scroll to the top, also to the current page", () => {
 });
 
 test("footer shows the current year", () => {
-  renderAt("/kontakt");
-  const year = new Date().getFullYear();
-  expect(
-    screen.getByText(`©Copyright ${year} ASN Gebäudemanagement.`)
-  ).toBeTruthy();
+  vi.useFakeTimers({ toFake: ["Date"] });
+  vi.setSystemTime(new Date("2031-06-01"));
+  try {
+    renderAt("/kontakt");
+    expect(screen.getByText("© 2031 ASN Gebäudemanagement.")).toBeTruthy();
+  } finally {
+    vi.useRealTimers();
+  }
 });
