@@ -98,8 +98,9 @@ In the browser at `/datenschutzerklärung`, desktop and phone width:
 - [x] Header still shrinks and hides the logo when scrolling, and restores at the top. Done 2026-12-26 (see Vite section).
 - [x] The arrow button on the home page still scrolls smoothly to the services. Done 2026-12-26.
 - [ ] Social icons in header, footer and mobile menu are the same size as before.
-- [ ] Footer service list has the same spacing; the footer shows the current year.
-      Year checked 2026-12-26 (headless: "©Copyright 2026"); spacing still to look at.
+      2026-12-26: header and footer same as live; mobile menu still to check.
+- [x] Footer service list has the same spacing; the footer shows the current year.
+      Done 2026-12-26 (spacing as live; year 2026).
 - [x] Service texts read "dafür", "hartnäckige", "Baureinigung". Done 2026-12-26 (headless: old typos gone).
 
 ## Wording and company.js (branch fix/wording)
