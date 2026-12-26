@@ -47,8 +47,8 @@ The form is at the bottom of the home page (`/`); the Kontakt page has none, and
       and "Route in Google Maps öffnen" is readable. Done 2026-12-26.
 - [x] At the same widths, "© OpenStreetMap contributors" is fully visible, not hidden under the
       form, and no half-cropped second credit from the image itself shows next to it. Done 2026-12-26.
-- [ ] Clicking the map or label opens Google Maps (the business's place page) in a new tab; the
-      credit opens the OpenStreetMap copyright page.
+- [x] Clicking the map or label opens Google Maps (the business's place page) in a new tab; the
+      credit opens the OpenStreetMap copyright page. Done 2026-12-26.
 - [ ] Tabbing to the map shows a visible focus outline.
 - [x] Dev tools → Network, reload the home page: no request to google.com or openstreetmap.org.
       Done 2026-12-26 (headless browser, page scrolled to the end: only localhost requests).
