@@ -1,4 +1,3 @@
-import React from "react";
 import "../assets/styles/footer.css";
 import FooterTop from "./Footer/FooterTop";
 import FooterBottom from "./Footer/FooterBottom";

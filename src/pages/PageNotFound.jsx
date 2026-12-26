@@ -1,4 +1,3 @@
-import React from "react";
 import "../assets/styles/page-not-found.css";
 import { Link } from "react-router-dom";
 

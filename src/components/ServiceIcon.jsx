@@ -1,4 +1,3 @@
-import React from "react";
 import "../assets/styles/service-icon.css";
 
 const ServiceIcon = ({
