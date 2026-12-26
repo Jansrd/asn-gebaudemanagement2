@@ -2,6 +2,8 @@ import { useRef, useState } from "react";
 import Title from "../../components/Title";
 import emailjs from "@emailjs/browser";
 import { Link } from "react-router-dom";
+import { MdLocationOn } from "react-icons/md";
+import map from "../../assets/images/map-eckstrasse.webp";
 
 export default function HomeContact() {
   const form = useRef();
@@ -57,18 +59,27 @@ export default function HomeContact() {
         />
       </div>
       <div className="home-contact-middle" id="home-contact-middle">
-        <iframe
-          title="maps"
-          width="100%"
-          height="550"
-          frameBorder="0"
-          scrolling="no"
-          marginHeight="0"
-          marginWidth="0"
-          src="https://maps.google.com/maps?width=720&amp;height=600&amp;hl=en&amp;q=Eckstra%C3%9Fe%207%2089250%20Senden+(ASN%20Geb%C3%A4udemanagement)&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"
+        <a
+          className="map-link"
+          href="https://www.google.com/maps/place/Eckstra%C3%9Fe+7,+89250+Senden,+Germany/@48.3273409,10.0266518,17z/data=!3m1!4b1!4m6!3m5!1s0x479960f39c166e1b:0xb005c6235cb46f6a!8m2!3d48.3273374!4d10.0292267!16s%2Fg%2F11c24t_m6z?entry=ttu"
+          target="_blank"
+          rel="noreferrer"
         >
-          <a href="https://www.gps.ie/">gps tracker sport</a>
-        </iframe>
+          <img
+            src={map}
+            alt="Karte: ASN Gebäudemanagement, Eckstraße 7, 89250 Senden"
+          />
+          <MdLocationOn className="map-pin" aria-hidden="true" />
+          <span className="map-label">Route in Google Maps öffnen</span>
+        </a>
+        <a
+          className="map-credit"
+          href="https://www.openstreetmap.org/copyright"
+          target="_blank"
+          rel="noreferrer"
+        >
+          © OpenStreetMap contributors
+        </a>
       </div>
       <div className="home-contact-bottom" id="home-contact-bottom">
         <form className="form" ref={form} onSubmit={sendEmail}>
