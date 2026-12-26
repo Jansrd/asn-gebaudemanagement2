@@ -84,7 +84,8 @@ In the browser at `/datenschutzerklärung`, desktop and phone width:
 - [x] The headings under "Ergänzende Hinweise" look right; "Stand: Dezember 2026" is at the end. Done 2026-12-26.
 - [x] Links are green, open in a new tab, and don't overflow on a phone. Done 2026-12-26
       (long URLs break mid-line, e.g. "htt" / "ps://…", but nothing overflows).
-- [ ] The page opens from the footer link and from the contact form's privacy link.
+- [x] The page opens from the footer link and from the contact form's privacy link. Done 2026-12-26
+      (footer: at the top; form link: new tab, so the form entries stay).
 
 ## Cleanup batch (branch fix/cleanup)
 - [ ] Scrolled down, click a header link, a footer link and a service card, including one that
