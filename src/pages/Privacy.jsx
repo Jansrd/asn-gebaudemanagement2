@@ -1,4 +1,3 @@
-import React from "react";
 import "../assets/styles/privacy.css";
 import Title from "../components/Title";
 

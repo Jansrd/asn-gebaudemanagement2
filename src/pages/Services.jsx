@@ -1,4 +1,3 @@
-import React from "react";
 import "../assets/styles/services.css";
 import Title from "../components/Title";
 import { services } from "../services";

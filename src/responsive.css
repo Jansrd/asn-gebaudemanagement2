@@ -219,7 +219,7 @@
   /* .home-content-start-left img {
     display: none;
   } */
-  #home-content-start-left h2:after {
+  #home-content-start-left p:after {
     content: "Ihr Partner rund um Gebäude und Garten!";
   }
   #home-content-start-right {
@@ -378,7 +378,7 @@
 
   /*home-page*/
 
-  #home-content-start-left h2:after {
+  #home-content-start-left p:after {
     font-size: 20px;
     content: "Ihr Partner rund um Gebäude und Garten!";
   }
@@ -581,7 +581,7 @@
 
   /*home-page*/
 
-  #home-content-start-left h2:after {
+  #home-content-start-left p:after {
     font-size: 18px;
     content: "Ihr Partner rund um Gebäude und Garten!";
   }
@@ -847,7 +847,7 @@
 
   /*home-page*/
 
-  #home-content-start-left h2:after {
+  #home-content-start-left p:after {
     font-size: 16px;
     content: "Ihr Partner rund um Gebäude und Garten.";
   }

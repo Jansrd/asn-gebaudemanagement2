@@ -1,4 +1,3 @@
-import React from "react";
 import "../assets/styles/contact.css";
 import Title from "../components/Title";
 import ServiceIcon from "../components/ServiceIcon";

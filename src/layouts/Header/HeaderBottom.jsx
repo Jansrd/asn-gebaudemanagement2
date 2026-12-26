@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import asn_logo from "../../assets/images/asn_logo.png";
 import Navigation from "./Navigation";
 import { GiHamburgerMenu } from "react-icons/gi";
@@ -13,10 +13,10 @@ export default function HeaderBottom() {
   function onScroll() {
     if (window.scrollY > 0) {
       setHeaderHeight(true);
-      setLogoVisibility((logoVisibility) => (logoVisibility = "hidden"));
+      setLogoVisibility("hidden");
     } else {
       setHeaderHeight(false);
-      setLogoVisibility((logoVisibility) => (logoVisibility = "visible"));
+      setLogoVisibility("visible");
     }
   }
 

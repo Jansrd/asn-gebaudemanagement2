@@ -1,4 +1,3 @@
-import React from "react";
 import "../assets/styles/home.css";
 import HomeStart from "./HomePageComponents/HomeStart";
 import HomeService from "./HomePageComponents/HomeServices";
