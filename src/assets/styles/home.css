@@ -264,7 +264,6 @@
   padding-left: 10px;
   border: none;
   border-bottom: 1px solid rgb(10, 135, 31);
-  text-transform: uppercase;
 }
 
 .form-middle textarea::placeholder {
