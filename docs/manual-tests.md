@@ -90,5 +90,5 @@ In the browser at `/datenschutzerklärung`, desktop and phone width:
 - [ ] Phone number and email are unchanged on Kontakt, Impressum and Datenschutzerklärung.
 - [ ] Footer reads "Folgen Sie uns:" next to the social icons; About page icon reads
       "Zufriedenheit garantiert".
-- [ ] Header hours "… 17:00 Uhr …" stay on one line at desktop and around 1025–1320px, and still
+- [ ] Header hours "… 17:00 Uhr · Sonntag GESCHLOSSEN" stay on one line at desktop and around 1025–1320px, and still
       fit the top bar at 320–390px.
