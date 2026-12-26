@@ -149,13 +149,26 @@ bun run build
 
 Output will be in the `build/` directory. Preview it with `bun run preview`.
 
-### Linting
+### Linting and tests
 
 ```bash
 bun run lint
+bun run test
 ```
 
-There are no automated tests yet.
+### Testing the contact form locally
+
+To send test messages to your own inbox instead of the business inbox, create a free EmailJS
+account with a template that uses `{{user_name}}`, `{{user_email}}` and `{{message}}`, and put its
+IDs in `.env.development.local` (gitignored, used only by the dev server):
+
+```env
+VITE_EMAILJS_SERVICE_ID=service_xxx
+VITE_EMAILJS_TEMPLATE_ID=template_xxx
+VITE_EMAILJS_PUBLIC_KEY=xxxx
+```
+
+Restart `bun run start` after changing it.
 
 ## Project Structure
 

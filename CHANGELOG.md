@@ -4,6 +4,13 @@ User-visible changes to asn-ulm.de and why they were made. Newest first.
 
 ## Unreleased
 
+### Fixed
+- Contact form: the "Nachricht wurde gesendet" message now appears only after the message was
+  actually sent. If sending fails, visitors see an error with the phone number and email address,
+  and their text stays in the form. Before, failures were silent and inquiries could be lost.
+- Pages opened with a trailing slash (e.g. `/kontakt/`) showed no header or footer, and a malformed
+  URL (e.g. `/%zz`) showed a blank page. Both now render correctly.
+
 ### Changed
 - The site is now built with Vite 8 instead of Create React App, which is no longer maintained.
   Pages and URLs are unchanged. Very old browsers (Safari before 16.4, Chrome before 111) are no

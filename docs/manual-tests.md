@@ -14,6 +14,20 @@ before any deploy. Tick items off when they pass; remove them once released.
 - [ ] Footer service links open Dienstleistungen at the top. Behaviour change to confirm: clicking
       the empty space beside a link no longer scrolls up.
 - [ ] Impressum, browser-settings paragraph: the `>` characters display normally.
-- [ ] Contact form sends through the real EmailJS service (use the test recipient once set up).
 - [ ] Full Docker image builds and runs (`docker build -f Dockerfile.caddy .`); through Caddy,
       direct loads of `/kontakt` and `/über-uns` work.
+
+## Contact form and routes (branch fix/contact-form-and-routes)
+Never send test mail to the business inbox: set up `.env.development.local` first (see README).
+- [ ] With `.env.development.local` set and the dev server restarted, send the form: the mail
+      arrives at your test address, and the success alert appears only after sending.
+- [ ] Without the checkbox ticked: the "Akzeptieren Sie…" alert, nothing sent.
+- [ ] Offline (browser dev tools, network "Offline"), send: the failure alert with phone and email
+      appears, and the text and checkbox stay.
+- [ ] `/kontakt/` in a browser shows header and footer.
+- [ ] `/%zz` shows the 404 page without header and footer, on the dev server and through Caddy in
+      the Docker image (Caddy may answer that URL itself).
+- [ ] Home page looks as before.
+- [ ] With throttled network (dev tools, "Slow 3G"), double-click "Absenden": exactly one mail
+      arrives; the button does nothing while sending (it has no disabled style, so it looks the
+      same) and works again after the success or error message.
