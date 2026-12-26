@@ -2,7 +2,7 @@ import {
   BrowserRouter as Router,
   Routes,
   Route,
-  useLocation,
+  Outlet,
 } from "react-router-dom";
 
 import "./App.css";
@@ -17,38 +17,30 @@ import Services from "./pages/Services";
 import Contact from "./pages/Contact";
 import PageNotFound from "./pages/PageNotFound";
 
-function App() {
-  const location = useLocation();
-
-  // List of valid paths
-  const validPaths = [
-    "/",
-    "/über-uns",
-    "/dienstleistungen",
-    "/kontakt",
-    "/impressum",
-    "/datenschutzerklärung",
-  ];
-
-  // Check if the current path is one of the valid paths
-  const isNotFoundPage = !validPaths.includes(
-    decodeURIComponent(location.pathname)
-  );
-
+function Layout() {
   return (
     <>
-      {!isNotFoundPage && <Header />}
-      <Routes>
+      <Header />
+      <Outlet />
+      <Footer />
+    </>
+  );
+}
+
+// Named export for the routing test, which supplies its own router.
+export function App() {
+  return (
+    <Routes>
+      <Route element={<Layout />}>
         <Route path="/" element={<Home />} />
         <Route path="/über-uns" element={<About />} />
         <Route path="/dienstleistungen" element={<Services />} />
         <Route path="/kontakt" element={<Contact />} />
         <Route path="/impressum" element={<Imprint />} />
         <Route path="/datenschutzerklärung" element={<Privacy />} />
-        <Route path="*" element={<PageNotFound />} />
-      </Routes>
-      {!isNotFoundPage && <Footer />}
-    </>
+      </Route>
+      <Route path="*" element={<PageNotFound />} />
+    </Routes>
   );
 }
 
