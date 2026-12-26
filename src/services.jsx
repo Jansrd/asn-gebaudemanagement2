@@ -13,18 +13,18 @@ export const services = [
     id: 1,
     icon: <LiaBroomSolid />,
     title: "Unterhaltsreinigung",
-    text: "Ob Privatobjekt oder Gewerbe unsere Unterhaltsreinigung sorgt dafÜr, dass die Innenflächen immer sauber sind.",
+    text: "Ob Privatobjekt oder Gewerbe unsere Unterhaltsreinigung sorgt dafür, dass die Innenflächen immer sauber sind.",
   },
   {
     id: 2,
     icon: <MdOutlineCleaningServices />,
     title: "Grundreinigung",
-    text: "Die Grundreinigung beginnt am Ende der allgemeinen Unterhaltsreinigung. Hier entfernen wir hartnackige Verschmutzungen und erneuern den Aushärtefilm für Ihre Bodenbeläge.",
+    text: "Die Grundreinigung beginnt am Ende der allgemeinen Unterhaltsreinigung. Hier entfernen wir hartnäckige Verschmutzungen und erneuern den Aushärtefilm für Ihre Bodenbeläge.",
   },
   {
     id: 3,
     icon: <LuConstruction />,
-    title: "Baureiningung",
+    title: "Baureinigung",
     text: "Wir unterstützen Neubauprojekte und Renovierungsarbeiten durch die Reinigung Ihres Objektes.",
   },
   {
