@@ -103,7 +103,8 @@ In the browser at `/datenschutzerklärung`, desktop and phone width:
 - [x] Service texts read "dafür", "hartnäckige", "Baureinigung". Done 2026-12-26 (headless: old typos gone).
 
 ## Wording and company.js (branch fix/wording)
-- [ ] Header at phone, tablet and desktop width: "Kontaktieren Sie uns: +49 …" doesn't wrap badly.
+- [x] Header at phone, tablet and desktop width: "Kontaktieren Sie uns: +49 …" doesn't wrap badly.
+      Done 2026-12-26: one line on desktop; hidden below ~1025px (phones, tablets), same as live since 2024.
 - [ ] Footer: both buttons fit; "Senden bei Ulm" opens the map, the other goes to /kontakt.
 - [ ] Home and Kontakt: the heading "Kontaktieren Sie uns" fits on a narrow phone.
 - [ ] WhatsApp icon opens a chat with +49 17684560147. Link checked 2026-12-26: https://wa.me/4917684560147;
@@ -114,8 +115,8 @@ In the browser at `/datenschutzerklärung`, desktop and phone width:
 - [x] Phone number and email are unchanged on Kontakt, Impressum and Datenschutzerklärung. Done 2026-12-26 (headless).
 - [x] Footer reads "Folgen Sie uns:" next to the social icons; About page icon reads
       "Zufriedenheit garantiert". Done 2026-12-26 (headless).
-- [ ] Header hours "… 17:00 Uhr · Sonntag GESCHLOSSEN" stay on one line at desktop and around 1025–1320px, and still
-      fit the top bar at 320–390px.
+- [x] Header hours "… 17:00 Uhr · Sonntag GESCHLOSSEN" stay on one line at desktop and around 1025–1320px, and still
+      fit the top bar at 320–390px. Done 2026-12-26 (one line at 375, 800, 1100, 1280).
 
 ## Deployment (branch feat/deploy) — after merging, in this order
 - [x] The PR shows the `check` and `image` jobs passing (PR #83 and the push to main, 2026-12-26).
