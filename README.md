@@ -56,7 +56,7 @@ ACME_EMAIL=admin@asn-ulm.de
 ### 2. Build the Container
 
 ```bash
-docker-compose -f docker-compose.caddy.yaml build
+docker build -f Dockerfile.caddy -t ghcr.io/jansrd/asn-gebaudemanagement2:latest .
 ```
 
 This will:
@@ -66,8 +66,16 @@ This will:
 
 ### 3. Run the Container
 
+On the server (published image, with Watchtower):
+
 ```bash
-docker-compose -f docker-compose.caddy.yaml up -d
+docker-compose -f docker-compose.yaml up -d
+```
+
+To run a locally built image, start only `web`, otherwise Watchtower replaces it with the published one:
+
+```bash
+docker-compose -f docker-compose.yaml up -d web
 ```
 
 The container will:
@@ -80,14 +88,14 @@ The container will:
 
 **Check container status:**
 ```bash
-docker-compose -f docker-compose.caddy.yaml ps
+docker-compose -f docker-compose.yaml ps
 ```
 
 Expected: Container shows "Up" and "healthy"
 
 **Check logs:**
 ```bash
-docker-compose -f docker-compose.caddy.yaml logs -f web
+docker-compose -f docker-compose.yaml logs -f web
 ```
 
 Look for: `"certificate obtained successfully"`
@@ -113,18 +121,26 @@ curl -I https://www.asn-ulm.de
 
 **Stop the container:**
 ```bash
-docker-compose -f docker-compose.caddy.yaml down
+docker-compose -f docker-compose.yaml down
 ```
 
 **Stop and remove volumes (certificates, etc.):**
 ```bash
-docker-compose -f docker-compose.caddy.yaml down -v
+docker-compose -f docker-compose.yaml down -v
 ```
 
 **Remove everything including images:**
 ```bash
-docker-compose -f docker-compose.caddy.yaml down -v --rmi all
+docker-compose -f docker-compose.yaml down -v --rmi all
 ```
+
+## Deploying
+
+- Every pull request and push to `main` runs lint, tests, build and a Docker image build in GitHub Actions. Merging does not deploy.
+- To deploy, publish a GitHub release with a semver tag such as `v1.0.0` ("Generate release notes" fills in the notes). This pushes the image to GHCR; prereleases are ignored.
+- Watchtower on the server picks up the new `:latest` within about 5 minutes.
+- To roll back, publish a new release from the previous good commit, or temporarily pin the image in `docker-compose.yaml` to an older version tag.
+- One-time setup: the server must be able to pull the image. Either the owner makes the package public (package settings, "Change visibility"; this cannot be undone) or the server needs a read token.
 
 ## Development
 
@@ -193,7 +209,7 @@ eslint.config.js              # ESLint configuration
 /public                       # Static assets
 Dockerfile.caddy              # Multi-stage Caddy production build
 Caddyfile                     # Caddy server configuration
-docker-compose.caddy.yaml     # Caddy orchestration config
+docker-compose.yaml           # Server: Caddy + Watchtower
 ```
 
 ## Routes
@@ -240,7 +256,7 @@ The `Caddyfile` handles:
 
 **View logs:**
 ```bash
-docker-compose -f docker-compose.caddy.yaml logs -f web
+docker-compose -f docker-compose.yaml logs -f web
 ```
 
 **Check resource usage:**
@@ -250,7 +266,7 @@ docker stats asn-web --no-stream
 
 **View certificate status:**
 ```bash
-docker-compose -f docker-compose.caddy.yaml exec web caddy list-certificates
+docker-compose -f docker-compose.yaml exec web caddy list-certificates
 ```
 
 ## Troubleshooting
@@ -258,21 +274,17 @@ docker-compose -f docker-compose.caddy.yaml exec web caddy list-certificates
 ### Container is unhealthy
 Check logs for errors:
 ```bash
-docker-compose -f docker-compose.caddy.yaml logs web
+docker-compose -f docker-compose.yaml logs web
 ```
 
 ### Certificate not obtaining
 Verify Cloudflare API token:
 ```bash
-docker-compose -f docker-compose.caddy.yaml exec web env | grep CLOUDFLARE
+docker-compose -f docker-compose.yaml exec web env | grep CLOUDFLARE
 ```
 
 ### React Router 404 errors
 Verify Caddyfile has `try_files {path} /index.html` directive.
-
-### More Help
-
-See [MIGRATION_GUIDE.md](./MIGRATION_GUIDE.md) for detailed troubleshooting and migration information.
 
 ## Performance
 
