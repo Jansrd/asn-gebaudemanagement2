@@ -110,8 +110,14 @@ export default function HomeContact() {
                   </p>
                 </Link>
               </div>
-              <button type="submit" className="btn-send" disabled={sending}>
-                Absenden
+              <button
+                type="submit"
+                className="btn-send"
+                disabled={sending}
+                aria-busy={sending}
+                style={sending ? { cursor: "wait" } : undefined}
+              >
+                {sending ? "Wird gesendet…" : "Absenden"}
               </button>
             </div>
           </div>

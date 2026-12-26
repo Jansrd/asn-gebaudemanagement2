@@ -71,11 +71,13 @@ test("reports failure and keeps the form contents", async () => {
   expect(log).toHaveBeenCalledWith(expect.any(String), error);
   expect(current()).toEqual(values);
   expect(checkbox.checked).toBe(true);
+  const button = screen.getByRole("button", { name: "Absenden" });
+  expect(button.disabled).toBe(false);
 });
 
 test("sends only once while a send is pending", async () => {
   const { send } = submitForm();
-  const button = screen.getByRole("button", { name: "Absenden" });
+  const button = screen.getByRole("button", { name: "Wird gesendet…" });
 
   expect(button.disabled).toBe(true);
   fireEvent.click(button);
@@ -84,4 +86,5 @@ test("sends only once while a send is pending", async () => {
 
   send.resolve();
   await waitFor(() => expect(button.disabled).toBe(false));
+  expect(button.textContent).toBe("Absenden");
 });
