@@ -31,7 +31,7 @@ Never send test mail to the business inbox: set up `.env.development.local` firs
 - [ ] With throttled network (dev tools, "Slow 3G"), double-click "Absenden": exactly one mail
       arrives; the button does nothing while sending and works again after the success or
       error message.
-- [ ] Message box shows mixed-case text exactly as typed; the "Nachricht" placeholder looks as before.
-- [ ] While sending (throttle to "Slow 3G"), the button reads "Wird gesendet…" on one line at phone
+- [x] (2026-12-26) Message box shows mixed-case text exactly as typed; the "Nachricht" placeholder looks as before.
+- [x] (2026-12-26) While sending (throttle to "Slow 3G"), the button reads "Wird gesendet…" on one line at phone
       (320–390px) and desktop widths, same size as before, with a wait cursor; afterwards it reads
       "Absenden" again, after both success and failure.
