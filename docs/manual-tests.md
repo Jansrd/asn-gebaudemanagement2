@@ -57,8 +57,9 @@ The form is at the bottom of the home page (`/`); the Kontakt page has none, and
       reasonably sharp on a full-width desktop window.
 
 ## Impressum (branch fix/impressum)
-- [ ] `/impressum` shows exactly: Angaben gemäß § 5 DDG, ASN Gebäudemanagement, Inhaber: Slavisa
+- [x] `/impressum` shows exactly: Angaben gemäß § 5 DDG, ASN Gebäudemanagement, Inhaber: Slavisa
       Radivojac, Eckstraße 7, 89250 Senden, Kontakt, Telefon, E-Mail; umlauts and ß correct.
+      Done 2026-12-26 (page text read with the headless browser).
 - [ ] "Inhaber:" and "Kontakt" bold, email green as before; spacing acceptable (no blank line
       before "Kontakt"; say if one is wanted).
 - [ ] The much shorter page looks right on desktop and phone, footer placement acceptable.
