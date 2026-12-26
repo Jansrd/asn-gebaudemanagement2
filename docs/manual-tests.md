@@ -50,7 +50,8 @@ The form is at the bottom of the home page (`/`); the Kontakt page has none, and
 - [ ] Clicking the map or label opens Google Maps (the business's place page) in a new tab; the
       credit opens the OpenStreetMap copyright page.
 - [ ] Tabbing to the map shows a visible focus outline.
-- [ ] Dev tools → Network, reload the home page: no request to google.com or openstreetmap.org.
+- [x] Dev tools → Network, reload the home page: no request to google.com or openstreetmap.org.
+      Done 2026-12-26 (headless browser, page scrolled to the end: only localhost requests).
 - [ ] On a wide screen the map image looks acceptable (it's enlarged from a 1091px export; if soft,
       export a wider image from openstreetmap.org and replace src/assets/images/map-eckstrasse.webp).
 
