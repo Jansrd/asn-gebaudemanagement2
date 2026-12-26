@@ -8,8 +8,8 @@ before any deploy. Tick items off when they pass; remove them once released.
 - [x] Every route loads with correct layout and images, no console errors: `/`, `/über-uns`,
       `/dienstleistungen`, `/kontakt`, `/impressum`, `/datenschutzerklärung`, and an unknown URL
       (404 page without header/footer). Done 2026-12-26 (Firefox; only extension and dev-server messages).
-- [ ] Home page at phone widths: the tagline "Ihr Partner rund um Gebäude und Garten!" shows under
-      the logo, spacing matches the live site. Desktop looks unchanged.
+- [x] Home page at phone widths: the tagline "Ihr Partner rund um Gebäude und Garten!" shows under
+      the logo, spacing matches the live site. Desktop looks unchanged. Done 2026-12-26 (390 and 320 px).
 - [ ] Scrolling shrinks the header and hides the logo; the mobile menu opens, navigates and closes.
 - [ ] Footer service links open Dienstleistungen at the top. Behaviour change to confirm: clicking
       the empty space beside a link no longer scrolls up.
