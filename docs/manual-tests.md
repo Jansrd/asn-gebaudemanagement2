@@ -52,8 +52,9 @@ The form is at the bottom of the home page (`/`); the Kontakt page has none, and
 - [x] Tabbing to the map shows a visible focus outline. Done 2026-12-26 (Enter opens Google Maps).
 - [x] Dev tools → Network, reload the home page: no request to google.com or openstreetmap.org.
       Done 2026-12-26 (headless browser, page scrolled to the end: only localhost requests).
-- [ ] On a wide screen the map image looks acceptable (it's enlarged from a 1091px export; if soft,
-      export a wider image from openstreetmap.org and replace src/assets/images/map-eckstrasse.webp).
+- [x] On a wide screen the map image looks acceptable (it's enlarged from a 1091px export; if soft,
+      export a wider image from openstreetmap.org and replace src/assets/images/map-eckstrasse.webp). Done 2026-12-26:
+      reasonably sharp on a full-width desktop window.
 
 ## Impressum (branch fix/impressum)
 - [ ] `/impressum` shows exactly: Angaben gemäß § 5 DDG, ASN Gebäudemanagement, Inhaber: Slavisa
