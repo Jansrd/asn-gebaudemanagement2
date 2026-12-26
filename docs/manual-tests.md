@@ -58,7 +58,7 @@ Never send test mail to the business inbox: set up `.env.development.local` firs
 
 ## Privacy policy (branch fix/privacy)
 Before deploying (not testable in code):
-- [ ] EmailJS message history is switched off in the production template (the policy says so).
+- [x] EmailJS message history is switched off in the production template (the policy says so).
 - [ ] DGD source line ("Quelle: DGD Deutsche Gesellschaft für Datenschutz EOOD …", required by the
       licence terms) shows under the generator credit; its two links work.
 - [ ] Merge order: PR #77 (static map) before this one; the policy no longer covers a Google Maps embed.
