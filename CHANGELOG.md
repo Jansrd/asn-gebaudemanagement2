@@ -12,6 +12,8 @@ User-visible changes to asn-ulm.de and why they were made. Newest first.
   URL (e.g. `/%zz`) showed a blank page. Both now render correctly.
 
 ### Changed
+- Footer: "© 2026 ASN Gebäudemanagement." instead of "©Copyright 2026 …" (© already means
+  copyright; the year still updates itself).
 - Security headers (step 1 of 2): a strict Content-Security-Policy now runs in trial mode
   (Report-Only) next to the old permissive one; HSTS is switched on with a short lifetime;
   the referrer policy is explicit, a Permissions-Policy is added, the deprecated XSS header is
