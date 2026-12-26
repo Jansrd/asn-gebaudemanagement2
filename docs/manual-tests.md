@@ -5,111 +5,154 @@ Running list of checks that can only be done by hand. Test the updated `main` lo
 before any deploy. Tick items off when they pass; remove them once released.
 
 ## Vite migration (PR for feat/vite)
-- [ ] Every route loads with correct layout and images, no console errors: `/`, `/über-uns`,
+- [x] Every route loads with correct layout and images, no console errors: `/`, `/über-uns`,
       `/dienstleistungen`, `/kontakt`, `/impressum`, `/datenschutzerklärung`, and an unknown URL
-      (404 page without header/footer).
-- [ ] Home page at phone widths: the tagline "Ihr Partner rund um Gebäude und Garten!" shows under
-      the logo, spacing matches the live site. Desktop looks unchanged.
-- [ ] Scrolling shrinks the header and hides the logo; the mobile menu opens, navigates and closes.
-- [ ] Footer service links open Dienstleistungen at the top. Behaviour change to confirm: clicking
-      the empty space beside a link no longer scrolls up.
-- [ ] Impressum, browser-settings paragraph: the `>` characters display normally.
-- [ ] Full Docker image builds and runs (`docker build -f Dockerfile.caddy .`); through Caddy,
-      direct loads of `/kontakt` and `/über-uns` work.
+      (404 page without header/footer). Done 2026-12-26 (Firefox; only extension and dev-server messages).
+- [x] Home page at phone widths: the tagline "Ihr Partner rund um Gebäude und Garten!" shows under
+      the logo, spacing matches the live site. Desktop looks unchanged. Done 2026-12-26 (390 and 320 px).
+- [x] Scrolling shrinks the header and hides the logo; the mobile menu opens, navigates and closes.
+      Done 2026-12-26. The menu slides in but closes without animation: unchanged since 2024, as live.
+- [x] Footer service links open Dienstleistungen at the top. Behaviour change to confirm: clicking
+      the empty space beside a link no longer scrolls up. Done 2026-12-26 (from Home and Impressum).
+- [x] ~~Impressum, browser-settings paragraph: the `>` characters display normally.~~ No longer applies:
+      the paragraph was removed with the Impressum rewrite (#78).
+- [x] Full Docker image builds and runs (`docker build -f Dockerfile.caddy .`); through Caddy,
+      direct loads of `/kontakt` and `/über-uns` work. Done 2026-12-26: real image, site block on local
+      HTTP, headless browser: both 200 with header, footer, images, security headers, empty console.
 
 ## Contact form and routes (branch fix/contact-form-and-routes)
 Never send test mail to the business inbox: set up `.env.development.local` first (see README).
+The form is at the bottom of the home page (`/`); the Kontakt page has none, and never had.
 - [x] (2026-12-26) With `.env.development.local` set and the dev server restarted, send the form: the mail
       arrives at your test address, and the success alert appears only after sending.
-- [ ] Without the checkbox ticked: the "Akzeptieren Sie…" alert, nothing sent.
+- [x] Without the checkbox ticked: the "Akzeptieren Sie…" alert, nothing sent. Done 2026-12-26
+      (entries stay in the form).
 - [x] Offline (browser dev tools, network "Offline"), send: the failure alert with phone and email
       appears, and the text and checkbox stay.
 - [x] `/kontakt/` in a browser shows header and footer.
 - [x] `/%zz` shows the 404 page without header and footer on the dev server (2026-12-26).
-- [ ] `/%zz` through Caddy in the Docker image (Caddy may answer that URL itself).
-- [ ] Home page looks as before.
-- [ ] With throttled network (dev tools, "Slow 3G"), double-click "Absenden": exactly one mail
+- [x] `/%zz` through Caddy in the Docker image (Caddy may answer that URL itself). Done 2026-12-26:
+      Caddy rejects it before the app with a plain "400 Bad Request"; fine for a malformed URL.
+- [x] Home page looks as before. Done 2026-12-26 (see Vite section: desktop and phone widths).
+- [x] With throttled network (dev tools, "Slow 3G"; Firefox: "GPRS"/"2G"), double-click "Absenden": exactly one mail
       arrives; the button does nothing while sending and works again after the success or
-      error message.
+      error message. Done 2026-12-26 (one mail; button works again once the alert is closed).
 - [x] (2026-12-26) Message box shows mixed-case text exactly as typed; the "Nachricht" placeholder looks as before.
 - [x] (2026-12-26) While sending (throttle to "Slow 3G"), the button reads "Wird gesendet…" on one line at phone
       (320–390px) and desktop widths, same size as before, with a wait cursor; afterwards it reads
       "Absenden" again, after both success and failure.
 
 ## Static map (branch fix/static-map)
-- [ ] At desktop width, about 800px and phone width (about 375px): the pin's tip is on Eckstraße 7
-      and "Route in Google Maps öffnen" is readable.
-- [ ] At the same widths, "© OpenStreetMap contributors" is fully visible, not hidden under the
-      form, and no half-cropped second credit from the image itself shows next to it.
-- [ ] Clicking the map or label opens Google Maps (the business's place page) in a new tab; the
-      credit opens the OpenStreetMap copyright page.
-- [ ] Tabbing to the map shows a visible focus outline.
-- [ ] Dev tools → Network, reload the home page: no request to google.com or openstreetmap.org.
-- [ ] On a wide screen the map image looks acceptable (it's enlarged from a 1091px export; if soft,
-      export a wider image from openstreetmap.org and replace src/assets/images/map-eckstrasse.webp).
+- [x] At desktop width, about 800px and phone width (about 375px): the pin's tip is on Eckstraße 7
+      and "Route in Google Maps öffnen" is readable. Done 2026-12-26.
+- [x] At the same widths, "© OpenStreetMap contributors" is fully visible, not hidden under the
+      form, and no half-cropped second credit from the image itself shows next to it. Done 2026-12-26.
+- [x] Clicking the map or label opens Google Maps (the business's place page) in a new tab; the
+      credit opens the OpenStreetMap copyright page. Done 2026-12-26.
+- [x] Tabbing to the map shows a visible focus outline. Done 2026-12-26 (Enter opens Google Maps).
+- [x] Dev tools → Network, reload the home page: no request to google.com or openstreetmap.org.
+      Done 2026-12-26 (headless browser, page scrolled to the end: only localhost requests).
+- [x] On a wide screen the map image looks acceptable (it's enlarged from a 1091px export; if soft,
+      export a wider image from openstreetmap.org and replace src/assets/images/map-eckstrasse.webp). Done 2026-12-26:
+      reasonably sharp on a full-width desktop window.
 
 ## Impressum (branch fix/impressum)
-- [ ] `/impressum` shows exactly: Angaben gemäß § 5 DDG, ASN Gebäudemanagement, Inhaber: Slavisa
+- [x] `/impressum` shows exactly: Angaben gemäß § 5 DDG, ASN Gebäudemanagement, Inhaber: Slavisa
       Radivojac, Eckstraße 7, 89250 Senden, Kontakt, Telefon, E-Mail; umlauts and ß correct.
-- [ ] "Inhaber:" and "Kontakt" bold, email green as before; spacing acceptable (no blank line
-      before "Kontakt"; say if one is wanted).
-- [ ] The much shorter page looks right on desktop and phone, footer placement acceptable.
+      Done 2026-12-26 (page text read with the headless browser).
+- [x] "Inhaber:" and "Kontakt" bold, email green as before; spacing acceptable (no blank line
+      before "Kontakt"; say if one is wanted). Done 2026-12-26 (desktop and 375px).
+- [x] The much shorter page looks right on desktop and phone, footer placement acceptable. Done 2026-12-26.
 - [ ] Open point for the owner: VAT ID (USt-IdNr.)? If yes, it must be added.
 
 ## Privacy policy (branch fix/privacy)
 Before deploying (not testable in code):
-- [ ] EmailJS message history is switched off in the production template (the policy says so).
-- [ ] DGD source line ("Quelle: DGD Deutsche Gesellschaft für Datenschutz EOOD …", required by the
-      licence terms) shows under the generator credit; its two links work.
-- [ ] Merge order: PR #77 (static map) before this one; the policy no longer covers a Google Maps embed.
+- [x] EmailJS message history is switched off in the production template (the policy says so).
+- [x] DGD source line ("Quelle: DGD Deutsche Gesellschaft für Datenschutz EOOD …", required by the
+      licence terms) shows under the generator credit; its two links work. Done 2026-12-26
+      (headless browser: right after the credit; links https://dg-datenschutz.de/ in a new tab and
+      mailto:info@dg-datenschutz.de).
+- [x] Merge order: PR #77 (static map) before this one; the policy no longer covers a Google Maps embed.
+      Done: #77 merged before #79; Google Maps is mentioned only under "Links zu anderen Websites".
 
 In the browser at `/datenschutzerklärung`, desktop and phone width:
-- [ ] Long headings (sections 9, 11, 13, 15) wrap acceptably (`word-break: break-all` may split words).
+- [x] Long headings (sections 9, 11, 13, 15) wrap acceptably (`word-break: break-all` may split words).
+      Done 2026-12-26 (375px and desktop).
 - [ ] Address block, bullet lists and the "a) …" definition lines are spaced sensibly.
-- [ ] The headings under "Ergänzende Hinweise" look right; "Stand: Dezember 2026" is at the end.
-- [ ] Links are green, open in a new tab, and don't overflow on a phone.
-- [ ] The page opens from the footer link and from the contact form's privacy link.
+      2026-12-26: definitions (section 1) and rights (section 6) fine; no bullet lists on the page.
+      Open: address block, plus a mid-word split in heading 3 and wide word gaps at 375px (fix/privacy-layout).
+- [x] The headings under "Ergänzende Hinweise" look right; "Stand: Dezember 2026" is at the end. Done 2026-12-26.
+- [x] Links are green, open in a new tab, and don't overflow on a phone. Done 2026-12-26
+      (long URLs break mid-line, e.g. "htt" / "ps://…", but nothing overflows; kept as is).
+- [x] The page opens from the footer link and from the contact form's privacy link. Done 2026-12-26
+      (footer: at the top; form link: new tab, so the form entries stay).
 
 ## Cleanup batch (branch fix/cleanup)
-- [ ] Scrolled down, click a header link, a footer link and a service card, including one that
-      points to the page you're on: each ends at the top of the page.
-- [ ] Scroll, go to another page, press Back: the browser behaves as before (no forced jump to top).
-- [ ] Mobile menu: tap another page, then the current one; the menu closes and the page is at the top.
-- [ ] Header still shrinks and hides the logo when scrolling, and restores at the top.
-- [ ] The arrow button on the home page still scrolls smoothly to the services.
-- [ ] Social icons in header, footer and mobile menu are the same size as before.
-- [ ] Footer service list has the same spacing; the footer shows the current year.
-- [ ] Service texts read "dafür", "hartnäckige", "Baureinigung".
+- [x] Scrolled down, click a header link, a footer link and a service card, including one that
+      points to the page you're on: each ends at the top of the page. Done 2026-12-26.
+- [x] Scroll, go to another page, press Back: the browser behaves as before (no forced jump to top).
+      Done 2026-12-26: no forced jump to top (the old site always went to the top). Chromium restores
+      the spot exactly; Firefox lands somewhat lower (its own restore). Accepted; exact restore would
+      need React Router's data router.
+- [x] Mobile menu: tap another page, then the current one; the menu closes and the page is at the top. Done 2026-12-26.
+- [x] Header still shrinks and hides the logo when scrolling, and restores at the top. Done 2026-12-26 (see Vite section).
+- [x] The arrow button on the home page still scrolls smoothly to the services. Done 2026-12-26.
+- [x] Social icons in header, footer and mobile menu are the same size as before. Done 2026-12-26.
+- [x] Footer service list has the same spacing; the footer shows the current year.
+      Done 2026-12-26 (spacing as live; year 2026).
+- [x] Service texts read "dafür", "hartnäckige", "Baureinigung". Done 2026-12-26 (headless: old typos gone).
 
 ## Wording and company.js (branch fix/wording)
-- [ ] Header at phone, tablet and desktop width: "Kontaktieren Sie uns: +49 …" doesn't wrap badly.
-- [ ] Footer: both buttons fit; "Senden bei Ulm" opens the map, the other goes to /kontakt.
-- [ ] Home and Kontakt: the heading "Kontaktieren Sie uns" fits on a narrow phone.
-- [ ] WhatsApp icon opens a chat with +49 17684560147.
-- [ ] With the test EmailJS IDs only: a forced send failure (offline) shows the phone number and email.
-- [ ] Phone number and email are unchanged on Kontakt, Impressum and Datenschutzerklärung.
-- [ ] Footer reads "Folgen Sie uns:" next to the social icons; About page icon reads
-      "Zufriedenheit garantiert".
-- [ ] Header hours "… 17:00 Uhr · Sonntag GESCHLOSSEN" stay on one line at desktop and around 1025–1320px, and still
-      fit the top bar at 320–390px.
+- [x] Header at phone, tablet and desktop width: "Kontaktieren Sie uns: +49 …" doesn't wrap badly.
+      Done 2026-12-26: one line on desktop; hidden below ~1025px (phones, tablets), same as live since 2024.
+- [x] Footer: both buttons fit; "Senden bei Ulm" opens the map, the other goes to /kontakt. Done 2026-12-26.
+- [x] Home and Kontakt: the heading "Kontaktieren Sie uns" fits on a narrow phone. Done 2026-12-26 (320, 375px).
+- [x] WhatsApp icon opens a chat with +49 17684560147. Done 2026-12-26 (link https://wa.me/4917684560147;
+      opens the chat on a phone).
+- [x] With the test EmailJS IDs only: a forced send failure (offline) shows the phone number and email.
+      Done 2026-12-26 (headless, offline: "… Bitte rufen Sie uns an (+49 17684560147) oder schreiben Sie an
+      info@asn-ulm.de."; text and checkbox stay).
+- [x] Phone number and email are unchanged on Kontakt, Impressum and Datenschutzerklärung. Done 2026-12-26 (headless).
+- [x] Footer reads "Folgen Sie uns:" next to the social icons; About page icon reads
+      "Zufriedenheit garantiert". Done 2026-12-26 (headless).
+- [x] Header hours "… 17:00 Uhr · Sonntag GESCHLOSSEN" stay on one line at desktop and around 1025–1320px, and still
+      fit the top bar at 320–390px. Done 2026-12-26 (one line at 375, 800, 1100, 1280).
 
 ## Deployment (branch feat/deploy) — after merging, in this order
-- [ ] The PR shows the `check` and `image` jobs passing.
-- [ ] Server architecture is amd64 (`uname -m` → x86_64); the image is built for amd64 only.
-- [ ] Actions → "Pin check" → Run workflow: passes and opens no issue.
-- [ ] Repo labels `security`, `content`, `ignore-for-release` exist (for the release-note groups).
+- [x] The PR shows the `check` and `image` jobs passing (PR #83 and the push to main, 2026-12-26).
+- [x] Server architecture is amd64 (`uname -m` → x86_64); the image is built for amd64 only.
+- [x] Actions → "Pin check" → Run workflow: passes and opens no issue.
+- [x] Repo labels `security`, `content`, `ignore-for-release` exist (for the release-note groups).
+      Created 2026-12-26 with `gh label create`; Dependabot adds `dependencies` and `docker` itself.
 - [ ] Only after the whole list above this section is ticked on `main`: publish release `v1.0.0`
       (Releases → Draft → tag v1.0.0 → "Generate release notes"). GHCR shows `1.0.0`, `1.0`,
       `latest`; release notes are grouped.
-- [ ] Jansrd sets the package `asn-gebaudemanagement2` to public (package settings → Change
-      visibility; irreversible), unless it already is. Check: `docker pull
-      ghcr.io/jansrd/asn-gebaudemanagement2:latest` works without logging in.
-- [ ] On the server: copy the new `docker-compose.yaml`, `docker compose pull && docker compose up -d`;
-      `web` becomes healthy, https://asn-ulm.de serves the new site (e.g. the new Impressum).
+- [ ] The package is public. Check first: `docker pull ghcr.io/jansrd/asn-gebaudemanagement2:latest`
+      works without logging in (a package pushed by a public repo's workflow is probably public
+      already). If refused: only a package admin can change it (package settings → Danger Zone →
+      Change visibility; irreversible, UI only). That is Jansrd; a collaborator can only if Jansrd
+      gives them the admin role on the package (package settings → Manage access).
+- [ ] On the server, before switching, keep the running version as a fallback (in the deployment
+      folder, before any `git pull` there, which would delete the old compose file):
+      - `docker ps --format '{{.Names}} {{.Image}}'`: `asn-web` runs image `asn-gebaudemanagement-web`.
+      - `cp docker-compose.caddy.yaml docker-compose.rollback.yaml`, in that same folder: Compose
+        names the project and its volumes after the file's folder, so a copy elsewhere would point
+        at empty volumes. An untracked file there survives `git pull`.
+      - Don't run `docker image prune -a` while the fallback may be needed.
+- [ ] Switch, in the same folder (Docker names the certificate volumes after it): copy the new
+      `docker-compose.yaml`, then `docker compose pull && docker compose up -d`. Compose replaces
+      the old `asn-web` container (stopping it alone would not do: both use the name `asn-web` and
+      ports 80/443). `web` becomes healthy, https://asn-ulm.de serves the new site (e.g. the new
+      Impressum), and the security headers are live (section "Security headers, step 1").
+- [ ] Only if something is wrong, flip back: `docker compose stop watchtower web`, then
+      `docker compose -f docker-compose.rollback.yaml up -d --no-build web`. It starts the old image
+      with the same certificate volumes. Fix forward with a new release, then switch again.
 - [ ] Next release: Watchtower updates `web` within ~5 minutes and removes the old image
       (`docker logs asn-watchtower`; no Docker API version error).
-- [ ] Dependabot accepts the config and lists the new ecosystems (Insights → Dependency graph →
+- [x] Dependabot accepts the config and lists the new ecosystems (Insights → Dependency graph →
       Dependabot).
+      Done 2026-12-26: Dependabot runs for docker, docker_compose, github_actions and bun all succeeded
+      (and it already opened #84).
 
 ## Security headers, step 1 (branch fix/security-headers) — after the release that ships it
 - [ ] `curl -sI https://asn-ulm.de/` shows `Content-Security-Policy-Report-Only`,
@@ -120,6 +163,6 @@ In the browser at `/datenschutzerklärung`, desktop and phone width:
       Impressum, Datenschutzerklärung and a 404 page show no "Report Only" CSP messages.
 - [ ] Contact form on the live site: only if Slavisa agrees to receive one announced test enquiry;
       otherwise skip (the trial policy cannot block the send).
-- [ ] With JavaScript switched off, the page shows "Bitte aktivieren Sie JavaScript, um diese
-      Seite zu nutzen."
+- [x] With JavaScript switched off, the page shows "Bitte aktivieren Sie JavaScript, um diese
+      Seite zu nutzen." Done 2026-12-26 on the dev server (headless, JavaScript off).
 - [ ] Then step 2 (separate PR): enforce the strict CSP, drop the old one, HSTS `max-age=31536000`.
