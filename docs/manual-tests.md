@@ -83,14 +83,17 @@ In the browser at `/datenschutzerklärung`, desktop and phone width:
       Open: address block, plus a mid-word split in heading 3 and wide word gaps at 375px (fix/privacy-layout).
 - [x] The headings under "Ergänzende Hinweise" look right; "Stand: Dezember 2026" is at the end. Done 2026-12-26.
 - [x] Links are green, open in a new tab, and don't overflow on a phone. Done 2026-12-26
-      (long URLs break mid-line, e.g. "htt" / "ps://…", but nothing overflows).
+      (long URLs break mid-line, e.g. "htt" / "ps://…", but nothing overflows; kept as is).
 - [x] The page opens from the footer link and from the contact form's privacy link. Done 2026-12-26
       (footer: at the top; form link: new tab, so the form entries stay).
 
 ## Cleanup batch (branch fix/cleanup)
 - [x] Scrolled down, click a header link, a footer link and a service card, including one that
       points to the page you're on: each ends at the top of the page. Done 2026-12-26.
-- [ ] Scroll, go to another page, press Back: the browser behaves as before (no forced jump to top).
+- [x] Scroll, go to another page, press Back: the browser behaves as before (no forced jump to top).
+      Done 2026-12-26: no forced jump to top (the old site always went to the top). Chromium restores
+      the spot exactly; Firefox lands somewhat lower (its own restore). Accepted; exact restore would
+      need React Router's data router.
 - [ ] Mobile menu: tap another page, then the current one; the menu closes and the page is at the top.
 - [x] Header still shrinks and hides the logo when scrolling, and restores at the top. Done 2026-12-26 (see Vite section).
 - [ ] The arrow button on the home page still scrolls smoothly to the services.
