@@ -15,10 +15,13 @@ Repo owner: Jansrd. Expected load: a small business site.
   Not `bun test`, which is Bun's own runner.
 Scripts call plain `vite` (runs on Node locally), not `bunx --bun vite`.
 
-## Deployment (manual today)
-The server runs `docker-compose.yaml`, which pulls `ghcr.io/salt-mountain/asn-gebaudemanagement2:latest`.
-That image is built by hand from `Dockerfile.caddy`, and merging to main does not deploy.
-Never write the origin server's IP address into this repo: it is hidden behind Cloudflare.
+## Deployment
+CI (`.github/workflows/ci.yml`) runs lint, tests, build and a Docker build on every PR and push.
+Publishing a GitHub release (semver tag, e.g. v1.0.0) runs `publish.yml`, which pushes
+`ghcr.io/jansrd/asn-gebaudemanagement2` (`latest` + version tags); Watchtower on the server
+(`docker-compose.yaml`) deploys `latest` within about 5 minutes. Merging to main does not deploy.
+Creating a release is publishing: ask the user first. Never write the origin server's IP address
+into this repo: it is hidden behind Cloudflare.
 
 ## Contact form (EmailJS)
 IDs come from `VITE_EMAILJS_SERVICE_ID`, `VITE_EMAILJS_TEMPLATE_ID`, `VITE_EMAILJS_PUBLIC_KEY`, falling

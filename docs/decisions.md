@@ -31,3 +31,21 @@
   server crash under `--bun` was reported on Bun 1.5.
 - The empty `<h2>` under the home logo became an empty `<p>`: on phones CSS fills it with the
   tagline, so deleting it would remove the tagline; as a heading it failed the a11y lint.
+
+## 2026-12-26: Deploy on GitHub releases, image on ghcr.io/jansrd (refines the entry above)
+- Decision: CI (lint, tests, build, Docker build) runs on every PR and push to main. Only
+  publishing a GitHub release (semver tag such as v1.0.0) pushes the image
+  `ghcr.io/jansrd/asn-gebaudemanagement2` with tags `latest`, `1.0.0` and `1.0`; Watchtower on the
+  server deploys `latest`. Release notes come from GitHub's built-in generator (`.github/release.yml`).
+- Alternatives: deploy every merge to main (rejected: the user tests main locally before any
+  deploy, see docs/manual-tests.md); Release Drafter (rejected: a third-party action with write
+  access, little gain when releases are rare); keep `ghcr.io/salt-mountain` (needs a personal
+  access token as a repo secret; the repo owner's namespace works with the built-in GITHUB_TOKEN).
+- The image is public: it holds only the built site, which visitors download anyway; `.env*` is
+  excluded from the build context and the Cloudflare token is read from the server's environment.
+- Pins: actions by full commit SHA; base images and Watchtower by exact version; Dependabot updates
+  them (github-actions, docker, docker-compose). Dependabot can't see the caddy-dns/cloudflare
+  version in the Dockerfile's RUN line or the workflow's Bun version, so a weekly pin-check
+  workflow opens an issue when they fall behind (user asked that every pin gets an update signal).
+- Risk accepted: Watchtower mounts the Docker socket, which gives it root-level control of the
+  server; it is limited to containers labelled for it.

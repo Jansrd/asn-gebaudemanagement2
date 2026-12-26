@@ -92,3 +92,21 @@ In the browser at `/datenschutzerklärung`, desktop and phone width:
       "Zufriedenheit garantiert".
 - [ ] Header hours "… 17:00 Uhr · Sonntag GESCHLOSSEN" stay on one line at desktop and around 1025–1320px, and still
       fit the top bar at 320–390px.
+
+## Deployment (branch feat/deploy) — after merging, in this order
+- [ ] The PR shows the `check` and `image` jobs passing.
+- [ ] Server architecture is amd64 (`uname -m` → x86_64); the image is built for amd64 only.
+- [ ] Actions → "Pin check" → Run workflow: passes and opens no issue.
+- [ ] Repo labels `security`, `content`, `ignore-for-release` exist (for the release-note groups).
+- [ ] Only after the whole list above this section is ticked on `main`: publish release `v1.0.0`
+      (Releases → Draft → tag v1.0.0 → "Generate release notes"). GHCR shows `1.0.0`, `1.0`,
+      `latest`; release notes are grouped.
+- [ ] Jansrd sets the package `asn-gebaudemanagement2` to public (package settings → Change
+      visibility; irreversible), unless it already is. Check: `docker pull
+      ghcr.io/jansrd/asn-gebaudemanagement2:latest` works without logging in.
+- [ ] On the server: copy the new `docker-compose.yaml`, `docker compose pull && docker compose up -d`;
+      `web` becomes healthy, https://asn-ulm.de serves the new site (e.g. the new Impressum).
+- [ ] Next release: Watchtower updates `web` within ~5 minutes and removes the old image
+      (`docker logs asn-watchtower`; no Docker API version error).
+- [ ] Dependabot accepts the config and lists the new ecosystems (Insights → Dependency graph →
+      Dependabot).
