@@ -63,3 +63,9 @@
   web host there without HTTPS would become unreachable in browsers; preload takes months to undo.
 - `header -Server` is its own directive: a deletion inside the main `header` block makes Caddy defer
   the whole block, and error responses then lose every security header.
+- Update 2026-12-27 (step 2): the live console showed one violation, Cloudflare Web Analytics
+  (`static.cloudflareinsights.com/beacon.min.js`), injected by the proxy. We keep Web
+  Analytics, so `script-src` allows that one host; its beacon reports to the site's own
+  `/cdn-cgi/rum` (Cloudflare FAQ), covered by `connect-src 'self'`. Alternatives: switch Web
+  Analytics off (no statistics), or stay Report-Only (no protection; the enforced old CSP allowed
+  everything). HSTS is now one year, still without includeSubDomains/preload.

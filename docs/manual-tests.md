@@ -187,13 +187,28 @@ In the browser at `/datenschutzerklärung`, desktop and phone width:
       2026-12-27, headless desktop: all seven pages show one Report-Only message: Cloudflare injects its
       Web Analytics script (`static.cloudflareinsights.com/beacon.min.js`), which `script-src 'self'`
       would block. Nothing else. Phone not checked yet.
+      2026-12-27: the user looked at the live site on phone and laptop: looks fine (console not opened).
 - [ ] Contact form on the live site: only if Slavisa agrees to receive one announced test enquiry;
       otherwise skip (the trial policy cannot block the send).
 - [x] With JavaScript switched off, the page shows "Bitte aktivieren Sie JavaScript, um diese
       Seite zu nutzen." Done 2026-12-26 on the dev server (headless, JavaScript off).
-- [ ] Before step 2: decide on Cloudflare Web Analytics: switch it off in the Cloudflare dashboard,
+- [x] Before step 2: decide on Cloudflare Web Analytics: switch it off in the Cloudflare dashboard,
       or allow it in the CSP and mention it in the privacy policy (section 17 covers Cloudflare only
       in general).
+      Decided 2026-12-27: keep it; step 2 allows `https://static.cloudflareinsights.com` in `script-src`.
 - [ ] Mid-February 2027: the origin certificate was renewed by the new container (`openssl s_client
       -connect 127.0.0.1:443 -servername asn-ulm.de` on the server shows a new `notBefore`).
 - [ ] Then step 2 (separate PR): enforce the strict CSP, drop the old one, HSTS `max-age=31536000`.
+
+## Security headers, step 2 (branch fix/security-headers-step2) — after the release that ships it
+- [ ] Before the release: the privacy policy mentions Cloudflare Web Analytics (or it is switched off).
+- [ ] `curl -sI https://asn-ulm.de/` shows exactly one `Content-Security-Policy` (with
+      `static.cloudflareinsights.com` in `script-src`), no `Content-Security-Policy-Report-Only`, and
+      one `Strict-Transport-Security: max-age=31536000`.
+- [ ] Browser console open (desktop and phone): Home, Über uns, Dienstleistungen, Kontakt,
+      Impressum, Datenschutzerklärung and a 404 page show no CSP errors; layout and images look
+      right; where the beacon is injected, it loads and its request goes to `/cdn-cgi/rum` on
+      asn-ulm.de. (Cloudflare may not inject it for EU visitors.)
+- [ ] Contact form still sends (EmailJS is now behind an enforced `connect-src`): only with one
+      announced test enquiry if Slavisa agrees; otherwise watch for real enquiries arriving.
+- [ ] Watchtower deployed this release by itself within ~5 minutes (`docker logs asn-watchtower`).
