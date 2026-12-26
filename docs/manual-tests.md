@@ -22,6 +22,7 @@ before any deploy. Tick items off when they pass; remove them once released.
 
 ## Contact form and routes (branch fix/contact-form-and-routes)
 Never send test mail to the business inbox: set up `.env.development.local` first (see README).
+The form is at the bottom of the home page (`/`); the Kontakt page has none, and never had.
 - [x] (2026-12-26) With `.env.development.local` set and the dev server restarted, send the form: the mail
       arrives at your test address, and the success alert appears only after sending.
 - [ ] Without the checkbox ticked: the "Akzeptieren Sie…" alert, nothing sent.
