@@ -107,8 +107,8 @@ In the browser at `/datenschutzerklärung`, desktop and phone width:
       Done 2026-12-26: one line on desktop; hidden below ~1025px (phones, tablets), same as live since 2024.
 - [x] Footer: both buttons fit; "Senden bei Ulm" opens the map, the other goes to /kontakt. Done 2026-12-26.
 - [x] Home and Kontakt: the heading "Kontaktieren Sie uns" fits on a narrow phone. Done 2026-12-26 (320, 375px).
-- [ ] WhatsApp icon opens a chat with +49 17684560147. Link checked 2026-12-26: https://wa.me/4917684560147;
-      opening the chat still to try on a phone.
+- [x] WhatsApp icon opens a chat with +49 17684560147. Done 2026-12-26 (link https://wa.me/4917684560147;
+      opens the chat on a phone).
 - [x] With the test EmailJS IDs only: a forced send failure (offline) shows the phone number and email.
       Done 2026-12-26 (headless, offline: "… Bitte rufen Sie uns an (+49 17684560147) oder schreiben Sie an
       info@asn-ulm.de."; text and checkbox stay).
