@@ -5,9 +5,9 @@ Running list of checks that can only be done by hand. Test the updated `main` lo
 before any deploy. Tick items off when they pass; remove them once released.
 
 ## Vite migration (PR for feat/vite)
-- [ ] Every route loads with correct layout and images, no console errors: `/`, `/über-uns`,
+- [x] Every route loads with correct layout and images, no console errors: `/`, `/über-uns`,
       `/dienstleistungen`, `/kontakt`, `/impressum`, `/datenschutzerklärung`, and an unknown URL
-      (404 page without header/footer).
+      (404 page without header/footer). Done 2026-12-26 (Firefox; only extension and dev-server messages).
 - [ ] Home page at phone widths: the tagline "Ihr Partner rund um Gebäude und Garten!" shows under
       the logo, spacing matches the live site. Desktop looks unchanged.
 - [ ] Scrolling shrinks the header and hides the logo; the mobile menu opens, navigates and closes.
