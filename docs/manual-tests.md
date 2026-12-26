@@ -76,7 +76,8 @@ Before deploying (not testable in code):
       Done: #77 merged before #79; Google Maps is mentioned only under "Links zu anderen Websites".
 
 In the browser at `/datenschutzerklärung`, desktop and phone width:
-- [ ] Long headings (sections 9, 11, 13, 15) wrap acceptably (`word-break: break-all` may split words).
+- [x] Long headings (sections 9, 11, 13, 15) wrap acceptably (`word-break: break-all` may split words).
+      Done 2026-12-26 (375px and desktop).
 - [ ] Address block, bullet lists and the "a) …" definition lines are spaced sensibly.
 - [ ] The headings under "Ergänzende Hinweise" look right; "Stand: Dezember 2026" is at the end.
 - [ ] Links are green, open in a new tab, and don't overflow on a phone.
