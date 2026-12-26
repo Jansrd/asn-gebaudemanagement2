@@ -68,9 +68,12 @@ The form is at the bottom of the home page (`/`); the Kontakt page has none, and
 ## Privacy policy (branch fix/privacy)
 Before deploying (not testable in code):
 - [x] EmailJS message history is switched off in the production template (the policy says so).
-- [ ] DGD source line ("Quelle: DGD Deutsche Gesellschaft für Datenschutz EOOD …", required by the
-      licence terms) shows under the generator credit; its two links work.
-- [ ] Merge order: PR #77 (static map) before this one; the policy no longer covers a Google Maps embed.
+- [x] DGD source line ("Quelle: DGD Deutsche Gesellschaft für Datenschutz EOOD …", required by the
+      licence terms) shows under the generator credit; its two links work. Done 2026-12-26
+      (headless browser: right after the credit; links https://dg-datenschutz.de/ in a new tab and
+      mailto:info@dg-datenschutz.de).
+- [x] Merge order: PR #77 (static map) before this one; the policy no longer covers a Google Maps embed.
+      Done: #77 merged before #79; Google Maps is mentioned only under "Links zu anderen Websites".
 
 In the browser at `/datenschutzerklärung`, desktop and phone width:
 - [ ] Long headings (sections 9, 11, 13, 15) wrap acceptably (`word-break: break-all` may split words).
