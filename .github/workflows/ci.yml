@@ -24,6 +24,7 @@ jobs:
       - run: bun run lint
       - run: bun run test
       - run: bun run build
+      - run: scripts/cert-check.test.sh
 
   image:
     runs-on: ubuntu-latest
