@@ -55,3 +55,17 @@ Never send test mail to the business inbox: set up `.env.development.local` firs
       before "Kontakt"; say if one is wanted).
 - [ ] The much shorter page looks right on desktop and phone, footer placement acceptable.
 - [ ] Open point for the owner: VAT ID (USt-IdNr.)? If yes, it must be added.
+
+## Privacy policy (branch fix/privacy)
+Before deploying (not testable in code):
+- [ ] EmailJS message history is switched off in the production template (the policy says so).
+- [ ] DGD source line ("Quelle: DGD Deutsche Gesellschaft für Datenschutz EOOD …", required by the
+      licence terms) shows under the generator credit; its two links work.
+- [ ] Merge order: PR #77 (static map) before this one; the policy no longer covers a Google Maps embed.
+
+In the browser at `/datenschutzerklärung`, desktop and phone width:
+- [ ] Long headings (sections 9, 11, 13, 15) wrap acceptably (`word-break: break-all` may split words).
+- [ ] Address block, bullet lists and the "a) …" definition lines are spaced sensibly.
+- [ ] The headings under "Ergänzende Hinweise" look right; "Stand: Dezember 2026" is at the end.
+- [ ] Links are green, open in a new tab, and don't overflow on a phone.
+- [ ] The page opens from the footer link and from the contact form's privacy link.

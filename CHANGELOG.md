@@ -19,6 +19,10 @@ User-visible changes to asn-ulm.de and why they were made. Newest first.
 - Impressum: now cites the current law (§ 5 DDG instead of the replaced TMG) and contains only the
   required business details. Removed text that described Google Analytics and Google AdSense, which
   the site never used, and optional generator disclaimers.
+- Privacy policy (Datenschutzerklärung): replaced with a freshly generated DGD text that matches
+  what the site does (hosting at Linode in Frankfurt, Cloudflare, contact form), plus our own
+  sections on EmailJS, external links and a "Stand" date. Removed the cookie and Facebook/Instagram
+  plugin sections: the site sets no cookies and only links to those services.
 - Contact form: the message box shows text as typed instead of in capitals (it was only displayed
   in capitals; the sent text was always correct). While a message is sending, the button reads
   "Wird gesendet…" so visitors know something is happening.
