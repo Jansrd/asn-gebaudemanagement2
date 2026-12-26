@@ -1,8 +1,11 @@
+import { useEffect } from "react";
 import {
   BrowserRouter as Router,
   Routes,
   Route,
   Outlet,
+  useLocation,
+  useNavigationType,
 } from "react-router-dom";
 
 import "./App.css";
@@ -18,6 +21,15 @@ import Contact from "./pages/Contact";
 import PageNotFound from "./pages/PageNotFound";
 
 function Layout() {
+  const { key } = useLocation();
+  const navigationType = useNavigationType();
+
+  // key, not pathname: a link to the current page scrolls up too.
+  // POP (load, back/forward) is left to the browser.
+  useEffect(() => {
+    if (navigationType !== "POP") window.scrollTo(0, 0);
+  }, [key, navigationType]);
+
   return (
     <>
       <Header />

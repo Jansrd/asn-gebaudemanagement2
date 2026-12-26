@@ -1,6 +1,6 @@
-import { cleanup, render, screen } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
-import { afterEach, expect, test } from "vitest";
+import { afterEach, expect, test, vi } from "vitest";
 import { App } from "./App";
 
 afterEach(cleanup);
@@ -22,4 +22,25 @@ test("/%zz shows the 404 page without header", () => {
   renderAt("/%zz");
   expect(screen.getByText("Ooops...")).toBeTruthy();
   expect(screen.queryByAltText("asn header")).toBeNull();
+});
+
+test("link clicks scroll to the top, also to the current page", () => {
+  const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {});
+  renderAt("/");
+  expect(scrollTo).not.toHaveBeenCalled();
+
+  fireEvent.click(screen.getByRole("link", { name: "Impressum" }));
+  expect(scrollTo).toHaveBeenCalledExactlyOnceWith(0, 0);
+
+  fireEvent.click(screen.getByRole("link", { name: "Impressum" }));
+  expect(scrollTo).toHaveBeenCalledTimes(2);
+  scrollTo.mockRestore();
+});
+
+test("footer shows the current year", () => {
+  renderAt("/kontakt");
+  const year = new Date().getFullYear();
+  expect(
+    screen.getByText(`©Copyright ${year} ASN Gebäudemanagement.`)
+  ).toBeTruthy();
 });

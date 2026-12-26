@@ -2,9 +2,6 @@ import { Link } from "react-router-dom";
 import SocialContact from "../../components/SocialContact";
 
 export default function FooterTopLeft() {
-  const scrollUp = () => {
-    window.scrollTo(0, 0);
-  };
   return (
     <div className="footer-top-left" id="footer-top-left">
       <div className="footer-top-left-top" id="footer-top-left-top">
@@ -18,7 +15,7 @@ export default function FooterTopLeft() {
           >
             <button>Ulm, Germany </button>
           </a>
-          <Link to="/kontakt" onClick={scrollUp}>
+          <Link to="/kontakt">
             <button>Kontaktiere uns</button>
           </Link>
         </div>
