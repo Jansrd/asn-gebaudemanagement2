@@ -88,8 +88,8 @@ In the browser at `/datenschutzerklärung`, desktop and phone width:
       (footer: at the top; form link: new tab, so the form entries stay).
 
 ## Cleanup batch (branch fix/cleanup)
-- [ ] Scrolled down, click a header link, a footer link and a service card, including one that
-      points to the page you're on: each ends at the top of the page.
+- [x] Scrolled down, click a header link, a footer link and a service card, including one that
+      points to the page you're on: each ends at the top of the page. Done 2026-12-26.
 - [ ] Scroll, go to another page, press Back: the browser behaves as before (no forced jump to top).
 - [ ] Mobile menu: tap another page, then the current one; the menu closes and the page is at the top.
 - [x] Header still shrinks and hides the logo when scrolling, and restores at the top. Done 2026-12-26 (see Vite section).
