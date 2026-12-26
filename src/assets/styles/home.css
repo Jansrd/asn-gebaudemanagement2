@@ -114,23 +114,6 @@
   margin-bottom: 80px;
 }
 
-/*
-.slick-prev:before,
-.slick-next:before {
-  color: rgb(10, 135, 31) !important;
-  font-size: 30px !important;
-}
-
-.slick-track {
-  margin-left: 20px !important;
-  margin-bottom: 15px;
-  cursor: pointer;
-}
-
-.slick-dots li button:before {
-  color: rgb(10, 135, 31) !important;
-}
-  */
 .services-home {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -281,7 +264,6 @@
   padding-left: 10px;
   border: none;
   border-bottom: 1px solid rgb(10, 135, 31);
-  text-transform: uppercase;
 }
 
 .form-middle textarea::placeholder {

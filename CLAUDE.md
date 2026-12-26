@@ -11,14 +11,20 @@ Repo owner: Jansrd. Expected load: a small business site.
 - Lint one file: `./node_modules/.bin/eslint --max-warnings=0 <file>`
 - Lint all: `bun run lint` (ESLint 10 flat config in `eslint.config.js`: react-hooks, jsx-a11y)
 - Build: `bun run build` (Vite 8, output in `build/`); preview it with `bun run preview`
-- Tests: none yet. Vitest (with jsdom and testing-library) is approved for the first test;
-  adding it must also add a `test` script and run it in `.claude/hooks/fixer-checks.sh`.
+- Tests: `bun run test` (Vitest + jsdom + @testing-library/react; files `src/**/*.test.jsx`).
+  Not `bun test`, which is Bun's own runner.
 Scripts call plain `vite` (runs on Node locally), not `bunx --bun vite`.
 
 ## Deployment (manual today)
 The server runs `docker-compose.yaml`, which pulls `ghcr.io/salt-mountain/asn-gebaudemanagement2:latest`.
 That image is built by hand from `Dockerfile.caddy`, and merging to main does not deploy.
 Never write the origin server's IP address into this repo: it is hidden behind Cloudflare.
+
+## Contact form (EmailJS)
+IDs come from `VITE_EMAILJS_SERVICE_ID`, `VITE_EMAILJS_TEMPLATE_ID`, `VITE_EMAILJS_PUBLIC_KEY`, falling
+back to the production IDs in `HomeContact.jsx`. For local testing the user sets their own test
+account's IDs in `.env.development.local` (gitignored, dev server only). Never send test mail to the
+production recipient.
 
 ## Trusted sources (check these first)
 React https://react.dev · React Router https://reactrouter.com · Vite https://vite.dev ·
@@ -47,7 +53,7 @@ or public interfaces (URLs, form fields, the EmailJS template), adding dependenc
 restructuring, publishing or releasing (deploys, image pushes), or anything hard to undo.
 
 Hooks (`.claude/settings.json`): every Edit/Write of a .js/.jsx file runs ESLint on that file.
-When the fixer stops, `bun run lint` and `bun run build` run; failures go back to it once.
+When the fixer stops, `bun run lint`, `bun run test` and `bun run build` run; failures go back to it once.
 Anything only testable by hand (layout, the real EmailJS send, the deploy) is never reported as
 verified: give the user a short manual test list instead, and add it to `docs/manual-tests.md`
 (the running list the user works through on `main` before any deploy).

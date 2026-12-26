@@ -6,33 +6,46 @@ import { Link } from "react-router-dom";
 export default function HomeContact() {
   const form = useRef();
   const [checked, setChecked] = useState(false);
+  const [sending, setSending] = useState(false);
 
   const sendEmail = (e) => {
     e.preventDefault();
+    if (sending) return;
 
     if (checked === true) {
+      const formElement = e.target;
+      setSending(true);
       emailjs
-        .sendForm("service_5vi1w7k", "template_pbhl5qa", form.current, {
-          publicKey: "zbBbwVR3R-ED_J2Q7",
-        })
+        .sendForm(
+          import.meta.env.VITE_EMAILJS_SERVICE_ID || "service_5vi1w7k",
+          import.meta.env.VITE_EMAILJS_TEMPLATE_ID || "template_pbhl5qa",
+          form.current,
+          {
+            publicKey:
+              import.meta.env.VITE_EMAILJS_PUBLIC_KEY || "zbBbwVR3R-ED_J2Q7",
+          }
+        )
         .then(
           () => {
-            console.log("SUCCESS!");
+            formElement.reset();
+            setChecked(false);
+            alert(
+              "Die Nachricht wurde gesendet, wir werden so schnell wie möglich antworten. Vielen Dank."
+            );
           },
           (error) => {
-            console.log("FAILED...", error.text);
+            console.error("EmailJS send failed", error);
+            alert(
+              "Die Nachricht konnte leider nicht gesendet werden. Bitte rufen Sie uns an (+49 17684560147) oder schreiben Sie an info@asn-ulm.de."
+            );
           }
-        );
-      e.target.reset();
-      alert(
-        "Die Nachricht wurde gesendet, wir werden so schnell wie möglich antworten. Vielen Dank."
-      );
+        )
+        .finally(() => setSending(false));
     } else {
       alert(
         "Akzeptieren Sie die Nutzungsbedingungen und versuchen Sie es erneut."
       );
     }
-    setChecked(false);
   };
 
   return (
@@ -97,8 +110,14 @@ export default function HomeContact() {
                   </p>
                 </Link>
               </div>
-              <button type="submit" className="btn-send">
-                Absenden
+              <button
+                type="submit"
+                className="btn-send"
+                disabled={sending}
+                aria-busy={sending}
+                style={sending ? { cursor: "wait" } : undefined}
+              >
+                {sending ? "Wird gesendet…" : "Absenden"}
               </button>
             </div>
           </div>
