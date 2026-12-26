@@ -12,6 +12,9 @@ User-visible changes to asn-ulm.de and why they were made. Newest first.
   URL (e.g. `/%zz`) showed a blank page. Both now render correctly.
 
 ### Changed
+- Contact form: the message box shows text as typed instead of in capitals (it was only displayed
+  in capitals; the sent text was always correct). While a message is sending, the button reads
+  "Wird gesendet…" so visitors know something is happening.
 - The site is now built with Vite 8 instead of Create React App, which is no longer maintained.
   Pages and URLs are unchanged. Very old browsers (Safari before 16.4, Chrome before 111) are no
   longer targeted.

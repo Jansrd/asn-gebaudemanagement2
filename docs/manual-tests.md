@@ -19,15 +19,19 @@ before any deploy. Tick items off when they pass; remove them once released.
 
 ## Contact form and routes (branch fix/contact-form-and-routes)
 Never send test mail to the business inbox: set up `.env.development.local` first (see README).
-- [ ] With `.env.development.local` set and the dev server restarted, send the form: the mail
+- [x] (2026-12-26) With `.env.development.local` set and the dev server restarted, send the form: the mail
       arrives at your test address, and the success alert appears only after sending.
 - [ ] Without the checkbox ticked: the "Akzeptieren Sie…" alert, nothing sent.
-- [ ] Offline (browser dev tools, network "Offline"), send: the failure alert with phone and email
+- [x] Offline (browser dev tools, network "Offline"), send: the failure alert with phone and email
       appears, and the text and checkbox stay.
-- [ ] `/kontakt/` in a browser shows header and footer.
-- [ ] `/%zz` shows the 404 page without header and footer, on the dev server and through Caddy in
-      the Docker image (Caddy may answer that URL itself).
+- [x] `/kontakt/` in a browser shows header and footer.
+- [x] `/%zz` shows the 404 page without header and footer on the dev server (2026-12-26).
+- [ ] `/%zz` through Caddy in the Docker image (Caddy may answer that URL itself).
 - [ ] Home page looks as before.
 - [ ] With throttled network (dev tools, "Slow 3G"), double-click "Absenden": exactly one mail
-      arrives; the button does nothing while sending (it has no disabled style, so it looks the
-      same) and works again after the success or error message.
+      arrives; the button does nothing while sending and works again after the success or
+      error message.
+- [ ] Message box shows mixed-case text exactly as typed; the "Nachricht" placeholder looks as before.
+- [ ] While sending (throttle to "Slow 3G"), the button reads "Wird gesendet…" on one line at phone
+      (320–390px) and desktop widths, same size as before, with a wait cursor; afterwards it reads
+      "Absenden" again, after both success and failure.
