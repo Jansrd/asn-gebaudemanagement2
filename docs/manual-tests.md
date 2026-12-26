@@ -94,7 +94,7 @@ In the browser at `/datenschutzerklärung`, desktop and phone width:
       Done 2026-12-26: no forced jump to top (the old site always went to the top). Chromium restores
       the spot exactly; Firefox lands somewhat lower (its own restore). Accepted; exact restore would
       need React Router's data router.
-- [ ] Mobile menu: tap another page, then the current one; the menu closes and the page is at the top.
+- [x] Mobile menu: tap another page, then the current one; the menu closes and the page is at the top. Done 2026-12-26.
 - [x] Header still shrinks and hides the logo when scrolling, and restores at the top. Done 2026-12-26 (see Vite section).
 - [ ] The arrow button on the home page still scrolls smoothly to the services.
 - [ ] Social icons in header, footer and mobile menu are the same size as before.
