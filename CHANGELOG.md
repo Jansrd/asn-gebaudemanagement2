@@ -12,6 +12,11 @@ User-visible changes to asn-ulm.de and why they were made. Newest first.
   URL (e.g. `/%zz`) showed a blank page. Both now render correctly.
 
 ### Changed
+- Security headers (step 1 of 2): a strict Content-Security-Policy now runs in trial mode
+  (Report-Only) next to the old permissive one; HSTS is switched on with a short lifetime;
+  the referrer policy is explicit, a Permissions-Policy is added, the deprecated XSS header is
+  turned off and the server no longer names its software. A follow-up release enforces the strict
+  policy and raises HSTS to one year. Also: the "JavaScript is needed" notice is now in German.
 - Deployment: the site is now built and tested by GitHub Actions on every change, and published
   by creating a GitHub release; the server updates itself automatically (Watchtower). Before, every
   deploy was a manual image build. Merging alone still doesn't change the live site.
