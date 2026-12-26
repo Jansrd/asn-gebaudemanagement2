@@ -34,3 +34,21 @@ test("shows the generator text, our additions and none of the old text", () => {
   expect(site.getAttribute("rel")).toBe("noopener noreferrer");
   expect(container.textContent).not.toMatch(/Facebook-Plugin|3\. Cookies/);
 });
+
+test("describes Cloudflare Web Analytics between EmailJS and the links", () => {
+  render(<Privacy />);
+  const headings = screen
+    .getAllByRole("heading", { level: 3 })
+    .map((h) => h.textContent);
+  const i = headings.indexOf("Cloudflare Web Analytics");
+  expect(headings.slice(i - 1, i + 2)).toEqual([
+    "Kontaktformular (EmailJS)",
+    "Cloudflare Web Analytics",
+    "Links zu anderen Websites",
+  ]);
+  const text = screen.getByRole("heading", { name: "Cloudflare Web Analytics" })
+    .nextElementSibling.textContent;
+  expect(text.replace(/\s+/g, " ").trim()).toBe(
+    "Wir nutzen Cloudflare Web Analytics der Cloudflare, Inc., um die Nutzung unserer Website statistisch auszuwerten (z. B. Seitenaufrufe und Ladezeiten). Dazu wird beim Aufruf einer Seite ein Skript von static.cloudflareinsights.com geladen. Es werden keine Cookies gesetzt und keine Daten im Browser gespeichert. Nach Angaben von Cloudflare werden keine personenbezogenen Daten der Besucher für die Auswertung verwendet und keine Besucher website-übergreifend verfolgt. Rechtsgrundlage ist unser berechtigtes Interesse an einer technisch fehlerfreien und optimierten Website (Art. 6 Abs. 1 lit. f DSGVO).",
+  );
+});
