@@ -94,16 +94,19 @@ In the browser at `/datenschutzerklärung`, desktop and phone width:
       fit the top bar at 320–390px.
 
 ## Deployment (branch feat/deploy) — after merging, in this order
-- [ ] The PR shows the `check` and `image` jobs passing.
-- [ ] Server architecture is amd64 (`uname -m` → x86_64); the image is built for amd64 only.
-- [ ] Actions → "Pin check" → Run workflow: passes and opens no issue.
-- [ ] Repo labels `security`, `content`, `ignore-for-release` exist (for the release-note groups).
+- [x] The PR shows the `check` and `image` jobs passing (PR #83 and the push to main, 2026-12-26).
+- [x] Server architecture is amd64 (`uname -m` → x86_64); the image is built for amd64 only.
+- [x] Actions → "Pin check" → Run workflow: passes and opens no issue.
+- [x] Repo labels `security`, `content`, `ignore-for-release` exist (for the release-note groups).
+      Created 2026-12-26 with `gh label create`; Dependabot adds `dependencies` and `docker` itself.
 - [ ] Only after the whole list above this section is ticked on `main`: publish release `v1.0.0`
       (Releases → Draft → tag v1.0.0 → "Generate release notes"). GHCR shows `1.0.0`, `1.0`,
       `latest`; release notes are grouped.
-- [ ] Jansrd sets the package `asn-gebaudemanagement2` to public (package settings → Change
-      visibility; irreversible), unless it already is. Check: `docker pull
-      ghcr.io/jansrd/asn-gebaudemanagement2:latest` works without logging in.
+- [ ] The package is public. Check first: `docker pull ghcr.io/jansrd/asn-gebaudemanagement2:latest`
+      works without logging in (a package pushed by a public repo's workflow is probably public
+      already). If refused: only a package admin can change it (package settings → Danger Zone →
+      Change visibility; irreversible, UI only). That is Jansrd; a collaborator can only if Jansrd
+      gives them the admin role on the package (package settings → Manage access).
 - [ ] On the server: copy the new `docker-compose.yaml`, `docker compose pull && docker compose up -d`;
       `web` becomes healthy, https://asn-ulm.de serves the new site (e.g. the new Impressum).
 - [ ] Next release: Watchtower updates `web` within ~5 minutes and removes the old image
