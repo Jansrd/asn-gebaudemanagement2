@@ -12,6 +12,9 @@ User-visible changes to asn-ulm.de and why they were made. Newest first.
   URL (e.g. `/%zz`) showed a blank page. Both now render correctly.
 
 ### Changed
+- Deployment: the site is now built and tested by GitHub Actions on every change, and published
+  by creating a GitHub release; the server updates itself automatically (Watchtower). Before, every
+  deploy was a manual image build. Merging alone still doesn't change the live site.
 - Wording: consistent "Sie" ("Kontaktieren Sie uns", "Folgen Sie uns"), "Zufriedenheit garantiert",
   "Uhr" in the header opening hours, "ASN Gebäudemanagement" without hyphen,
   "E-Mail-Adresse", "qualitativ hochwertige", missing commas, "Ulm und darüber hinaus", and the

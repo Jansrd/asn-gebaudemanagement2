@@ -1,0 +1,18 @@
+changelog:
+  exclude:
+    labels:
+      - ignore-for-release
+  categories:
+    - title: Security and dependencies
+      labels:
+        - dependencies
+        - security
+    - title: Fixes
+      labels:
+        - bug
+    - title: Content and wording
+      labels:
+        - content
+    - title: Other changes
+      labels:
+        - "*"

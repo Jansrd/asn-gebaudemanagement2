@@ -18,16 +18,16 @@ RUN bun run build
 
 # Stage 2: Build Caddy with Cloudflare DNS module
 # ===========================================================================
-FROM caddy:builder AS caddy-builder
+FROM caddy:2.11.9-builder AS caddy-builder
 
 # Build Caddy with the Cloudflare DNS plugin
 RUN xcaddy build \
-    --with github.com/caddy-dns/cloudflare
+    --with github.com/caddy-dns/cloudflare@v0.2.4
 
 
 # Stage 3: Final production image
 # ===========================================================================
-FROM alpine:latest
+FROM alpine:3.25.1
 
 # Install ca-certificates for HTTPS and wget for health checks
 RUN apk add --no-cache ca-certificates wget

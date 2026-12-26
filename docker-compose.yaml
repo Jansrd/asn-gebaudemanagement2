@@ -1,6 +1,6 @@
 services:
   web:
-    image: ghcr.io/salt-mountain/asn-gebaudemanagement2:latest
+    image: ghcr.io/jansrd/asn-gebaudemanagement2:latest
     container_name: asn-web
     restart: unless-stopped
     ports:
@@ -19,6 +19,20 @@ services:
       - XDG_CONFIG_HOME=/config
     networks:
       - app-network
+    labels:
+      - com.centurylinklabs.watchtower.enable=true
+
+  # Pulls a newly published :latest image and restarts web
+  watchtower:
+    image: nickfedor/watchtower:1.26.0
+    container_name: asn-watchtower
+    restart: unless-stopped
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    environment:
+      - WATCHTOWER_LABEL_ENABLE=true
+      - WATCHTOWER_CLEANUP=true
+      - WATCHTOWER_POLL_INTERVAL=300
 
 volumes:
   # Persistent storage for Caddy (certificates auto-renew here)
