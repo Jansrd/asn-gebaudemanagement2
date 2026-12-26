@@ -25,7 +25,8 @@ Never send test mail to the business inbox: set up `.env.development.local` firs
 The form is at the bottom of the home page (`/`); the Kontakt page has none, and never had.
 - [x] (2026-12-26) With `.env.development.local` set and the dev server restarted, send the form: the mail
       arrives at your test address, and the success alert appears only after sending.
-- [ ] Without the checkbox ticked: the "Akzeptieren Sie…" alert, nothing sent.
+- [x] Without the checkbox ticked: the "Akzeptieren Sie…" alert, nothing sent. Done 2026-12-26
+      (entries stay in the form).
 - [x] Offline (browser dev tools, network "Offline"), send: the failure alert with phone and email
       appears, and the text and checkbox stay.
 - [x] `/kontakt/` in a browser shows header and footer.
