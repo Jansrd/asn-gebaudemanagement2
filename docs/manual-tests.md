@@ -29,8 +29,9 @@ Never send test mail to the business inbox: set up `.env.development.local` firs
       appears, and the text and checkbox stay.
 - [x] `/kontakt/` in a browser shows header and footer.
 - [x] `/%zz` shows the 404 page without header and footer on the dev server (2026-12-26).
-- [ ] `/%zz` through Caddy in the Docker image (Caddy may answer that URL itself).
-- [ ] Home page looks as before.
+- [x] `/%zz` through Caddy in the Docker image (Caddy may answer that URL itself). Done 2026-12-26:
+      Caddy rejects it before the app with a plain "400 Bad Request"; fine for a malformed URL.
+- [x] Home page looks as before. Done 2026-12-26 (see Vite section: desktop and phone widths).
 - [ ] With throttled network (dev tools, "Slow 3G"), double-click "Absenden": exactly one mail
       arrives; the button does nothing while sending and works again after the success or
       error message.
