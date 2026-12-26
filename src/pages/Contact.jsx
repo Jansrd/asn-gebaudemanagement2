@@ -5,13 +5,14 @@ import { MdOutlineLocationOn } from "react-icons/md";
 import { MdPhoneIphone } from "react-icons/md";
 import { MdMailOutline } from "react-icons/md";
 import { FiClock } from "react-icons/fi";
+import { EMAIL, PHONE } from "../company";
 
 const Contact = () => {
   return (
     <div className="contact">
       <div className="contact-content" id="contact-content">
         <Title
-          title="Kontaktiere uns"
+          title="Kontaktieren Sie uns"
           subtitle="Kontaktieren Sie uns und wir werden uns bald bei Ihnen melden."
         />
         <div className="contact-content-top" id="contact-content-top">
@@ -27,8 +28,8 @@ const Contact = () => {
               color="rgb(135, 135, 135)"
             />
           </a>
-          <ServiceIcon icon={<MdPhoneIphone />} contactText="+49 17684560147" />
-          <ServiceIcon icon={<MdMailOutline />} contactText="info@asn-ulm.de" />
+          <ServiceIcon icon={<MdPhoneIphone />} contactText={PHONE} />
+          <ServiceIcon icon={<MdMailOutline />} contactText={EMAIL} />
           <ServiceIcon
             icon={<FiClock />}
             contactText="Mo - Sa 8:00 - 17:00 Uhr"

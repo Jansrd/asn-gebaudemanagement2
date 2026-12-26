@@ -1,5 +1,6 @@
 import { services } from "../../services";
 import FooterServices from "../../components/FooterServices";
+import { ABOUT_INTRO } from "../../company";
 
 export default function FooterTopRight() {
   return (
@@ -15,10 +16,7 @@ export default function FooterTopRight() {
       <div className="footer-top-right-left">
         <h3>Über uns</h3>
         <p id="uber-uns-text">
-          ASN-Gebäudemanagement steht für höchste Standards und erstklassigen
-          Service. Wir sind ein eingetragener Betrieb und setzen auf modernste,
-          umwelt- und materialschonende Reiniger für eine hochwertige Reinigung
-          auf höchstem Niveau.
+          {ABOUT_INTRO}
         </p>
       </div>
     </div>

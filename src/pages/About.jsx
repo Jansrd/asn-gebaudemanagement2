@@ -4,6 +4,7 @@ import ServiceIcon from "../components/ServiceIcon";
 import { PiBroom } from "react-icons/pi";
 import { LiaSprayCanSolid } from "react-icons/lia";
 import { BiMedal } from "react-icons/bi";
+import { ABOUT_CLAIM, ABOUT_INTRO } from "../company";
 
 const About = () => {
   return (
@@ -26,15 +27,9 @@ const About = () => {
         </div>
         <div className="about-content-bottom" id="about-content-bottom">
           <p>
-            ASN-Gebäudemanagement steht für höchste Standards und erstklassigen
-            Service. Wir sind ein eingetragener Betrieb und setzen auf
-            modernste, umwelt- und materialschonende Reiniger für eine
-            hochwertige Reinigung auf höchstem Niveau. Unser Anspruch an uns
-            selbst ist es, hoch qualitative und verlässliche Gebäudereinigung
-            und Haushaltshilfe zu leisten um Ihren Ansprüchen mehr als zu
-            genügen! Wir sind stolz sagen zu können, dass wir unsere Kunden in
-            Ulm oder darüber hinaus immer überzeugen können. Deshalb wollen wir
-            uns immer wieder neue Maßstäbe setzen um die Gebäudeunterhaltung
+            {ABOUT_INTRO} {ABOUT_CLAIM} Wir sind stolz sagen zu können, dass wir unsere Kunden in
+            Ulm und darüber hinaus immer überzeugen können. Deshalb wollen wir
+            uns immer wieder neue Maßstäbe setzen, um die Gebäudeunterhaltung
             noch effektiver gestalten zu können.
           </p>
         </div>
