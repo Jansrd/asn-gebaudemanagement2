@@ -107,8 +107,21 @@ In the browser at `/datenschutzerklärung`, desktop and phone width:
       already). If refused: only a package admin can change it (package settings → Danger Zone →
       Change visibility; irreversible, UI only). That is Jansrd; a collaborator can only if Jansrd
       gives them the admin role on the package (package settings → Manage access).
-- [ ] On the server: copy the new `docker-compose.yaml`, `docker compose pull && docker compose up -d`;
-      `web` becomes healthy, https://asn-ulm.de serves the new site (e.g. the new Impressum).
+- [ ] On the server, before switching, keep the running version as a fallback (in the deployment
+      folder, before any `git pull` there, which would delete the old compose file):
+      - `docker ps --format '{{.Names}} {{.Image}}'`: `asn-web` runs image `asn-gebaudemanagement-web`.
+      - `cp docker-compose.caddy.yaml docker-compose.rollback.yaml`, in that same folder: Compose
+        names the project and its volumes after the file's folder, so a copy elsewhere would point
+        at empty volumes. An untracked file there survives `git pull`.
+      - Don't run `docker image prune -a` while the fallback may be needed.
+- [ ] Switch, in the same folder (Docker names the certificate volumes after it): copy the new
+      `docker-compose.yaml`, then `docker compose pull && docker compose up -d`. Compose replaces
+      the old `asn-web` container (stopping it alone would not do: both use the name `asn-web` and
+      ports 80/443). `web` becomes healthy, https://asn-ulm.de serves the new site (e.g. the new
+      Impressum), and the security headers are live (section "Security headers, step 1").
+- [ ] Only if something is wrong, flip back: `docker compose stop watchtower web`, then
+      `docker compose -f docker-compose.rollback.yaml up -d --no-build web`. It starts the old image
+      with the same certificate volumes. Fix forward with a new release, then switch again.
 - [ ] Next release: Watchtower updates `web` within ~5 minutes and removes the old image
       (`docker logs asn-watchtower`; no Docker API version error).
 - [ ] Dependabot accepts the config and lists the new ecosystems (Insights → Dependency graph →
