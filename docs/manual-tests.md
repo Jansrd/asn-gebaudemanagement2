@@ -60,9 +60,9 @@ The form is at the bottom of the home page (`/`); the Kontakt page has none, and
 - [x] `/impressum` shows exactly: Angaben gemäß § 5 DDG, ASN Gebäudemanagement, Inhaber: Slavisa
       Radivojac, Eckstraße 7, 89250 Senden, Kontakt, Telefon, E-Mail; umlauts and ß correct.
       Done 2026-12-26 (page text read with the headless browser).
-- [ ] "Inhaber:" and "Kontakt" bold, email green as before; spacing acceptable (no blank line
-      before "Kontakt"; say if one is wanted).
-- [ ] The much shorter page looks right on desktop and phone, footer placement acceptable.
+- [x] "Inhaber:" and "Kontakt" bold, email green as before; spacing acceptable (no blank line
+      before "Kontakt"; say if one is wanted). Done 2026-12-26 (desktop and 375px).
+- [x] The much shorter page looks right on desktop and phone, footer placement acceptable. Done 2026-12-26.
 - [ ] Open point for the owner: VAT ID (USt-IdNr.)? If yes, it must be added.
 
 ## Privacy policy (branch fix/privacy)
