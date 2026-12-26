@@ -14,9 +14,11 @@ before any deploy. Tick items off when they pass; remove them once released.
       Done 2026-12-26. The menu slides in but closes without animation: unchanged since 2024, as live.
 - [x] Footer service links open Dienstleistungen at the top. Behaviour change to confirm: clicking
       the empty space beside a link no longer scrolls up. Done 2026-12-26 (from Home and Impressum).
-- [ ] Impressum, browser-settings paragraph: the `>` characters display normally.
-- [ ] Full Docker image builds and runs (`docker build -f Dockerfile.caddy .`); through Caddy,
-      direct loads of `/kontakt` and `/über-uns` work.
+- [x] ~~Impressum, browser-settings paragraph: the `>` characters display normally.~~ No longer applies:
+      the paragraph was removed with the Impressum rewrite (#78).
+- [x] Full Docker image builds and runs (`docker build -f Dockerfile.caddy .`); through Caddy,
+      direct loads of `/kontakt` and `/über-uns` work. Done 2026-12-26: real image, site block on local
+      HTTP, headless browser: both 200 with header, footer, images, security headers, empty console.
 
 ## Contact form and routes (branch fix/contact-form-and-routes)
 Never send test mail to the business inbox: set up `.env.development.local` first (see README).
