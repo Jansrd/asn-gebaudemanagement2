@@ -12,7 +12,8 @@ User-visible changes to asn-ulm.de and why they were made. Newest first.
   URL (e.g. `/%zz`) showed a blank page. Both now render correctly.
 
 ### Changed
-- Wording: consistent "Sie" ("Kontaktieren Sie uns"), "ASN Gebäudemanagement" without hyphen,
+- Wording: consistent "Sie" ("Kontaktieren Sie uns", "Folgen Sie uns"), "Zufriedenheit garantiert",
+  "Uhr" in the header opening hours, "ASN Gebäudemanagement" without hyphen,
   "E-Mail-Adresse", "qualitativ hochwertige", missing commas, "Ulm und darüber hinaus", and the
   footer button now reads "Senden bei Ulm" (was "Ulm, Germany"; the business is in Senden).
 - Phone number, email and the shared about text now live in one place (`src/company.js`), so a
