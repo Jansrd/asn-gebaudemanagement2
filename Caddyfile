@@ -31,16 +31,15 @@ asn-ulm.de, www.asn-ulm.de {
 
     # Security headers
     header {
-        # Strict CSP on trial: violations only show in the browser console. Step 2 enforces it and drops the old CSP.
-        Content-Security-Policy-Report-Only "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.emailjs.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
-        Content-Security-Policy "default-src * data: 'unsafe-eval' 'unsafe-inline'"
+        # static.cloudflareinsights.com: Web Analytics beacon injected by the Cloudflare proxy.
+        Content-Security-Policy "default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.emailjs.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
         X-Frame-Options "SAMEORIGIN"
         X-Content-Type-Options "nosniff"
         Referrer-Policy "strict-origin-when-cross-origin"
         Permissions-Policy "camera=(), microphone=(), geolocation=()"
         X-XSS-Protection "0"
-        # Short max-age first; step 2 raises it to one year. No includeSubDomains/preload: hard to undo.
-        Strict-Transport-Security "max-age=300"
+        # No includeSubDomains/preload: subdomains carry mail services, and both are hard to undo.
+        Strict-Transport-Security "max-age=31536000"
     }
     header -Server
 
