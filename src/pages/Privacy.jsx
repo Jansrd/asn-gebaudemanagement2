@@ -231,15 +231,19 @@ const Privacy = () => {
             Bestimmungen mit datenschutzrechtlichem Charakter ist die:
           </p>
           <div className="privacy-company">
-            <p>ASN Gebäudemanagement</p>
-            <p>Inhaber: Slavisa Radivojac</p>
-            <p>Eckstraße 7</p>
-            <p>89250 Senden</p>
-            <p>Tel.: {PHONE}</p>
             <p>
+              ASN Gebäudemanagement
+              <br />
+              Inhaber: Slavisa Radivojac
+              <br />
+              Eckstraße 7
+              <br />
+              89250 Senden
+              <br />
+              Tel.: {PHONE}
+              <br />
               E-Mail: <span id="imprint-email">{EMAIL}</span>
-            </p>
-            <p>
+              <br />
               Website:
               {" "}
               <a

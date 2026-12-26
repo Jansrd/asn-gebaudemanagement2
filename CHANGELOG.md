@@ -14,6 +14,9 @@ User-visible changes to asn-ulm.de and why they were made. Newest first.
 ### Changed
 - Footer: "© 2026 ASN Gebäudemanagement." instead of "©Copyright 2026 …" (© already means
   copyright; the year still updates itself).
+- Privacy policy layout: headings no longer break in the middle of a word, text is hyphenated and
+  left-aligned on phones (no more wide gaps between words), and the address in section 2 is one
+  compact block. The wording is unchanged.
 - Security headers (step 1 of 2): a strict Content-Security-Policy now runs in trial mode
   (Report-Only) next to the old permissive one; HSTS is switched on with a short lifetime;
   the referrer policy is explicit, a Permissions-Policy is added, the deprecated XSS header is
