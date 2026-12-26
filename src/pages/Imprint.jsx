@@ -32,6 +32,15 @@ const Imprint = () => {
             E-Mail: <span id="imprint-email">{EMAIL}</span>
           </p>
         </div>
+        <div className="imprint-employer">
+          <p>
+            <span>
+              Umsatzsteuer-Identifikationsnummer gemäß § 27a Umsatzsteuergesetz:
+            </span>
+            <br />
+            DE432998926
+          </p>
+        </div>
       </div>
     </div>
   );
