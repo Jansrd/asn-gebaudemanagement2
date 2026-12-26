@@ -106,11 +106,14 @@ In the browser at `/datenschutzerklärung`, desktop and phone width:
 - [ ] Header at phone, tablet and desktop width: "Kontaktieren Sie uns: +49 …" doesn't wrap badly.
 - [ ] Footer: both buttons fit; "Senden bei Ulm" opens the map, the other goes to /kontakt.
 - [ ] Home and Kontakt: the heading "Kontaktieren Sie uns" fits on a narrow phone.
-- [ ] WhatsApp icon opens a chat with +49 17684560147.
-- [ ] With the test EmailJS IDs only: a forced send failure (offline) shows the phone number and email.
-- [ ] Phone number and email are unchanged on Kontakt, Impressum and Datenschutzerklärung.
-- [ ] Footer reads "Folgen Sie uns:" next to the social icons; About page icon reads
-      "Zufriedenheit garantiert".
+- [ ] WhatsApp icon opens a chat with +49 17684560147. Link checked 2026-12-26: https://wa.me/4917684560147;
+      opening the chat still to try on a phone.
+- [x] With the test EmailJS IDs only: a forced send failure (offline) shows the phone number and email.
+      Done 2026-12-26 (headless, offline: "… Bitte rufen Sie uns an (+49 17684560147) oder schreiben Sie an
+      info@asn-ulm.de."; text and checkbox stay).
+- [x] Phone number and email are unchanged on Kontakt, Impressum and Datenschutzerklärung. Done 2026-12-26 (headless).
+- [x] Footer reads "Folgen Sie uns:" next to the social icons; About page icon reads
+      "Zufriedenheit garantiert". Done 2026-12-26 (headless).
 - [ ] Header hours "… 17:00 Uhr · Sonntag GESCHLOSSEN" stay on one line at desktop and around 1025–1320px, and still
       fit the top bar at 320–390px.
 
