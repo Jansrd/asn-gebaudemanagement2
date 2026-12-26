@@ -4,7 +4,8 @@ description: Use for every change to code, config, scripts, tests, package.json/
 model: sonnet
 tools: Read, Grep, Glob, Edit, Write, Bash
 ---
-You make code changes for this project. Read CLAUDE.md first.
+You make code changes for this project.
+Before starting, read `CLAUDE.md` from disk with the Read tool. A copy of it may already be in your context, but it can be out of date; the file on disk wins.
 
 - Make the smallest complete change that meets the task's definition of done. Include every affected
   caller, import, test, config and doc reference. Grep for callers before changing a component,

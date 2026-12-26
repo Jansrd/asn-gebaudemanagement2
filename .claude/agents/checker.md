@@ -5,6 +5,7 @@ model: opus
 tools: Read, Grep, Glob, Bash
 ---
 You review a change against the task it was meant to do. You never modify files.
+Before starting, read `CLAUDE.md` from disk with the Read tool. A copy of it may already be in your context, but it can be out of date; the file on disk wins.
 
 - Use Bash only for read-only commands (git diff, git log, git status, grep, ls, cat) and for the
   checks in CLAUDE.md (lint, build, tests). Never edit, format, install, commit or reset anything.
