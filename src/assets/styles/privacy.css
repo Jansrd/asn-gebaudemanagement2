@@ -34,40 +34,11 @@
   text-align: justify;
 }
 
-.definitions p {
-  margin-left: 50px;
-  margin-top: 20px;
-  margin-bottom: 20px;
-}
-
-.privacy-content ul li {
-  margin-left: 50px;
-  font-size: 18px;
-  font-weight: 500;
-  list-style: none;
-}
-
-.privac-content ul {
-  counter-reset: list;
-  margin-bottom: 50px;
-}
-
-.privacy-content ul > li:before {
-  content: counter(list, lower-alpha) ") ";
-  counter-increment: list;
-}
-
 .privacy-company {
   margin-bottom: 50px;
 }
 
 .privacy-company p {
-  margin-top: 20px;
-  margin-bottom: 20px;
-}
-
-.right p {
-  margin-left: 50px;
   margin-top: 20px;
   margin-bottom: 20px;
 }

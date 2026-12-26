@@ -9,895 +9,800 @@ const Privacy = () => {
           <Title title="Datenschutzerklärung" />
         </h1>
 
-        <p>
-          Wir freuen uns sehr über Ihr Interesse an unserem Unternehmen.
-          Datenschutz hat einen besonders hohen Stellenwert für die
-          Geschäftsleitung der ASN Gebaeudemanagement. Eine Nutzung der
-          Internetseiten der ASN Gebaeudemanagement ist grundsätzlich ohne jede
-          Angabe personenbezogener Daten möglich. Sofern eine betroffene Person
-          besondere Services unseres Unternehmens über unsere Internetseite in
-          Anspruch nehmen möchte, könnte jedoch eine Verarbeitung
-          personenbezogener Daten erforderlich werden. Ist die Verarbeitung
-          personenbezogener Daten erforderlich und besteht für eine solche
-          Verarbeitung keine gesetzliche Grundlage, holen wir generell eine
-          Einwilligung der betroffenen Person ein.
-          <br></br>
-          <br></br>
-          Die Verarbeitung personenbezogener Daten, beispielsweise des Namens,
-          der Anschrift, E-Mail-Adresse oder Telefonnummer einer betroffenen
-          Person, erfolgt stets im Einklang mit der Datenschutz-Grundverordnung
-          und in Übereinstimmung mit den für die ASN Gebaeudemanagement
-          geltenden landesspezifischen Datenschutzbestimmungen. Mittels dieser
-          Datenschutzerklärung möchte unser Unternehmen die Öffentlichkeit über
-          Art, Umfang und Zweck der von uns erhobenen, genutzten und
-          verarbeiteten personenbezogenen Daten informieren. Ferner werden
-          betroffene Personen mittels dieser Datenschutzerklärung über die ihnen
-          zustehenden Rechte aufgeklärt.
-          <br></br>
-          <br></br>
-          Die ASN Gebaeudemanagement hat als für die Verarbeitung
-          Verantwortlicher zahlreiche technische und organisatorische Maßnahmen
-          umgesetzt, um einen möglichst lückenlosen Schutz der über diese
-          Internetseite verarbeiteten personenbezogenen Daten sicherzustellen.
-          Dennoch können Internetbasierte Datenübertragungen grundsätzlich
-          Sicherheitslücken aufweisen, sodass ein absoluter Schutz nicht
-          gewährleistet werden kann. Aus diesem Grund steht es jeder betroffenen
-          Person frei, personenbezogene Daten auch auf alternativen Wegen,
-          beispielsweise telefonisch, an uns zu übermitteln.
-        </p>
         <div className="privacy-content-list">
-          <h2>1. Begriffsbestimmungen</h2>
           <p>
-            Die Datenschutzerklärung der ASN Gebaeudemanagement beruht auf den
-            Begrifflichkeiten, die durch den Europäischen Richtlinien- und
-            Verordnungsgeber beim Erlass der Datenschutz-Grundverordnung
-            (DS-GVO) verwendet wurden. Unsere Datenschutzerklärung soll sowohl
-            für die Öffentlichkeit als auch für unsere Kunden und
-            Geschäftspartner einfach lesbar und verständlich sein. Um dies zu
-            gewährleisten, möchten wir vorab die verwendeten Begrifflichkeiten
-            erläutern.
+            Es freut uns sehr, dass Sie sich für unsere Organisation
+            interessieren. Der Schutz Ihrer personenbezogenen Daten ist unserer
+            Geschäftsleitung besonders wichtig. Sie können unsere Webseiten
+            nutzen, ohne uns dabei personenbezogene Daten preiszugeben. Sofern
+            Sie jedoch speziellere Dienste über unsere Webseiten, andere
+            Internetauftritte, Applikationen und Social Media Seiten von uns
+            eingeschlossen, in Anspruch nehmen möchten, müssen wir
+            gegebenenfalls Ihre personenbezogenen Daten verarbeiten. Sofern wir
+            Daten über Sie verarbeiten möchten und wir uns auf keine andere
+            Rechtsgrundlage berufen können, fragen wir Sie immer zuerst nach
+            Ihrer Einwilligung (z.B. über einem Cookie-Banner).
           </p>
-          <div className="definitions">
-            <ul>
-              <li>personenbezogene Daten</li>
-              <p>
-                Personenbezogene Daten sind alle Informationen, die sich auf
-                eine identifizierte oder identifizierbare natürliche Person (im
-                Folgenden „betroffene Person“) beziehen. Als identifizierbar
-                wird eine natürliche Person angesehen, die direkt oder indirekt,
-                insbesondere mittels Zuordnung zu einer Kennung wie einem Namen,
-                zu einer Kennnummer, zu Standortdaten, zu einer Online-Kennung
-                oder zu einem oder mehreren besonderen Merkmalen, die Ausdruck
-                der physischen, physiologischen, genetischen, psychischen,
-                wirtschaftlichen, kulturellen oder sozialen Identität dieser
-                natürlichen Person sind, identifiziert werden kann.
-              </p>
-              <li>betroffene Person</li>
-              <p>
-                Betroffene Person ist jede identifizierte oder identifizierbare
-                natürliche Person, deren personenbezogene Daten von dem für die
-                Verarbeitung Verantwortlichen verarbeitet werden.
-              </p>
-              <li>Verarbeitung</li>
-              <p>
-                Verarbeitung ist jeder mit oder ohne Hilfe automatisierter
-                Verfahren ausgeführte Vorgang oder jede solche Vorgangsreihe im
-                Zusammenhang mit personenbezogenen Daten wie das Erheben, das
-                Erfassen, die Organisation, das Ordnen, die Speicherung, die
-                Anpassung oder Veränderung, das Auslesen, das Abfragen, die
-                Verwendung, die Offenlegung durch Übermittlung, Verbreitung oder
-                eine andere Form der Bereitstellung, den Abgleich oder die
-                Verknüpfung, die Einschränkung, das Löschen oder die
-                Vernichtung.
-              </p>
-              <li>Einschränkung der Verarbeitung</li>
-              <p>
-                Einschränkung der Verarbeitung ist die Markierung gespeicherter
-                personenbezogener Daten mit dem Ziel, ihre künftige Verarbeitung
-                einzuschränken.
-              </p>
-              <li>Profiling</li>
-              <p>
-                Profiling ist jede Art der automatisierten Verarbeitung
-                personenbezogener Daten, die darin besteht, dass diese
-                personenbezogenen Daten verwendet werden, um bestimmte
-                persönliche Aspekte, die sich auf eine natürliche Person
-                beziehen, zu bewerten, insbesondere, um Aspekte bezüglich
-                Arbeitsleistung, wirtschaftlicher Lage, Gesundheit, persönlicher
-                Vorlieben, Interessen, Zuverlässigkeit, Verhalten,
-                Aufenthaltsort oder Ortswechsel dieser natürlichen Person zu
-                analysieren oder vorherzusagen.
-              </p>
-              <li>Pseudonymisierung</li>
-              <p>
-                Pseudonymisierung ist die Verarbeitung personenbezogener Daten
-                in einer Weise, auf welche die personenbezogenen Daten ohne
-                Hinzuziehung zusätzlicher Informationen nicht mehr einer
-                spezifischen betroffenen Person zugeordnet werden können, sofern
-                diese zusätzlichen Informationen gesondert aufbewahrt werden und
-                technischen und organisatorischen Maßnahmen unterliegen, die
-                gewährleisten, dass die personenbezogenen Daten nicht einer
-                identifizierten oder identifizierbaren natürlichen Person
-                zugewiesen werden.
-              </p>
-              <li>
-                Verantwortlicher oder für die Verarbeitung Verantwortlicher
-              </li>
-              <p>
-                Verantwortlicher oder für die Verarbeitung Verantwortlicher ist
-                die natürliche oder juristische Person, Behörde, Einrichtung
-                oder andere Stelle, die allein oder gemeinsam mit anderen über
-                die Zwecke und Mittel der Verarbeitung von personenbezogenen
-                Daten entscheidet. Sind die Zwecke und Mittel dieser
-                Verarbeitung durch das Unionsrecht oder das Recht der
-                Mitgliedstaaten vorgegeben, so kann der Verantwortliche
-                beziehungsweise können die bestimmten Kriterien seiner Benennung
-                nach dem Unionsrecht oder dem Recht der Mitgliedstaaten
-                vorgesehen werden.
-              </p>
-              <li>Auftragsverarbeiter</li>
-              <p>
-                Auftragsverarbeiter ist eine natürliche oder juristische Person,
-                Behörde, Einrichtung oder andere Stelle, die personenbezogene
-                Daten im Auftrag des Verantwortlichen verarbeitet.
-              </p>
-              <li>Empfänger</li>
-              <p>
-                Empfänger ist eine natürliche oder juristische Person, Behörde,
-                Einrichtung oder andere Stelle, der personenbezogene Daten
-                offengelegt werden, unabhängig davon, ob es sich bei ihr um
-                einen Dritten handelt oder nicht. Behörden, die im Rahmen eines
-                bestimmten Untersuchungsauftrags nach dem Unionsrecht oder dem
-                Recht der Mitgliedstaaten möglicherweise personenbezogene Daten
-                erhalten, gelten jedoch nicht als Empfänger.
-              </p>
-              <li>Dritter</li>
-              <p>
-                Dritter ist eine natürliche oder juristische Person, Behörde,
-                Einrichtung oder andere Stelle außer der betroffenen Person, dem
-                Verantwortlichen, dem Auftragsverarbeiter und den Personen, die
-                unter der unmittelbaren Verantwortung des Verantwortlichen oder
-                des Auftragsverarbeiters befugt sind, die personenbezogenen
-                Daten zu verarbeiten.
-              </p>
-              <li>Einwilligung</li>
-              <p>
-                Einwilligung ist jede von der betroffenen Person freiwillig für
-                den bestimmten Fall in informierter Weise und unmissverständlich
-                abgegebene Willensbekundung in Form einer Erklärung oder einer
-                sonstigen eindeutigen bestätigenden Handlung, mit der die
-                betroffene Person zu verstehen gibt, dass sie mit der
-                Verarbeitung der sie betreffenden personenbezogenen Daten
-                einverstanden ist.
-              </p>
-            </ul>
-          </div>
-          <h2>
-            2. Name und Anschrift des für die Verarbeitung Verantwortlichen
-          </h2>
+          <p>
+            Wir halten uns beim Umgang mit Ihren personenbezogenen Daten (wie
+            Name, Adresse, E-Mail oder Telefonnummer) stets an die geltenden
+            Datenschutzgesetze. Mit dieser Datenschutzerklärung informieren wir
+            Sie darüber, welche Daten wir verarbeiten. Außerdem erfahren Sie in
+            dieser Datenschutzerklärung, welche Betroffenenrechte Sie haben.
+          </p>
+          <p>
+            Wir haben unterschiedliche technische und organisatorische Maßnahmen
+            ergriffen, um Ihre Daten auf unseren Webseiten bestmöglich zu
+            schützen. Trotzdem gibt es im Internet immer Risiken, und ein
+            vollständiger Schutz ist nicht möglich. Deshalb können Sie uns Ihre
+            personenbezogenen Daten auch auf anderen Wegen, zum Beispiel
+            telefonisch, übermitteln, wenn Sie das vorziehen.
+          </p>
+          <p>
+            Diese Datenschutzerklärung dient nicht nur zur Erfüllung der
+            Pflichten aus der DS-GVO und zur Einhaltung des Rechts der
+            Mitgliedstaaten der Europäischen Union (EU) und des Europäischen
+            Wirtschaftsraums (EWR). Diese Datenschutzerklärung soll auch der
+            Einhaltung der Rechtsvorschriften, wie etwa aus Großbritannien
+            (UK-GDPR), Schweizer Bundesgesetz über den Datenschutz und Schweizer
+            Datenschutzverordnung (DSG, DSV), California Consumer Privacy Act
+            (CCPA/CPRA), Chinas Personal Information Protection Law (PIPL),
+            Delaware Personal Data Privacy Act (DPDPA), Tennessee Information
+            Protection Act (TIPA), Minnesota Consumer Data Privacy Act (MCDPA),
+            Iowa Act Relating to Consumer Data Protection (ICDPA), Maryland
+            Online Data Privacy Act (MODPA), Nebraska Data Privacy Act (NDPA),
+            New Hampshire Consumer Data Privacy Law (SB255), New Jersey Data
+            Privacy Law (SB332), South Carolina Consumer Privacy Bill (House
+            Bill 4696) und anderer globaler Datenschutzvorschriften dienen und
+            entsprechend interpretiert werden. Die nachstehende
+            Datenschutzerklärung ist für jedes Land, jeden Staat oder
+            Bundesstaat so auszulegen, dass die verwendeten Begrifflichkeiten
+            und Rechtsgrundlagen, denen im jeweiligen Staat oder Bundesstaat
+            genutzten Begriffen und Rechtsgrundlagen entsprechen.
+          </p>
+          <p>
+            Aus Gründen der besseren Lesbarkeit wird auf unseren Webseiten, in
+            Veröffentlichungen, in der Kommunikation und in unserer
+            Datenschutzerklärung auf die gleichzeitige Verwendung der
+            Sprachformen männlich, weiblich, divers und andere geschlechtliche
+            Identitäten (m/w/d/andere) verzichtet. Alle verwendeten
+            Formulierungen gelten gleichermaßen für alle Geschlechter.
+          </p>
+          <p>
+            Für Verbesserungsvorschläge hinsichtlich der Texte in dieser
+            Datenschutzerklärung, oder wenn Sie einen Externen
+            Datenschutzbeauftragten benötigen, wenden Sie sich bitte an den
+            Urheber der Texte:
+            {" "}
+            <a
+              href="https://www.linkedin.com/in/heikomaniero/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Prof. Dr. h.c. Heiko Jonny Maniero, LL.B., LL.M. mult., M.L.E.
+            </a>
+            .
+          </p>
+          <h2>1. Definitionen</h2>
+          <p>
+            In unserer Datenschutzerklärung verwenden wir spezielle Begriffe aus
+            verschiedenen Datenschutzgesetzen. Wir möchten, dass unsere
+            Erklärung leicht verständlich ist, und erklären deshalb vorab diese
+            Begrifflichkeiten.
+          </p>
+          <p>
+            Nachstehende Definitionen sind gegebenenfalls anhand der
+            Rechtsprechung des Gerichts der Europäischen Union (EuG), des
+            Europäischen Gerichtshofs (EuGH), des Schweizerischen Bundesgerichts
+            (BGE), des Supreme Court of the United Kingdom (UKSC) oder anhand
+            von nationalen Datenschutzgesetzen oder nationaler Rechtsprechung
+            eines Staates oder Bundesstaates, inklusive aber nicht limitiert auf
+            Kalifornien, inklusive Richterrecht, auch unter Common Law,
+            auszulegen oder zu erweitern, wenn dies für die Rechtsanwendung im
+            Einzelfall erforderlich ist.
+          </p>
+          <p>
+            Wir verwenden in dieser Datenschutzerklärung unter anderem die
+            folgenden Begriffe:
+          </p>
+          <p>a) personenbezogene Daten</p>
+          <p>
+            Personenbezogene Daten sind alle Informationen, die sich auf eine
+            identifizierte oder identifizierbare natürliche Person (im Folgenden
+            gegebenenfalls „betroffene Person“) beziehen. Als identifizierbar
+            wird eine natürliche Person angesehen, die direkt oder indirekt,
+            insbesondere mittels Zuordnung zu einer Kennung wie einem Namen, zu
+            einer Kennnummer, zu Standortdaten, zu einer Online-Kennung oder zu
+            einem oder mehreren besonderen Merkmalen, die Ausdruck der
+            physischen, physiologischen, genetischen, psychischen,
+            wirtschaftlichen, kulturellen oder sozialen Identität dieser
+            natürlichen Person sind, identifiziert werden kann, oder die
+            aufgrund von nationalen Datenschutzgesetzen oder der nationalen
+            Rechtsprechung eines Staates oder Bundesstaates, inklusive
+            Richterrecht, auch unter Common Law, als solche angesehen werden
+            müssen.
+          </p>
+          <p>b) betroffene Person</p>
+          <p>
+            Betroffene Person ist jede identifizierte oder identifizierbare
+            natürliche Person, deren personenbezogene Daten von dem
+            Verantwortlichen, einem Auftragsverarbeiter, einer internationalen
+            Organisation oder einem anderen Datenempfänger verarbeitet werden,
+            und Personen die aufgrund von nationalen Datenschutzgesetzen oder
+            der nationalen Rechtsprechung eines Staates oder Bundesstaates,
+            inklusive Richterrecht, auch unter Common Law, als solche angesehen
+            werden müssen.
+          </p>
+          <p>c) Verarbeitung</p>
+          <p>
+            Verarbeitung ist jeder mit oder ohne Hilfe automatisierter Verfahren
+            ausgeführte Vorgang oder jede solche Vorgangsreihe im Zusammenhang
+            mit personenbezogenen Daten wie das Erheben, das Erfassen, die
+            Organisation, das Ordnen, die Speicherung, die Anpassung oder
+            Veränderung, das Auslesen, das Abfragen, die Verwendung, die
+            Offenlegung durch Übermittlung, Verbreitung oder eine andere Form
+            der Bereitstellung, der Abgleich oder die Verknüpfung, die
+            Einschränkung, das Löschen oder die Vernichtung.
+          </p>
+          <p>d) Einschränkung der Verarbeitung</p>
+          <p>
+            Einschränkung der Verarbeitung ist die Markierung gespeicherter
+            personenbezogener Daten mit dem Ziel, ihre künftige Verarbeitung
+            einzuschränken.
+          </p>
+          <p>e) Profiling</p>
+          <p>
+            Profiling ist jede Art der automatisierten Verarbeitung
+            personenbezogener Daten, die darin besteht, dass die
+            personenbezogenen Daten verwendet werden, um bestimmte persönliche
+            Aspekte, die sich auf eine natürliche Person beziehen, zu bewerten,
+            insbesondere, um Aspekte bezüglich Arbeitsleistung, wirtschaftlicher
+            Lage, Gesundheit, persönlicher Vorlieben, Interessen,
+            Zuverlässigkeit, Verhalten, Aufenthaltsort oder Ortswechsel der
+            natürlichen Person zu analysieren oder vorherzusagen.
+          </p>
+          <p>f) Pseudonymisierung</p>
+          <p>
+            Pseudonymisierung ist die Verarbeitung personenbezogener Daten in
+            einer Weise, auf welche die personenbezogenen Daten ohne
+            Hinzuziehung zusätzlicher Informationen nicht mehr einer
+            spezifischen betroffenen Person zugeordnet werden können, sofern
+            diese zusätzlichen Informationen gesondert aufbewahrt werden und
+            technischen und organisatorischen Maßnahmen unterliegen, die
+            gewährleisten, dass die personenbezogenen Daten nicht einer
+            identifizierten oder identifizierbaren natürlichen Person zugewiesen
+            werden.
+          </p>
+          <p>g) Verantwortlicher</p>
+          <p>
+            Verantwortlicher ist die natürliche oder juristische Person,
+            Behörde, Einrichtung oder andere Stelle, die allein oder gemeinsam
+            mit anderen über die Zwecke und Mittel der Verarbeitung von
+            personenbezogenen Daten entscheidet. Sind die Zwecke und Mittel der
+            Verarbeitung durch das Unionsrecht oder das Recht der
+            Mitgliedstaaten vorgegeben, so kann der Verantwortliche
+            beziehungsweise können die bestimmten Kriterien seiner Benennung
+            nach dem Unionsrecht oder dem Recht der Mitgliedstaaten vorgesehen
+            werden.
+          </p>
+          <p>h) Auftragsverarbeiter</p>
+          <p>
+            Auftragsverarbeiter ist eine natürliche oder juristische Person,
+            Behörde, Einrichtung oder andere Stelle, die personenbezogene Daten
+            im Auftrag des Verantwortlichen verarbeitet.
+          </p>
+          <p>i) Empfänger</p>
+          <p>
+            Empfänger ist eine natürliche oder juristische Person, Behörde,
+            Einrichtung oder andere Stelle, der personenbezogene Daten
+            offengelegt werden, unabhängig davon, ob es sich bei ihr um einen
+            Dritten handelt oder nicht. Behörden, die im Rahmen eines bestimmten
+            Untersuchungsauftrags nach dem Unionsrecht oder dem Recht der
+            Mitgliedstaaten möglicherweise personenbezogene Daten erhalten,
+            gelten jedoch nicht als Empfänger.
+          </p>
+          <p>j) Dritter</p>
+          <p>
+            Dritter ist eine natürliche oder juristische Person, Behörde,
+            Einrichtung oder andere Stelle außer der betroffenen Person, dem
+            Verantwortlichen, dem Auftragsverarbeiter und den Personen, die
+            unter der unmittelbaren Verantwortung des Verantwortlichen oder des
+            Auftragsverarbeiters befugt sind, die personenbezogenen Daten zu
+            verarbeiten.
+          </p>
+          <p>k) Einwilligung</p>
+          <p>
+            Einwilligung ist jede von der betroffenen Person freiwillig für den
+            bestimmten Fall in informierter Weise und unmissverständlich
+            abgegebene Willensbekundung in Form einer Erklärung oder einer
+            sonstigen eindeutigen bestätigenden Handlung, mit der die betroffene
+            Person zu verstehen gibt, dass sie mit der Verarbeitung der sie
+            betreffenden personenbezogenen Daten einverstanden ist.
+          </p>
+          <h2>2. Name und Anschrift des Verantwortlichen</h2>
           <p>
             Verantwortlicher im Sinne der Datenschutz-Grundverordnung, sonstiger
-            in den Mitgliedstaaten der Europäischen Union geltenden
-            Datenschutzgesetze und anderer Bestimmungen mit
-            datenschutzrechtlichem Charakter ist die:
+            in den Mitgliedstaaten der Europäischen Union und im Europäischen
+            Wirtschaftsraum geltenden Datenschutzgesetze, der britischen
+            Datenschutzgesetze, der Schweizer Datenschutzgesetze (DSG, DSV), der
+            kalifornischen Datenschutzgesetze (CCPA/CPRA), des chinesischen
+            Datenschutzrechts (PIPL), sowie internationaler Gesetze und anderer
+            Bestimmungen mit datenschutzrechtlichem Charakter ist die:
           </p>
-          <div className="privac-company">
+          <div className="privacy-company">
             <p>ASN Gebäudemanagement</p>
-            <p>Radivojac Slavisa</p>
-            <p>Eckstraße 7 </p>
+            <p>Inhaber: Slavisa Radivojac</p>
+            <p>Eckstraße 7</p>
             <p>89250 Senden</p>
-            <p>Germany</p>
+            <p>Tel.: +49 17684560147</p>
             <p>
               E-Mail: <span id="imprint-email">info@asn-ulm.de</span>
             </p>
             <p>
-              Website: <span id="imprint-email">www.asn-ulm.de</span>
+              Website:
+              {" "}
+              <a
+                href="https://asn-ulm.de"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                https://asn-ulm.de
+              </a>
             </p>
           </div>
-          <h2>3. Cookies</h2>
+          <h2>3. Erfassung von allgemeinen Daten und Informationen</h2>
           <p>
-            Die Internetseiten der ASN Gebaeudemanagement verwenden Cookies.
-            Cookies sind Textdateien, welche über einen Internetbrowser auf
-            einem Computersystem abgelegt und gespeichert werden.
-            <br></br>
-            <br></br>
-            Zahlreiche Internetseiten und Server verwenden Cookies. Viele
-            Cookies enthalten eine sogenannte Cookie-ID. Eine Cookie-ID ist eine
-            eindeutige Kennung des Cookies. Sie besteht aus einer Zeichenfolge,
-            durch welche Internetseiten und Server dem konkreten Internetbrowser
-            zugeordnet werden können, in dem das Cookie gespeichert wurde. Dies
-            ermöglicht es den besuchten Internetseiten und Servern, den
-            individuellen Browser der betroffenen Person von anderen
-            Internetbrowsern, die andere Cookies enthalten, zu unterscheiden.
-            Ein bestimmter Internetbrowser kann über die eindeutige Cookie-ID
-            wiedererkannt und identifiziert werden.
-            <br></br>
-            <br></br>
-            Durch den Einsatz von Cookies kann die ASN Gebaeudemanagement den
-            Nutzern dieser Internetseite nutzerfreundlichere Services
-            bereitstellen, die ohne die Cookie-Setzung nicht möglich wären.
-            <br></br>
-            <br></br>
-            Mittels eines Cookies können die Informationen und Angebote auf
-            unserer Internetseite im Sinne des Benutzers optimiert werden.
-            Cookies ermöglichen uns, wie bereits erwähnt, die Benutzer unserer
-            Internetseite wiederzuerkennen. Zweck dieser Wiedererkennung ist es,
-            den Nutzern die Verwendung unserer Internetseite zu erleichtern. Der
-            Benutzer einer Internetseite, die Cookies verwendet, muss
-            beispielsweise nicht bei jedem Besuch der Internetseite erneut seine
-            Zugangsdaten eingeben, weil dies von der Internetseite und dem auf
-            dem Computersystem des Benutzers abgelegten Cookie übernommen wird.
-            Ein weiteres Beispiel ist das Cookie eines Warenkorbes im
-            Online-Shop. Der Online-Shop merkt sich die Artikel, die ein Kunde
-            in den virtuellen Warenkorb gelegt hat, über ein Cookie.
-            <br></br>
-            <br></br>
-            Die betroffene Person kann die Setzung von Cookies durch unsere
-            Internetseite jederzeit mittels einer entsprechenden Einstellung des
-            genutzten Internetbrowsers verhindern und damit der Setzung von
-            Cookies dauerhaft widersprechen. Ferner können bereits gesetzte
-            Cookies jederzeit über einen Internetbrowser oder andere
-            Softwareprogramme gelöscht werden. Dies ist in allen gängigen
-            Internetbrowsern möglich. Deaktiviert die betroffene Person die
-            Setzung von Cookies in dem genutzten Internetbrowser, sind unter
-            Umständen nicht alle Funktionen unserer Internetseite vollumfänglich
-            nutzbar.
-          </p>
-          <h2>4. Erfassung von allgemeinen Daten und Informationen</h2>
-          <p>
-            Die Internetseite der ASN Gebaeudemanagement erfasst mit jedem
-            Aufruf der Internetseite durch eine betroffene Person oder ein
-            automatisiertes System eine Reihe von allgemeinen Daten und
-            Informationen. Diese allgemeinen Daten und Informationen werden in
-            den Logfiles des Servers gespeichert. Erfasst werden können die (1)
-            verwendeten Browsertypen und Versionen, (2) das vom zugreifenden
-            System verwendete Betriebssystem, (3) die Internetseite, von welcher
-            ein zugreifendes System auf unsere Internetseite gelangt (sogenannte
+            Unsere Webseiten erfassen mit jedem Aufruf der Webseiten durch eine
+            betroffene Person oder ein automatisiertes System eine Reihe von
+            allgemeinen Daten und Informationen. Diese allgemeinen Daten und
+            Informationen werden in den Logfiles des jeweiligen Servers
+            gespeichert. Erfasst werden können unter anderem die (1) verwendeten
+            Browsertypen und Versionen, (2) das vom zugreifenden System
+            verwendete Betriebssystem, (3) die Webseite, von welcher ein
+            zugreifendes System auf unsere Webseiten gelangt (sogenannte
             Referrer), (4) die Unterwebseiten, welche über ein zugreifendes
-            System auf unserer Internetseite angesteuert werden, (5) das Datum
-            und die Uhrzeit eines Zugriffs auf die Internetseite, (6) eine
+            System auf unseren Webseiten angesteuert werden, (5) das Datum und
+            die Uhrzeit eines Zugriffs auf die Webseite, (6) eine
             Internet-Protokoll-Adresse (IP-Adresse), (7) der
             Internet-Service-Provider des zugreifenden Systems und (8) sonstige
             ähnliche Daten und Informationen, die der Gefahrenabwehr im Falle
             von Angriffen auf unsere informationstechnologischen Systeme dienen.
-            <br></br>
-            <br></br>
-            Bei der Nutzung dieser allgemeinen Daten und Informationen zieht die
-            ASN Gebaeudemanagement keine Rückschlüsse auf die betroffene Person.
-            Diese Informationen werden vielmehr benötigt, um (1) die Inhalte
-            unserer Internetseite korrekt auszuliefern, (2) die Inhalte unserer
-            Internetseite sowie die Werbung für diese zu optimieren, (3) die
-            dauerhafte Funktionsfähigkeit unserer informationstechnologischen
-            Systeme und der Technik unserer Internetseite zu gewährleisten sowie
-            (4) um Strafverfolgungsbehörden im Falle eines Cyberangriffes die
-            zur Strafverfolgung notwendigen Informationen bereitzustellen. Diese
-            anonym erhobenen Daten und Informationen werden durch die ASN
-            Gebaeudemanagement daher einerseits statistisch und ferner mit dem
-            Ziel ausgewertet, den Datenschutz und die Datensicherheit in unserem
-            Unternehmen zu erhöhen, um letztlich ein optimales Schutzniveau für
-            die von uns verarbeiteten personenbezogenen Daten sicherzustellen.
-            Die anonymen Daten der Server-Logfiles werden getrennt von allen
-            durch eine betroffene Person angegebenen personenbezogenen Daten
-            gespeichert.
           </p>
-          <h2>5. Kontaktmöglichkeit über die Internetseite</h2>
           <p>
-            Die Internetseite der ASN Gebaeudemanagement enthält aufgrund von
-            gesetzlichen Vorschriften Angaben, die eine schnelle elektronische
+            Bei der Nutzung dieser allgemeinen Daten und Informationen ziehen
+            wir keine Rückschlüsse auf die betroffene Person. Diese
+            Informationen werden vielmehr benötigt, um (1) die Inhalte unserer
+            Webseiten korrekt auszuliefern, (2) die Inhalte unserer Webseiten
+            sowie die Werbung für diese zu optimieren, (3) die dauerhafte
+            Funktionsfähigkeit unserer informationstechnologischen Systeme und
+            der Technik unserer Webseiten zu gewährleisten sowie (4) um
+            Strafverfolgungsbehörden im Falle eines Cyberangriffes die zur
+            Strafverfolgung notwendigen Informationen bereitzustellen. Diese
+            anonym erhobenen Daten und Informationen werden durch uns daher
+            einerseits statistisch und ferner mit dem Ziel ausgewertet, den
+            Datenschutz und die Datensicherheit in unserem Unternehmen zu
+            erhöhen, um letztlich ein optimales Schutzniveau für die von uns
+            verarbeiteten personenbezogenen Daten sicherzustellen. Die Daten der
+            Server-Logfiles werden getrennt von allen durch eine betroffene
+            Person angegebenen personenbezogenen Daten gespeichert.
+          </p>
+          <p>
+            Zweck der Verarbeitung ist die Gefahrenabwehr und die Gewährleistung
+            der IT-Sicherheit, sowie die vorerwähnten Zwecke. Rechtsgrundlage
+            ist Art. 6 (1) (f) DS-GVO. Unser berechtigtes Interesse ist
+            insbesondere der Schutz unserer informationstechnologischen Systeme.
+            Die Löschung der Logfiles erfolgt, nachdem die angegebenen Zwecke
+            erreicht wurden.
+          </p>
+          <h2>
+            4. Kontaktmöglichkeit über die Webseite und andere
+            Datenübermittlungen und Ihre Einwilligung
+          </h2>
+          <p>
+            Unsere Webseiten enthalten Angaben, die eine schnelle elektronische
             Kontaktaufnahme zu unserem Unternehmen sowie eine unmittelbare
             Kommunikation mit uns ermöglichen, was ebenfalls eine allgemeine
-            Adresse der sogenannten elektronischen Post (E-Mail-Adresse)
-            umfasst. Sofern eine betroffene Person per E-Mail oder über ein
-            Kontaktformular den Kontakt mit dem für die Verarbeitung
-            Verantwortlichen aufnimmt, werden die von der betroffenen Person
-            übermittelten personenbezogenen Daten automatisch gespeichert.
-            Solche auf freiwilliger Basis von einer betroffenen Person an den
-            für die Verarbeitung Verantwortlichen übermittelten
-            personenbezogenen Daten werden für Zwecke der Bearbeitung oder der
-            Kontaktaufnahme zur betroffenen Person gespeichert. Es erfolgt keine
-            Weitergabe dieser personenbezogenen Daten an Dritte.
+            Adresse der sogenannten elektronischen Post (E-Mail-Adresse) und
+            ggf. eine Telefonnummer umfasst. Sofern eine betroffene Person per
+            E-Mail, über ein Kontaktformular, über ein Eingabeformular oder
+            anderweitig mit uns Kontakt aufnimmt, werden die von der betroffenen
+            Person übermittelten personenbezogenen Daten automatisch
+            gespeichert. Solche auf freiwilliger Basis von einer betroffenen
+            Person an uns übermittelten personenbezogenen Daten werden für
+            Zwecke der Bearbeitung oder der Kontaktaufnahme zur betroffenen
+            Person verarbeitet.
+          </p>
+          <p>
+            Für die Übermittlung, Speicherung und Verarbeitung Ihrer
+            Kontaktdaten und Anfragen und die Kontaktaufnahme holen wir Ihre
+            Einwilligung nach Art. 6 (1) (a) DS-GVO und Art. 49 (1) (1) (a)
+            DS-GVO wie folgt ein:
+          </p>
+          <p>
+            <strong>
+              Mit der Übermittlung Ihrer personenbezogenen Daten willigen Sie
+              freiwillig in die Verarbeitung Ihrer eingegebenen oder
+              übermittelten personenbezogenen Daten zu Zwecken der Bearbeitung
+              der Anfrage und in die Kontaktaufnahme ein. Indem Sie Ihre Daten
+              an uns übermitteln, erteilen Sie auch freiwillig eine
+              ausdrückliche Einwilligung gem. Art. 49 (1) (1) (a) DS-GVO in
+              Datenübermittlungen an Drittländer zu den und durch die in dieser
+              Datenschutzerklärung genannten Unternehmen und die genannten
+              Zwecke, insbesondere für solche Übermittlungen an Drittländer für
+              die ein oder kein Angemessenheitsbeschluss der EU/EWR vorliegt
+              sowie an Unternehmen oder sonstige Stellen, die einem bestehenden
+              Angemessenheitsbeschluss nicht aufgrund einer Selbstzertifizierung
+              oder anderer Beitrittskriterien unterfallen, und in denen oder für
+              die erhebliche Risiken und keine geeigneten Garantien für den
+              Schutz Ihrer personenbezogenen Daten bestehen (z.B. wegen § 702
+              FISA, Executive Order EO12333 und dem CloudAct in den USA). Bei
+              Abgabe Ihrer freiwilligen und ausdrücklichen Einwilligung war
+              Ihnen bekannt, dass in Drittländern unter Umständen kein
+              angemessenes Datenschutzniveau gegeben ist und das Ihre
+              Betroffenenrechte gegebenenfalls nicht durchgesetzt werden können.
+              Sie können Ihre datenschutzrechtliche Einwilligung jederzeit mit
+              Wirkung für die Zukunft widerrufen. Durch den Widerruf der
+              Einwilligung wird die Rechtmäßigkeit der aufgrund der Einwilligung
+              bis zum Widerruf erfolgten Verarbeitung nicht berührt. Mit einer
+              einzelnen Handlung (der Eingabe und Übermittlung), erteilen Sie
+              mehrere Einwilligungen. Dabei handelt es sich sowohl um
+              Einwilligungen nach dem EU/EWR-Datenschutzrecht als auch um die
+              des CCPA/CPRA, ePrivacy und Telemedienrechts, und anderer
+              internationaler Rechtsvorschriften, die unter anderem als
+              Rechtsgrundlage für eine geplante weitere Verarbeitung Ihrer
+              personenbezogenen Daten erforderlich sind. Mit Ihrer Handlung
+              bestätigen Sie ebenfalls, diese Datenschutzerklärung gelesen und
+              zur Kenntnis genommen zu haben.
+            </strong>
           </p>
           <h2>
-            6. Routinemäßige Löschung und Sperrung von personenbezogenen Daten
+            5. Routinemäßige Löschung und Einschränkung von personenbezogenen
+            Daten
           </h2>
           <p>
-            Der für die Verarbeitung Verantwortliche verarbeitet und speichert
-            personenbezogene Daten der betroffenen Person nur für den Zeitraum,
-            der zur Erreichung des Speicherungszwecks erforderlich ist oder
-            sofern dies durch den Europäischen Richtlinien- und Verordnungsgeber
-            oder einen anderen Gesetzgeber in Gesetzen oder Vorschriften,
-            welchen der für die Verarbeitung Verantwortliche unterliegt,
-            vorgesehen wurde.
-            <br></br>
-            <br></br>
-            Entfällt der Speicherungszweck oder läuft eine vom Europäischen
+            Wir verarbeiten und speichern personenbezogene Daten für den
+            Zeitraum, der zur Erreichung des Zwecks der Verarbeitung
+            erforderlich ist oder sofern dies durch den Europäischen
+            Richtlinien- und Verordnungsgeber oder einen anderen Gesetzgeber in
+            Gesetzen oder Vorschriften, welchen wir unterliegen, vorgesehen
+            wurde, oder solange eine Rechtsgrundlage für die Verarbeitung
+            besteht.
+          </p>
+          <p>
+            Entfällt der Zweck der Verarbeitung oder läuft eine vom Europäischen
             Richtlinien- und Verordnungsgeber oder einem anderen zuständigen
-            Gesetzgeber vorgeschriebene Speicherfrist ab, werden die
-            personenbezogenen Daten routinemäßig und entsprechend den
-            gesetzlichen Vorschriften gesperrt oder gelöscht.
+            Gesetzgeber vorgeschriebene Speicherfrist ab, oder entfällt die
+            Rechtsgrundlage für die Verarbeitung, werden die personenbezogenen
+            Daten routinemäßig und entsprechend den gesetzlichen Vorschriften
+            eingeschränkt oder gelöscht.
           </p>
-          <h2>7. Rechte der betroffenen Person</h2>
-          <div className="right">
-            <p></p>
-            <ul>
-              <li>Recht auf Bestätigung</li>
-              <p>
-                Jede betroffene Person hat das vom Europäischen Richtlinien- und
-                Verordnungsgeber eingeräumte Recht, von dem für die Verarbeitung
-                Verantwortlichen eine Bestätigung darüber zu verlangen, ob sie
-                betreffende personenbezogene Daten verarbeitet werden. Möchte
-                eine betroffene Person dieses Bestätigungsrecht in Anspruch
-                nehmen, kann sie sich hierzu jederzeit an einen Mitarbeiter des
-                für die Verarbeitung Verantwortlichen wenden.
-              </p>
-              <li>Recht auf Auskunft</li>
-              <p>
-                Jede von der Verarbeitung personenbezogener Daten betroffene
-                Person hat das vom Europäischen Richtlinien- und
-                Verordnungsgeber gewährte Recht, jederzeit von dem für die
-                Verarbeitung Verantwortlichen unentgeltliche Auskunft über die
-                zu seiner Person gespeicherten personenbezogenen Daten und eine
-                Kopie dieser Auskunft zu erhalten. Ferner hat der Europäische
-                Richtlinien- und Verordnungsgeber der betroffenen Person
-                Auskunft über folgende Informationen zugestanden:
-              </p>
-              <div className="right-list">
-                <p>die Verarbeitungszwecke</p>
-                <p>
-                  die Kategorien personenbezogener Daten, die verarbeitet werden
-                </p>
-                <p>
-                  die Empfänger oder Kategorien von Empfängern, gegenüber denen
-                  die personenbezogenen Daten offengelegt worden sind oder noch
-                  offengelegt werden, insbesondere bei Empfängern in
-                  Drittländern oder bei internationalen Organisationen
-                </p>
-                <p>
-                  falls möglich die geplante Dauer, für die die
-                  personenbezogenen Daten gespeichert werden, oder, falls dies
-                  nicht möglich ist, die Kriterien für die Festlegung dieser
-                  Dauer
-                </p>
-                <p>
-                  das Bestehen eines Rechts auf Berichtigung oder Löschung der
-                  sie betreffenden personenbezogenen Daten oder auf
-                  Einschränkung der Verarbeitung durch den Verantwortlichen oder
-                  eines Widerspruchsrechts gegen diese Verarbeitung
-                </p>
-                <p>
-                  das Bestehen eines Beschwerderechts bei einer Aufsichtsbehörde
-                </p>
-                <p>
-                  wenn die personenbezogenen Daten nicht bei der betroffenen
-                  Person erhoben werden: Alle verfügbaren Informationen über die
-                  Herkunft der Daten
-                </p>
-                <p>
-                  das Bestehen einer automatisierten Entscheidungsfindung
-                  einschließlich Profiling gemäß Artikel 22 Abs.1 und 4 DS-GVO
-                  und — zumindest in diesen Fällen — aussagekräftige
-                  Informationen über die involvierte Logik sowie die Tragweite
-                  und die angestrebten Auswirkungen einer derartigen
-                  Verarbeitung für die betroffene Person
-                </p>
-              </div>
-              <p>
-                Ferner steht der betroffenen Person ein Auskunftsrecht darüber
-                zu, ob personenbezogene Daten an ein Drittland oder an eine
-                internationale Organisation übermittelt wurden. Sofern dies der
-                Fall ist, so steht der betroffenen Person im Übrigen das Recht
-                zu, Auskunft über die geeigneten Garantien im Zusammenhang mit
-                der Übermittlung zu erhalten.
-                <br></br>
-                <br></br>
-                Möchte eine betroffene Person dieses Auskunftsrecht in Anspruch
-                nehmen, kann sie sich hierzu jederzeit an einen Mitarbeiter des
-                für die Verarbeitung Verantwortlichen wenden
-              </p>
-              <li>Recht auf Berichtigung</li>
-              <p>
-                Jede von der Verarbeitung personenbezogener Daten betroffene
-                Person hat das vom Europäischen Richtlinien- und
-                Verordnungsgeber gewährte Recht, die unverzügliche Berichtigung
-                sie betreffender unrichtiger personenbezogener Daten zu
-                verlangen. Ferner steht der betroffenen Person das Recht zu,
-                unter Berücksichtigung der Zwecke der Verarbeitung, die
-                Vervollständigung unvollständiger personenbezogener Daten — auch
-                mittels einer ergänzenden Erklärung — zu verlangen.
-                <br></br>
-                <br></br>
-                Möchte eine betroffene Person dieses Berichtigungsrecht in
-                Anspruch nehmen, kann sie sich hierzu jederzeit an einen
-                Mitarbeiter des für die Verarbeitung Verantwortlichen wenden.
-              </p>
-              <li>Recht auf Löschung (Recht auf Vergessen werden)</li>
-              <p>
-                Jede von der Verarbeitung personenbezogener Daten betroffene
-                Person hat das vom Europäischen Richtlinien- und
-                Verordnungsgeber gewährte Recht, von dem Verantwortlichen zu
-                verlangen, dass die sie betreffenden personenbezogenen Daten
-                unverzüglich gelöscht werden, sofern einer der folgenden Gründe
-                zutrifft und soweit die Verarbeitung nicht erforderlich ist:
-              </p>
-              <div className="righ-list">
-                <p>
-                  Die personenbezogenen Daten wurden für solche Zwecke erhoben
-                  oder auf sonstige Weise verarbeitet, für welche sie nicht mehr
-                  notwendig sind.
-                </p>
-                <p>
-                  Die betroffene Person widerruft ihre Einwilligung, auf die
-                  sich die Verarbeitung gemäß Art. 6 Abs. 1 Buchstabe a DS-GVO
-                  oder Art. 9 Abs. 2 Buchstabe a DS-GVO stützte, und es fehlt an
-                  einer anderweitigen Rechtsgrundlage für die Verarbeitung.
-                </p>
-                <p>
-                  Die betroffene Person legt gemäß Art. 21 Abs. 1 DS-GVO
-                  Widerspruch gegen die Verarbeitung ein, und es liegen keine
-                  vorrangigen berechtigten Gründe für die Verarbeitung vor, oder
-                  die betroffene Person legt gemäß Art. 21 Abs. 2 DS-GVO
-                  Widerspruch gegen die Verarbeitung ein.
-                </p>
-                <p>
-                  Die personenbezogenen Daten wurden unrechtmäßig verarbeitet.
-                </p>
-                <p>
-                  Die Löschung der personenbezogenen Daten ist zur Erfüllung
-                  einer rechtlichen Verpflichtung nach dem Unionsrecht oder dem
-                  Recht der Mitgliedstaaten erforderlich, dem der
-                  Verantwortliche unterliegt.
-                </p>
-                <p>
-                  Die personenbezogenen Daten wurden in Bezug auf angebotene
-                  Dienste der Informationsgesellschaft gemäß Art. 8 Abs. 1
-                  DS-GVO erhoben.
-                </p>
-              </div>
-              <p>
-                Sofern einer der oben genannten Gründe zutrifft und eine
-                betroffene Person die Löschung von personenbezogenen Daten, die
-                bei der ASN Gebaeudemanagement gespeichert sind, veranlassen
-                möchte, kann sie sich hierzu jederzeit an einen Mitarbeiter des
-                für die Verarbeitung Verantwortlichen wenden. Der Mitarbeiter
-                der ASN Gebaeudemanagement wird veranlassen, dass dem
-                Löschverlangen unverzüglich nachgekommen wird.
-                <br></br>
-                <br></br>
-                Wurden die personenbezogenen Daten von der ASN
-                Gebaeudemanagement öffentlich gemacht und ist unser Unternehmen
-                als Verantwortlicher gemäß Art. 17 Abs. 1 DS-GVO zur Löschung
-                der personenbezogenen Daten verpflichtet, so trifft die ASN
-                Gebaeudemanagement unter Berücksichtigung der verfügbaren
-                Technologie und der Implementierungskosten angemessene
-                Maßnahmen, auch technischer Art, um andere für die
-                Datenverarbeitung Verantwortliche, welche die veröffentlichten
-                personenbezogenen Daten verarbeiten, darüber in Kenntnis zu
-                setzen, dass die betroffene Person von diesen anderen für die
-                Datenverarbeitung Verantwortlichen die Löschung sämtlicher Links
-                zu diesen personenbezogenen Daten oder von Kopien oder
-                Replikationen dieser personenbezogenen Daten verlangt hat,
-                soweit die Verarbeitung nicht erforderlich ist. Der Mitarbeiter
-                der ASN Gebaeudemanagement wird im Einzelfall das Notwendige
-                veranlassen.
-              </p>
-              <li>Recht auf Einschränkung der Verarbeitung</li>
-              <p>
-                Jede von der Verarbeitung personenbezogener Daten betroffene
-                Person hat das vom Europäischen Richtlinien- und
-                Verordnungsgeber gewährte Recht, von dem Verantwortlichen die
-                Einschränkung der Verarbeitung zu verlangen, wenn eine der
-                folgenden Voraussetzungen gegeben ist:
-              </p>
-              <div className="right-list">
-                <p>
-                  Die Richtigkeit der personenbezogenen Daten wird von der
-                  betroffenen Person bestritten, und zwar für eine Dauer, die es
-                  dem Verantwortlichen ermöglicht, die Richtigkeit der
-                  personenbezogenen Daten zu überprüfen.
-                </p>
-                <p>
-                  Die Verarbeitung ist unrechtmäßig, die betroffene Person lehnt
-                  die Löschung der personenbezogenen Daten ab und verlangt
-                  stattdessen die Einschränkung der Nutzung der
-                  personenbezogenen Daten.
-                </p>
-                <p>
-                  Der Verantwortliche benötigt die personenbezogenen Daten für
-                  die Zwecke der Verarbeitung nicht länger, die betroffene
-                  Person benötigt sie jedoch zur Geltendmachung, Ausübung oder
-                  Verteidigung von Rechtsansprüchen.
-                </p>
-                <p>
-                  Die betroffene Person hat Widerspruch gegen die Verarbeitung
-                  gem. Art. 21 Abs. 1 DS-GVO eingelegt und es steht noch nicht
-                  fest, ob die berechtigten Gründe des Verantwortlichen
-                  gegenüber denen der betroffenen Person überwiegen.
-                </p>
-              </div>
-              <p>
-                Sofern eine der oben genannten Voraussetzungen gegeben ist und
-                eine betroffene Person die Einschränkung von personenbezogenen
-                Daten, die bei der ASN Gebaeudemanagement gespeichert sind,
-                verlangen möchte, kann sie sich hierzu jederzeit an einen
-                Mitarbeiter des für die Verarbeitung Verantwortlichen wenden.
-                Der Mitarbeiter der ASN Gebaeudemanagement wird die
-                Einschränkung der Verarbeitung veranlassen.
-              </p>
-              <li>Recht auf Datenübertragbarkeit</li>
-              <p>
-                Jede von der Verarbeitung personenbezogener Daten betroffene
-                Person hat das vom Europäischen Richtlinien- und
-                Verordnungsgeber gewährte Recht, die sie betreffenden
-                personenbezogenen Daten, welche durch die betroffene Person
-                einem Verantwortlichen bereitgestellt wurden, in einem
-                strukturierten, gängigen und maschinenlesbaren Format zu
-                erhalten. Sie hat außerdem das Recht, diese Daten einem anderen
-                Verantwortlichen ohne Behinderung durch den Verantwortlichen,
-                dem die personenbezogenen Daten bereitgestellt wurden, zu
-                übermitteln, sofern die Verarbeitung auf der Einwilligung gemäß
-                Art. 6 Abs. 1 Buchstabe a DS-GVO oder Art. 9 Abs. 2 Buchstabe a
-                DS-GVO oder auf einem Vertrag gemäß Art. 6 Abs. 1 Buchstabe b
-                DS-GVO beruht und die Verarbeitung mithilfe automatisierter
-                Verfahren erfolgt, sofern die Verarbeitung nicht für die
-                Wahrnehmung einer Aufgabe erforderlich ist, die im öffentlichen
-                Interesse liegt oder in Ausübung öffentlicher Gewalt erfolgt,
-                welche dem Verantwortlichen übertragen wurde.
-              </p>
-              <p>
-                Ferner hat die betroffene Person bei der Ausübung ihres Rechts
-                auf Datenübertragbarkeit gemäß Art. 20 Abs. 1 DS-GVO das Recht,
-                zu erwirken, dass die personenbezogenen Daten direkt von einem
-                Verantwortlichen an einen anderen Verantwortlichen übermittelt
-                werden, soweit dies technisch machbar ist und sofern hiervon
-                nicht die Rechte und Freiheiten anderer Personen beeinträchtigt
-                werden.
-              </p>
-              <p>
-                Zur Geltendmachung des Rechts auf Datenübertragbarkeit kann sich
-                die betroffene Person jederzeit an einen Mitarbeiter der ASN
-                Gebaeudemanagement wenden.
-              </p>
-              <li>Recht auf Widerspruch</li>
-              <p>
-                Jede von der Verarbeitung personenbezogener Daten betroffene
-                Person hat das vom Europäischen Richtlinien- und
-                Verordnungsgeber gewährte Recht, aus Gründen, die sich aus ihrer
-                besonderen Situation ergeben, jederzeit gegen die Verarbeitung
-                sie betreffender personenbezogener Daten, die aufgrund von Art.
-                6 Abs. 1 Buchstaben e oder f DS-GVO erfolgt, Widerspruch
-                einzulegen. Dies gilt auch für ein auf diese Bestimmungen
-                gestütztes Profiling.
-              </p>
-              <p>
-                Die ASN Gebaeudemanagement verarbeitet die personenbezogenen
-                Daten im Falle des Widerspruchs nicht mehr, es sei denn, wir
-                können zwingende schutzwürdige Gründe für die Verarbeitung
-                nachweisen, die den Interessen, Rechten und Freiheiten der
-                betroffenen Person überwiegen, oder die Verarbeitung dient der
-                Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen.
-              </p>
-              <p>
-                Verarbeitet die ASN Gebaeudemanagement personenbezogene Daten,
-                um Direktwerbung zu betreiben, so hat die betroffene Person das
-                Recht, jederzeit Widerspruch gegen die Verarbeitung der
-                personenbezogenen Daten zum Zwecke derartiger Werbung
-                einzulegen. Dies gilt auch für das Profiling, soweit es mit
-                solcher Direktwerbung in Verbindung steht. Widerspricht die
-                betroffene Person gegenüber der ASN Gebaeudemanagement der
-                Verarbeitung für Zwecke der Direktwerbung, so wird die ASN
-                Gebaeudemanagement die personenbezogenen Daten nicht mehr für
-                diese Zwecke verarbeiten.
-              </p>
-              <p>
-                Zudem hat die betroffene Person das Recht, aus Gründen, die sich
-                aus ihrer besonderen Situation ergeben, gegen die sie
-                betreffende Verarbeitung personenbezogener Daten, die bei der
-                ASN Gebaeudemanagement zu wissenschaftlichen oder historischen
-                Forschungszwecken oder zu statistischen Zwecken gemäß Art. 89
-                Abs. 1 DS-GVO erfolgen, Widerspruch einzulegen, es sei denn,
-                eine solche Verarbeitung ist zur Erfüllung einer im öffentlichen
-                Interesse liegenden Aufgabe erforderlich.
-              </p>
-              <p>
-                Zur Ausübung des Rechts auf Widerspruch kann sich die betroffene
-                Person direkt an jeden Mitarbeiter der ASN Gebaeudemanagement
-                oder einen anderen Mitarbeiter wenden. Der betroffenen Person
-                steht es ferner frei, im Zusammenhang mit der Nutzung von
-                Diensten der Informationsgesellschaft, ungeachtet der Richtlinie
-                2002/58/EG, ihr Widerspruchsrecht mittels automatisierter
-                Verfahren auszuüben, bei denen technische Spezifikationen
-                verwendet werden.
-              </p>
-              <li>
-                Automatisierte Entscheidungen im Einzelfall einschließlich
-                Profiling
-              </li>
-              <p>
-                Jede von der Verarbeitung personenbezogener Daten betroffene
-                Person hat das vom Europäischen Richtlinien- und
-                Verordnungsgeber gewährte Recht, nicht einer ausschließlich auf
-                einer automatisierten Verarbeitung — einschließlich Profiling —
-                beruhenden Entscheidung unterworfen zu werden, die ihr gegenüber
-                rechtliche Wirkung entfaltet oder sie in ähnlicher Weise
-                erheblich beeinträchtigt, sofern die Entscheidung (1) nicht für
-                den Abschluss oder die Erfüllung eines Vertrags zwischen der
-                betroffenen Person und dem Verantwortlichen erforderlich ist,
-                oder (2) aufgrund von Rechtsvorschriften der Union oder der
-                Mitgliedstaaten, denen der Verantwortliche unterliegt, zulässig
-                ist und diese Rechtsvorschriften angemessene Maßnahmen zur
-                Wahrung der Rechte und Freiheiten sowie der berechtigten
-                Interessen der betroffenen Person enthalten oder (3) mit
-                ausdrücklicher Einwilligung der betroffenen Person erfolgt.
-              </p>
-              <p>
-                Ist die Entscheidung (1) für den Abschluss oder die Erfüllung
-                eines Vertrags zwischen der betroffenen Person und dem
-                Verantwortlichen erforderlich oder (2) erfolgt sie mit
-                ausdrücklicher Einwilligung der betroffenen Person, trifft die
-                ASN Gebaeudemanagement angemessene Maßnahmen, um die Rechte und
-                Freiheiten sowie die berechtigten Interessen der betroffenen
-                Person zu wahren, wozu mindestens das Recht auf Erwirkung des
-                Eingreifens einer Person seitens des Verantwortlichen, auf
-                Darlegung des eigenen Standpunkts und auf Anfechtung der
-                Entscheidung gehört.
-              </p>
-              <p>
-                Möchte die betroffene Person Rechte mit Bezug auf automatisierte
-                Entscheidungen geltend machen, kann sie sich hierzu jederzeit an
-                einen Mitarbeiter des für die Verarbeitung Verantwortlichen
-                wenden.
-              </p>
-              <li>
-                Recht auf Widerruf einer datenschutzrechtlichen Einwilligung
-              </li>
-              <p>
-                Jede von der Verarbeitung personenbezogener Daten betroffene
-                Person hat das vom Europäischen Richtlinien- und
-                Verordnungsgeber gewährte Recht, eine Einwilligung zur
-                Verarbeitung personenbezogener Daten jederzeit zu widerrufen.
-              </p>
-              <p>
-                Möchte die betroffene Person ihr Recht auf Widerruf einer
-                Einwilligung geltend machen, kann sie sich hierzu jederzeit an
-                einen Mitarbeiter des für die Verarbeitung Verantwortlichen
-                wenden.
-              </p>
-            </ul>
+          <h2>6. Rechte der betroffenen Person nach der DS-GVO</h2>
+          <p>a) Recht auf Bestätigung</p>
+          <p>
+            Jede betroffene Person hat das Recht, von dem Verantwortlichen eine
+            Bestätigung darüber zu verlangen, ob sie betreffende
+            personenbezogene Daten verarbeitet werden.
+          </p>
+          <p>
+            Möchte eine betroffene Person dieses Recht in Anspruch nehmen, kann
+            sie sich hierzu jederzeit an uns wenden.
+          </p>
+          <p>b) Recht auf Auskunft</p>
+          <p>
+            Jede betroffene Person hat das Recht, jederzeit von dem
+            Verantwortlichen unentgeltliche Auskunft über die zu seiner Person
+            gespeicherten personenbezogenen Daten und eine Kopie dieser Daten zu
+            erhalten. Ferner hat der Europäische Richtlinien- und
+            Verordnungsgeber der betroffenen Person Auskunft über folgende
+            Informationen zugestanden:
+          </p>
+          <div className="right-list">
+            <p>• die Verarbeitungszwecke,</p>
+            <p>
+              • die Kategorien personenbezogener Daten, die verarbeitet werden,
+            </p>
+            <p>
+              • die Empfänger oder Kategorien von Empfängern, gegenüber denen
+              die personenbezogenen Daten offengelegt worden sind oder noch
+              offengelegt werden, insbesondere bei Empfängern in Drittländern
+              oder bei internationalen Organisationen,
+            </p>
+            <p>
+              • falls möglich die geplante Dauer, für die die personenbezogenen
+              Daten gespeichert werden, oder, falls dies nicht möglich ist, die
+              Kriterien für die Festlegung dieser Dauer,
+            </p>
+            <p>
+              • das Bestehen eines Rechts auf Berichtigung oder Löschung der sie
+              betreffenden personenbezogenen Daten oder auf Einschränkung der
+              Verarbeitung durch den Verantwortlichen oder eines
+              Widerspruchsrechts gegen diese Verarbeitung,
+            </p>
+            <p>
+              • das Bestehen eines Beschwerderechts bei einer Aufsichtsbehörde,
+            </p>
+            <p>
+              • wenn die personenbezogenen Daten nicht bei der betroffenen
+              Person erhoben werden: Alle verfügbaren Informationen über die
+              Herkunft der Daten,
+            </p>
+            <p>
+              • das Bestehen einer automatisierten Entscheidungsfindung
+              einschließlich Profiling gemäß Art. 22 (1) und (4) DS-GVO und —
+              zumindest in diesen Fällen — aussagekräftige Informationen über
+              die involvierte Logik sowie die Tragweite und die angestrebten
+              Auswirkungen einer derartigen Verarbeitung für die betroffene
+              Person.
+            </p>
           </div>
+          <p>
+            Ferner steht der betroffenen Person ein Auskunftsrecht darüber zu,
+            ob personenbezogene Daten an ein Drittland oder an eine
+            internationale Organisation übermittelt wurden. Sofern dies der Fall
+            ist, so steht der betroffenen Person im Übrigen das Recht zu,
+            Auskunft über die geeigneten Garantien im Zusammenhang mit der
+            Übermittlung zu erhalten.
+          </p>
+          <p>
+            Möchte eine betroffene Person dieses Recht in Anspruch nehmen, kann
+            sie sich hierzu jederzeit an uns wenden.
+          </p>
+          <p>c) Recht auf Berichtigung</p>
+          <p>
+            Jede betroffene Person hat das Recht, die unverzügliche Berichtigung
+            sie betreffender unrichtiger personenbezogener Daten zu verlangen.
+            Ferner steht der betroffenen Person das Recht zu, unter
+            Berücksichtigung der Zwecke der Verarbeitung, die Vervollständigung
+            unvollständiger personenbezogener Daten — auch mittels einer
+            ergänzenden Erklärung — zu verlangen.
+          </p>
+          <p>
+            Möchte eine betroffene Person dieses Recht in Anspruch nehmen, kann
+            sie sich hierzu jederzeit an uns wenden.
+          </p>
+          <p>d) Recht auf Löschung (Recht auf Vergessen werden)</p>
+          <p>
+            Jede betroffene Person hat das Recht, von dem Verantwortlichen zu
+            verlangen, dass die sie betreffenden personenbezogenen Daten
+            unverzüglich gelöscht werden, sofern einer der folgenden Gründe
+            zutrifft und soweit die Verarbeitung nicht erforderlich ist:
+          </p>
+          <div className="right-list">
+            <p>
+              • Die personenbezogenen Daten wurden für solche Zwecke erhoben
+              oder auf sonstige Weise verarbeitet, für welche sie nicht mehr
+              notwendig sind.
+            </p>
+            <p>
+              • Die betroffene Person widerruft ihre Einwilligung, auf die sich
+              die Verarbeitung gemäß Art. 6 (1) (a) DS-GVO oder Art. 9 (2) (a)
+              DS-GVO stützte, und es fehlt an einer anderweitigen
+              Rechtsgrundlage für die Verarbeitung.
+            </p>
+            <p>
+              • Die betroffene Person legt gemäß Art. 21 (1) DS-GVO Widerspruch
+              gegen die Verarbeitung ein, und es liegen keine vorrangigen
+              berechtigten Gründe für die Verarbeitung vor, oder die betroffene
+              Person legt gemäß Art. 21 (2) DS-GVO Widerspruch gegen die
+              Verarbeitung ein.
+            </p>
+            <p>
+              • Die personenbezogenen Daten wurden unrechtmäßig verarbeitet.
+            </p>
+            <p>
+              • Die Löschung der personenbezogenen Daten ist zur Erfüllung einer
+              rechtlichen Verpflichtung nach dem Unionsrecht oder dem Recht der
+              Mitgliedstaaten erforderlich, dem der Verantwortliche unterliegt.
+            </p>
+            <p>
+              • Die personenbezogenen Daten wurden in Bezug auf angebotene
+              Dienste der Informationsgesellschaft gemäß Art. 8 (1) DS-GVO
+              erhoben.
+            </p>
+          </div>
+          <p>
+            Sofern einer der oben genannten Gründe zutrifft und eine betroffene
+            Person die Löschung von personenbezogenen Daten, die bei uns
+            gespeichert sind, veranlassen möchte, kann sie sich hierzu jederzeit
+            an uns wenden.
+          </p>
+          <p>
+            Wurden die personenbezogenen Daten von uns öffentlich gemacht und
+            ist unsere Organisation als Verantwortlicher gemäß Art. 17 (1)
+            DS-GVO zur Löschung der personenbezogenen Daten verpflichtet, so
+            treffen wir unter Berücksichtigung der verfügbaren Technologie und
+            der Implementierungskosten angemessene Maßnahmen, auch technischer
+            Art, um andere Verantwortliche, welche die veröffentlichten
+            personenbezogenen Daten verarbeiten, darüber in Kenntnis zu setzen,
+            dass die betroffene Person von diesen anderen Verantwortlichen die
+            Löschung sämtlicher Links zu diesen personenbezogenen Daten oder von
+            Kopien oder Replikationen dieser personenbezogenen Daten verlangt
+            hat, soweit die Verarbeitung nicht erforderlich ist.
+          </p>
+          <p>e) Recht auf Einschränkung der Verarbeitung</p>
+          <p>
+            Jede betroffene Person hat das Recht, von dem Verantwortlichen die
+            Einschränkung der Verarbeitung zu verlangen, wenn eine der folgenden
+            Voraussetzungen gegeben ist:
+          </p>
+          <div className="right-list">
+            <p>
+              • Die Richtigkeit der personenbezogenen Daten wird von der
+              betroffenen Person bestritten, und zwar für eine Dauer, die es dem
+              Verantwortlichen ermöglicht, die Richtigkeit der personenbezogenen
+              Daten zu überprüfen.
+            </p>
+            <p>
+              • Die Verarbeitung ist unrechtmäßig, die betroffene Person lehnt
+              die Löschung der personenbezogenen Daten ab und verlangt
+              stattdessen die Einschränkung der Nutzung der personenbezogenen
+              Daten.
+            </p>
+            <p>
+              • Der Verantwortliche benötigt die personenbezogenen Daten für die
+              Zwecke der Verarbeitung nicht länger, die betroffene Person
+              benötigt sie jedoch zur Geltendmachung, Ausübung oder Verteidigung
+              von Rechtsansprüchen.
+            </p>
+            <p>
+              • Die betroffene Person hat Widerspruch gegen die Verarbeitung
+              gem. Art. 21 (1) DS-GVO eingelegt und es steht noch nicht fest, ob
+              die berechtigten Gründe des Verantwortlichen gegenüber denen der
+              betroffenen Person überwiegen.
+            </p>
+          </div>
+          <p>
+            Sofern eine der oben genannten Voraussetzungen gegeben ist und eine
+            betroffene Person die Einschränkung von personenbezogenen Daten, die
+            bei uns gespeichert sind, verlangen möchte, kann sie sich hierzu
+            jederzeit an uns wenden.
+          </p>
+          <p>f) Recht auf Datenübertragbarkeit</p>
+          <p>
+            Jede betroffene Person hat das Recht, die sie betreffenden
+            personenbezogenen Daten, welche durch die betroffene Person einem
+            Verantwortlichen bereitgestellt wurden, in einem strukturierten,
+            gängigen und maschinenlesbaren Format zu erhalten. Sie hat außerdem
+            das Recht, diese Daten einem anderen Verantwortlichen ohne
+            Behinderung durch den Verantwortlichen, dem die personenbezogenen
+            Daten bereitgestellt wurden, zu übermitteln, sofern die Verarbeitung
+            auf der Einwilligung gemäß Art. 6 (1) (a) DS-GVO oder Art. 9 (2) (a)
+            DS-GVO oder auf einem Vertrag gemäß Art. 6 (1) (b) DS-GVO beruht und
+            die Verarbeitung mithilfe automatisierter Verfahren erfolgt, sofern
+            die Verarbeitung nicht für die Wahrnehmung einer Aufgabe
+            erforderlich ist, die im öffentlichen Interesse liegt oder in
+            Ausübung öffentlicher Gewalt erfolgt, welche dem Verantwortlichen
+            übertragen wurde.
+          </p>
+          <p>
+            Ferner hat die betroffene Person bei der Ausübung ihres Rechts auf
+            Datenübertragbarkeit gemäß Art. 20 (1) DS-GVO das Recht, zu
+            erwirken, dass die personenbezogenen Daten direkt von einem
+            Verantwortlichen an einen anderen Verantwortlichen übermittelt
+            werden, soweit dies technisch machbar ist und sofern hiervon nicht
+            die Rechte und Freiheiten anderer Personen beeinträchtigt werden.
+          </p>
+          <p>
+            Möchte eine betroffene Person dieses Recht in Anspruch nehmen, kann
+            sie sich hierzu jederzeit an uns wenden.
+          </p>
+          <p>g) Recht auf Widerspruch</p>
+          <p>
+            Jede betroffene Person hat das Recht, aus Gründen, die sich aus
+            ihrer besonderen Situation ergeben, jederzeit gegen die Verarbeitung
+            sie betreffender personenbezogener Daten, die aufgrund von Art. 6
+            (1) (e) oder (f) DS-GVO erfolgt, Widerspruch einzulegen. Dies gilt
+            auch für ein auf diese Bestimmungen gestütztes Profiling.
+          </p>
+          <p>
+            Wir verarbeiten die personenbezogenen Daten im Falle des
+            Widerspruchs nicht mehr, es sei denn, wir können zwingende
+            schutzwürdige Gründe für die Verarbeitung nachweisen, die den
+            Interessen, Rechten und Freiheiten der betroffenen Person
+            überwiegen, oder die Verarbeitung dient der Geltendmachung, Ausübung
+            oder Verteidigung von Rechtsansprüchen.
+          </p>
+          <p>
+            Verarbeiten wir personenbezogene Daten, um Direktwerbung zu
+            betreiben, so hat die betroffene Person das Recht, jederzeit
+            Widerspruch gegen die Verarbeitung der personenbezogenen Daten zum
+            Zwecke derartiger Werbung einzulegen. Dies gilt auch für das
+            Profiling, soweit es mit solcher Direktwerbung in Verbindung steht.
+            Widerspricht die betroffene Person gegenüber uns der Verarbeitung
+            für Zwecke der Direktwerbung, so werden wir die personenbezogenen
+            Daten nicht mehr für diese Zwecke verarbeiten.
+          </p>
+          <p>
+            Zudem hat die betroffene Person das Recht, aus Gründen, die sich aus
+            ihrer besonderen Situation ergeben, gegen die sie betreffende
+            Verarbeitung personenbezogener Daten, die bei uns zu
+            wissenschaftlichen oder historischen Forschungszwecken oder zu
+            statistischen Zwecken gemäß Art. 89 (1) DS-GVO erfolgen, Widerspruch
+            einzulegen, es sei denn, eine solche Verarbeitung ist zur Erfüllung
+            einer im öffentlichen Interesse liegenden Aufgabe erforderlich.
+          </p>
+          <p>
+            Möchte eine betroffene Person dieses Recht in Anspruch nehmen, kann
+            sie sich hierzu jederzeit an uns wenden. Der betroffenen Person
+            steht es ferner frei, im Zusammenhang mit der Nutzung von Diensten
+            der Informationsgesellschaft, ungeachtet der Richtlinie 2002/58/EG,
+            ihr Widerspruchsrecht mittels automatisierter Verfahren auszuüben,
+            bei denen technische Spezifikationen verwendet werden.
+          </p>
+          <p>
+            h) Automatisierte Entscheidungen im Einzelfall einschließlich
+            Profiling
+          </p>
+          <p>
+            Jede betroffene Person hat das Recht, nicht einer ausschließlich auf
+            einer automatisierten Verarbeitung — einschließlich Profiling —
+            beruhenden Entscheidung unterworfen zu werden, die ihr gegenüber
+            rechtliche Wirkung entfaltet oder sie in ähnlicher Weise erheblich
+            beeinträchtigt, sofern die Entscheidung (1) nicht für den Abschluss
+            oder die Erfüllung eines Vertrags zwischen der betroffenen Person
+            und dem Verantwortlichen erforderlich ist, oder (2) aufgrund von
+            Rechtsvorschriften der Union oder der Mitgliedstaaten, denen der
+            Verantwortliche unterliegt, zulässig ist und diese
+            Rechtsvorschriften angemessene Maßnahmen zur Wahrung der Rechte und
+            Freiheiten sowie der berechtigten Interessen der betroffenen Person
+            enthalten oder (3) mit ausdrücklicher Einwilligung der betroffenen
+            Person erfolgt.
+          </p>
+          <p>
+            Ist die Entscheidung (1) für den Abschluss oder die Erfüllung eines
+            Vertrags zwischen der betroffenen Person und dem Verantwortlichen
+            erforderlich oder (2) erfolgt sie mit ausdrücklicher Einwilligung
+            der betroffenen Person, treffen wir angemessene Maßnahmen, um die
+            Rechte und Freiheiten sowie die berechtigten Interessen der
+            betroffenen Person zu wahren, wozu mindestens das Recht auf
+            Erwirkung des Eingreifens einer Person seitens des Verantwortlichen,
+            auf Darlegung des eigenen Standpunkts und auf Anfechtung der
+            Entscheidung gehört.
+          </p>
+          <p>
+            Möchte eine betroffene Person dieses Recht in Anspruch nehmen, kann
+            sie sich hierzu jederzeit an uns wenden.
+          </p>
+          <p>i) Recht auf Widerruf einer datenschutzrechtlichen Einwilligung</p>
+          <p>
+            Jede betroffene Person hat das Recht, eine Einwilligung zur
+            Verarbeitung personenbezogener Daten jederzeit zu widerrufen.
+          </p>
+          <p>
+            Möchte eine betroffene Person dieses Recht in Anspruch nehmen, kann
+            sie sich hierzu jederzeit an uns wenden.
+          </p>
           <h2>
-            8. Datenschutzbestimmungen zu Einsatz und Verwendung von Facebook
+            7. Allgemeiner Zweck der Verarbeitung, Kategorien verarbeiteter
+            Daten und Kategorien von Empfängern
           </h2>
           <p>
-            Der für die Verarbeitung Verantwortliche hat auf dieser
-            Internetseite Komponenten des Unternehmens Facebook integriert.
-            Facebook ist ein soziales Netzwerk.
+            Allgemeiner Zweck der Verarbeitung personenbezogener Daten ist die
+            Abwicklung sämtlicher Vorgänge, die den Verantwortlichen, Kunden,
+            Interessenten, Geschäftspartner oder sonstige vertragliche oder
+            vorvertragliche Beziehungen zwischen den genannten Gruppen (im
+            weitesten Sinne) oder gesetzliche Pflichten des Verantwortlichen
+            betreffen. Dieser allgemeine Zweck gilt, wenn keine spezifischeren
+            Zwecke für eine konkrete Verarbeitung angegeben sind.
           </p>
           <p>
-            Ein soziales Netzwerk ist ein im Internet betriebener sozialer
-            Treffpunkt, eine Online-Gemeinschaft, die es den Nutzern in der
-            Regel ermöglicht, untereinander zu kommunizieren und im virtuellen
-            Raum zu interagieren. Ein soziales Netzwerk kann als Plattform zum
-            Austausch von Meinungen und Erfahrungen dienen oder ermöglicht es
-            der Internetgemeinschaft, persönliche oder unternehmensbezogene
-            Informationen bereitzustellen. Facebook ermöglicht den Nutzern des
-            sozialen Netzwerkes unter anderem die Erstellung von privaten
-            Profilen, den Upload von Fotos und eine Vernetzung über
-            Freundschaftsanfragen.
+            Die Kategorien personenbezogener Daten, die von uns verarbeitet
+            werden, sind Kundendaten, Interessentendaten, Beschäftigtendaten
+            (inkl. Bewerberdaten) und Lieferantendaten. Die Kategorien von
+            Empfängern der personenbezogenen Daten sind öffentliche Stellen,
+            externe Stellen, interne Verarbeitung, konzerninterne Verarbeitung
+            und sonstige Stellen.
           </p>
           <p>
-            Betreibergesellschaft von Facebook ist die Facebook, Inc., 1 Hacker
-            Way, Menlo Park, CA 94025, USA. Für die Verarbeitung
-            personenbezogener Daten Verantwortlicher ist, wenn eine betroffene
-            Person außerhalb der USA oder Kanada lebt, die Facebook Ireland
-            Ltd., 4 Grand Canal Square, Grand Canal Harbour, Dublin 2, Ireland.
+            Eine Liste unserer Auftragsverarbeiter und der Datenempfänger in
+            Drittländer sowie ggf. der internationalen Organisationen ist
+            entweder auf unserer Webseite veröffentlicht oder kann kostenfrei
+            bei uns angefordert werden.
           </p>
+          <h2>8. Rechtsgrundlagen für die Verarbeitung</h2>
           <p>
-            Durch jeden Aufruf einer der Einzelseiten dieser Internetseite, die
-            durch den für die Verarbeitung Verantwortlichen betrieben wird und
-            auf welcher eine Facebook-Komponente (Facebook-Plug-In) integriert
-            wurde, wird der Internetbrowser auf dem informationstechnologischen
-            System der betroffenen Person automatisch durch die jeweilige
-            Facebook-Komponente veranlasst, eine Darstellung der entsprechenden
-            Facebook-Komponente von Facebook herunterzuladen. Eine
-            Gesamtübersicht über alle Facebook-Plug-Ins kann unter{" "}
-            <span>
-              <a
-                href="https://developers.facebook.com/docs/plugins/?locale=de_DE"
-                target="_blank"
-                rel="noreferrer"
-              >
-                https://developers.facebook.com/docs/plugins/?locale=de_DE
-              </a>
-            </span>{" "}
-            abgerufen werden. Im Rahmen dieses technischen Verfahrens erhält
-            Facebook Kenntnis darüber, welche konkrete Unterseite unserer
-            Internetseite durch die betroffene Person besucht wird.
-          </p>
-          <p>
-            Sofern die betroffene Person gleichzeitig bei Facebook eingeloggt
-            ist, erkennt Facebook mit jedem Aufruf unserer Internetseite durch
-            die betroffene Person und während der gesamten Dauer des jeweiligen
-            Aufenthaltes auf unserer Internetseite, welche konkrete Unterseite
-            unserer Internetseite die betroffene Person besucht. Diese
-            Informationen werden durch die Facebook-Komponente gesammelt und
-            durch Facebook dem jeweiligen Facebook-Account der betroffenen
-            Person zugeordnet. Betätigt die betroffene Person einen der auf
-            unserer Internetseite integrierten Facebook-Buttons, beispielsweise
-            den „Gefällt mir“-Button, oder gibt die betroffene Person einen
-            Kommentar ab, ordnet Facebook diese Information dem persönlichen
-            Facebook-Benutzerkonto der betroffenen Person zu und speichert diese
-            personenbezogenen Daten.
-          </p>
-          <p>
-            Facebook erhält über die Facebook-Komponente immer dann eine
-            Information darüber, dass die betroffene Person unsere Internetseite
-            besucht hat, wenn die betroffene Person zum Zeitpunkt des Aufrufs
-            unserer Internetseite gleichzeitig bei Facebook eingeloggt ist; dies
-            findet unabhängig davon statt, ob die betroffene Person die
-            Facebook-Komponente anklickt oder nicht. Ist eine derartige
-            Übermittlung dieser Informationen an Facebook von der betroffenen
-            Person nicht gewollt, kann diese die Übermittlung dadurch
-            verhindern, dass sie sich vor einem Aufruf unserer Internetseite aus
-            ihrem Facebook-Account ausloggt.
-          </p>
-          <p>
-            Die von Facebook veröffentlichte Datenrichtlinie, die unter{" "}
-            <span>
-              <a
-                href="https://de-de.facebook.com/about/privacy/"
-                target="_blank"
-                rel="noreferrer"
-              >
-                https://de-de.facebook.com/about/privacy/
-              </a>
-            </span>{" "}
-            abrufbar ist, gibt Aufschluss über die Erhebung, Verarbeitung und
-            Nutzung personenbezogener Daten durch Facebook. Ferner wird dort
-            erläutert, welche Einstellungsmöglichkeiten Facebook zum Schutz der
-            Privatsphäre der betroffenen Person bietet. Zudem sind
-            unterschiedliche Applikationen erhältlich, die es ermöglichen, eine
-            Datenübermittlung an Facebook zu unterdrücken. Solche Applikationen
-            können durch die betroffene Person genutzt werden, um eine
-            Datenübermittlung an Facebook zu unterdrücken.
-          </p>
-          <h2>
-            9. Datenschutzbestimmungen zu Einsatz und Verwendung von Instagram
-          </h2>
-          <p>
-            Der für die Verarbeitung Verantwortliche hat auf dieser
-            Internetseite Komponenten des Dienstes Instagram integriert.
-            Instagram ist ein Dienst, der als audiovisuelle Plattform zu
-            qualifizieren ist und den Nutzern das Teilen von Fotos und Videos
-            und zudem eine Weiterverbreitung solcher Daten in anderen sozialen
-            Netzwerken ermöglicht.
-          </p>
-          <p>
-            Betreibergesellschaft der Dienste von Instagram ist die Facebook
-            Ireland Ltd., 4 Grand Canal Square, Grand Canal Harbour, Dublin 2
-            Ireland
-          </p>
-          <p>
-            Durch jeden Aufruf einer der Einzelseiten dieser Internetseite, die
-            durch den für die Verarbeitung Verantwortlichen betrieben wird und
-            auf welcher eine Instagram-Komponente (Insta-Button) integriert
-            wurde, wird der Internetbrowser auf dem informationstechnologischen
-            System der betroffenen Person automatisch durch die jeweilige
-            Instagram-Komponente veranlasst, eine Darstellung der entsprechenden
-            Komponente von Instagram herunterzuladen. Im Rahmen dieses
-            technischen Verfahrens erhält Instagram Kenntnis darüber, welche
-            konkrete Unterseite unserer Internetseite durch die betroffene
-            Person besucht wird.
-          </p>
-          <p>
-            Sofern die betroffene Person gleichzeitig bei Instagram eingeloggt
-            ist, erkennt Instagram mit jedem Aufruf unserer Internetseite durch
-            die betroffene Person und während der gesamten Dauer des jeweiligen
-            Aufenthaltes auf unserer Internetseite, welche konkrete Unterseite
-            die betroffene Person besucht. Diese Informationen werden durch die
-            Instagram-Komponente gesammelt und durch Instagram dem jeweiligen
-            Instagram-Account der betroffenen Person zugeordnet. Betätigt die
-            betroffene Person einen der auf unserer Internetseite integrierten
-            Instagram-Buttons, werden die damit übertragenen Daten und
-            Informationen dem persönlichen Instagram-Benutzerkonto der
-            betroffenen Person zugeordnet und von Instagram gespeichert und
-            verarbeitet.
-          </p>
-          <p>
-            Instagram erhält über die Instagram-Komponente immer dann eine
-            Information darüber, dass die betroffene Person unsere Internetseite
-            besucht hat, wenn die betroffene Person zum Zeitpunkt des Aufrufs
-            unserer Internetseite gleichzeitig bei Instagram eingeloggt ist;
-            dies findet unabhängig davon statt, ob die betroffene Person die
-            Instagram-Komponente anklickt oder nicht. Ist eine derartige
-            Übermittlung dieser Informationen an Instagram von der betroffenen
-            Person nicht gewollt, kann diese die Übermittlung dadurch
-            verhindern, dass sie sich vor einem Aufruf unserer Internetseite aus
-            ihrem Instagram-Account ausloggt.
-          </p>
-          <p>
-            Weitere Informationen und die geltenden Datenschutzbestimmungen von
-            Instagram können unter{" "}
-            <span>
-              <a
-                href="https://help.instagram.com/155833707900388"
-                target="_blank"
-                rel="noreferrer"
-              >
-                https://help.instagram.com/155833707900388
-              </a>
-            </span>{" "}
-            und{" "}
-            <span>
-              <a
-                href="https://www.instagram.com/about/legal/privacy/"
-                target="_blank"
-                rel="noreferrer"
-              >
-                https://www.instagram.com/about/legal/privacy/
-              </a>
-            </span>{" "}
-            abgerufen werden.
-          </p>
-          <h2>10. Rechtsgrundlage der Verarbeitung</h2>
-          <p>
-            Art. 6 I lit. a DS-GVO dient unserem Unternehmen als Rechtsgrundlage
-            für Verarbeitungsvorgänge, bei denen wir eine Einwilligung für einen
+            Art. 6 (1) (a) DS-GVO dient als Rechtsgrundlage für
+            Verarbeitungsvorgänge, bei denen wir eine Einwilligung für einen
             bestimmten Verarbeitungszweck einholen. Ist die Verarbeitung
             personenbezogener Daten zur Erfüllung eines Vertrags, dessen
             Vertragspartei die betroffene Person ist, erforderlich, wie dies
             beispielsweise bei Verarbeitungsvorgängen der Fall ist, die für eine
             Lieferung von Waren oder die Erbringung einer sonstigen Leistung
             oder Gegenleistung notwendig sind, so beruht die Verarbeitung auf
-            Art. 6 I lit. b DS-GVO. Gleiches gilt für solche
+            Art. 6 (1) (b) DS-GVO. Gleiches gilt für solche
             Verarbeitungsvorgänge die zur Durchführung vorvertraglicher
-            Maßnahmen erforderlich sind, etwa in Fällen von Anfragen zur unseren
-            Produkten oder Leistungen. Unterliegt unser Unternehmen einer
-            rechtlichen Verpflichtung durch welche eine Verarbeitung von
-            personenbezogenen Daten erforderlich wird, wie beispielsweise zur
-            Erfüllung steuerlicher Pflichten, so basiert die Verarbeitung auf
-            Art. 6 I lit. c DS-GVO. In seltenen Fällen könnte die Verarbeitung
-            von personenbezogenen Daten erforderlich werden, um lebenswichtige
-            Interessen der betroffenen Person oder einer anderen natürlichen
-            Person zu schützen. Dies wäre beispielsweise der Fall, wenn ein
-            Besucher in unserem Betrieb verletzt werden würde und daraufhin sein
-            Name, sein Alter, seine Krankenkassendaten oder sonstige
-            lebenswichtige Informationen an einen Arzt, ein Krankenhaus oder
-            sonstige Dritte weitergegeben werden müssten. Dann würde die
-            Verarbeitung auf Art. 6 I lit. d DS-GVO beruhen. Letztlich könnten
-            Verarbeitungsvorgänge auf Art. 6 I lit. f DS-GVO beruhen. Auf dieser
-            Rechtsgrundlage basieren Verarbeitungsvorgänge, die von keiner der
-            vorgenannten Rechtsgrundlagen erfasst werden, wenn die Verarbeitung
-            zur Wahrung eines berechtigten Interesses unseres Unternehmens oder
-            eines Dritten erforderlich ist, sofern die Interessen, Grundrechte
-            und Grundfreiheiten des Betroffenen nicht überwiegen. Solche
-            Verarbeitungsvorgänge sind uns insbesondere deshalb gestattet, weil
-            sie durch den Europäischen Gesetzgeber besonders erwähnt wurden. Er
-            vertrat insoweit die Auffassung, dass ein berechtigtes Interesse
-            anzunehmen sein könnte, wenn die betroffene Person ein Kunde des
-            Verantwortlichen ist (Erwägungsgrund 47 Satz 2 DS-GVO).
+            Maßnahmen erforderlich sind, etwa in Fällen von Anfragen zu unseren
+            Produkten oder Leistungen. Unterliegen wir einer rechtlichen
+            Verpflichtung durch welche eine Verarbeitung von personenbezogenen
+            Daten erforderlich wird, wie beispielsweise zur Erfüllung
+            steuerlicher Pflichten, so basiert die Verarbeitung auf Art. 6 (1)
+            (c) DS-GVO.
+          </p>
+          <p>
+            In seltenen Fällen könnte die Verarbeitung von personenbezogenen
+            Daten erforderlich werden, um lebenswichtige Interessen der
+            betroffenen Person oder einer anderen natürlichen Person zu
+            schützen. Dies wäre beispielsweise der Fall, wenn ein Besucher in
+            unserem Betrieb verletzt werden würde und daraufhin sein Name, sein
+            Alter, seine Krankenkassendaten oder sonstige lebenswichtige
+            Informationen an einen Arzt, ein Krankenhaus oder sonstige Dritte
+            weitergegeben werden müssten. Dann würde die Verarbeitung auf Art. 6
+            (1) (d) DS-GVO beruhen.
+          </p>
+          <p>
+            Wenn die Verarbeitung für die Wahrnehmung einer Aufgabe erforderlich
+            ist, die im öffentlichen Interesse liegt oder in Ausübung
+            öffentlicher Gewalt erfolgt, die dem Verantwortlichen übertragen
+            wurde, ist die Rechtsgrundlage Art. 6 (1) (e) DS-GVO.
+          </p>
+          <p>
+            Letztlich könnten Verarbeitungsvorgänge auf Art. 6 (1) (f) DS-GVO
+            beruhen. Auf dieser Rechtsgrundlage basieren Verarbeitungsvorgänge,
+            die von keiner der vorgenannten Rechtsgrundlagen erfasst werden,
+            wenn die Verarbeitung zur Wahrung eines berechtigten Interesses
+            unseres Unternehmens oder eines Dritten erforderlich ist, sofern die
+            Interessen, Grundrechte und Grundfreiheiten der betroffenen Person
+            nicht überwiegen. Solche Verarbeitungsvorgänge sind uns insbesondere
+            deshalb gestattet, weil sie durch den Europäischen Gesetzgeber
+            besonders erwähnt wurden. Er vertrat insoweit die Auffassung, dass
+            ein berechtigtes Interesse beispielsweise anzunehmen sein könnte,
+            wenn die betroffene Person ein Kunde des Verantwortlichen ist
+            (Erwägungsgrund 47 Satz 2 DS-GVO).
           </p>
           <h2>
-            11. Berechtigte Interessen an der Verarbeitung, die von dem
-            Verantwortlichen oder einem Dritten verfolgt werden
+            9. Berechtigte Interessen an der Verarbeitung, die von dem
+            Verantwortlichen oder einem Dritten verfolgt werden und
+            Direktwerbung
           </h2>
           <p>
-            Basiert die Verarbeitung personenbezogener Daten auf Artikel 6 I
-            lit. f DS-GVO ist unser berechtigtes Interesse die Durchführung
-            unserer Geschäftstätigkeit zugunsten des Wohlergehens all unserer
-            Mitarbeiter und unserer Anteilseigner.
+            Basiert die Verarbeitung personenbezogener Daten auf Art. 6 (1) (f)
+            DS-GVO, und sind keine spezifischeren berechtigten Interessen
+            angegeben, ist unser berechtigtes Interesse die Durchführung unserer
+            Geschäftstätigkeit zugunsten des Wohlergehens unseres Personals und
+            unserer Anteilseigner.
+          </p>
+          <p>
+            Wir können Ihnen Direktwerbung über eigene Waren oder
+            Dienstleistungen zusenden, die den von Ihnen angefragten,
+            beauftragten oder erworbenen Waren oder Dienstleistungen ähnlich
+            sind. Sie dürfen der Direktwerbung jederzeit widersprechen (z.B. per
+            E-Mail). Dabei entstehen Ihnen keine anderen Kosten als die
+            Übermittlungskosten nach den Basistarifen. Die Verarbeitung
+            personenbezogener Daten zu Zwecken der Direktwerbung basiert auf
+            Art. 6 (1) (f) DS-GVO. Berechtigtes Interesse ist die Direktwerbung.
+          </p>
+          <p>
+            Bei unseren Nachrichten und Newslettern kann es sich zudem um
+            Kommunikation zu Zwecken der Direktwerbung im Sinne von Art. 13 Abs.
+            2 der EU-Richtlinie 2002/58 (Datenschutzrichtlinie für elektronische
+            Kommunikation) und dem aus der Richtlinie resultierendem nationalen
+            Recht handeln, sofern wir Ihre elektronischen und sonstigen
+            Kontaktinformationen im Zusammenhang mit dem Verkauf einer
+            Dienstleistung oder eines Produkts erhalten haben, was die
+            Erstellung eines kostenfreien Nutzerkontos einschließt, durch
+            welches Ihnen unter anderem gestattet ist, auf kostenfreie Inhalte
+            auf unseren Webseiten und auf Publikationen (Newsletter etc.)
+            zuzugreifen, sofern wir mit der Direktwerbung ähnliche Produkte oder
+            Dienstleistungen bewerben, sodass die Direktwerbung auch ohne
+            Einwilligung zulässig ist (vgl. EuGH, Urt. v. 13.11.2025, Rs. C
+            654/23). Die Verwendung der Kontaktinformationen können Sie in
+            solchen Fällen jederzeit gebührenfrei ablehnen.
           </p>
           <h2>
-            12. Dauer, für die die personenbezogenen Daten gespeichert werden
+            10. Dauer, für die die personenbezogenen Daten gespeichert werden
           </h2>
           <p>
             Das Kriterium für die Dauer der Speicherung von personenbezogenen
-            Daten ist die jeweilige gesetzliche Aufbewahrungsfrist. Nach Ablauf
-            der Frist werden die entsprechenden Daten routinemäßig gelöscht,
-            sofern sie nicht mehr zur Vertragserfüllung oder Vertragsanbahnung
-            erforderlich sind.
+            Daten ist die jeweilige gesetzliche Aufbewahrungsfrist. Sofern keine
+            gesetzliche Aufbewahrungsfrist besteht, ist das Kriterium die
+            vertragliche oder interne Aufbewahrungsfrist. Nach Ablauf der Frist
+            werden die entsprechenden Daten routinemäßig gelöscht, sofern sie
+            nicht mehr zur Vertragserfüllung oder Vertragsanbahnung erforderlich
+            sind. Dies gilt insbesondere für alle Verarbeitungen, bei denen
+            keine spezifischeren Kriterien festgelegt wurden.
           </p>
           <h2>
-            13. Gesetzliche oder vertragliche Vorschriften zur Bereitstellung
+            11. Gesetzliche oder vertragliche Vorschriften zur Bereitstellung
             der personenbezogenen Daten; Erforderlichkeit für den
             Vertragsabschluss; Verpflichtung der betroffenen Person, die
             personenbezogenen Daten bereitzustellen; mögliche Folgen der
@@ -912,50 +817,531 @@ const Privacy = () => {
             uns personenbezogene Daten zur Verfügung stellt, die in der Folge
             durch uns verarbeitet werden müssen. Die betroffene Person ist
             beispielsweise verpflichtet uns personenbezogene Daten
-            bereitzustellen, wenn unser Unternehmen mit ihr einen Vertrag
+            bereitzustellen, wenn unsere Organisation mit ihr einen Vertrag
             abschließt. Eine Nichtbereitstellung der personenbezogenen Daten
-            hätte zur Folge, dass der Vertrag mit dem Betroffenen nicht
+            hätte zur Folge, dass der Vertrag mit der betroffenen Person nicht
             geschlossen werden könnte. Vor einer Bereitstellung
-            personenbezogener Daten durch den Betroffenen muss sich der
-            Betroffene an einen unserer Mitarbeiter wenden. Unser Mitarbeiter
-            klärt den Betroffenen einzelfallbezogen darüber auf, ob die
-            Bereitstellung der personenbezogenen Daten gesetzlich oder
-            vertraglich vorgeschrieben oder für den Vertragsabschluss
-            erforderlich ist, ob eine Verpflichtung besteht, die
-            personenbezogenen Daten bereitzustellen, und welche Folgen die
+            personenbezogener Daten durch die betroffene Person muss sie sich an
+            uns wenden. Wir klären die betroffene Person einzelfallbezogen
+            darüber auf, ob die Bereitstellung der personenbezogenen Daten
+            gesetzlich oder vertraglich vorgeschrieben oder für den
+            Vertragsabschluss erforderlich ist, ob eine Verpflichtung besteht,
+            die personenbezogenen Daten bereitzustellen, und welche Folgen die
             Nichtbereitstellung der personenbezogenen Daten hätte.
           </p>
-          <h2>14. Bestehen einer automatisierten Entscheidungsfindung</h2>
+          <h2>12. Bestehen einer automatisierten Entscheidungsfindung</h2>
           <p>
-            Als verantwortungsbewusstes Unternehmen verzichten wir auf eine
-            automatische Entscheidungsfindung oder ein Profiling.
+            Als verantwortungsbewusstes Unternehmen verzichten wir normalerweise
+            auf eine automatische Entscheidungsfindung oder ein Profiling. Falls
+            wir in Ausnahmefällen eine automatische Entscheidungsfindung oder
+            ein Profiling durchführen, informieren wir die betroffene Person
+            entweder gesondert oder über einen Unterpunkt in unserer
+            Datenschutzerklärung (hier auf unserer Webseite). In diesem Fall
+            gilt folgendes:
           </p>
           <p>
-            Diese Datenschutzerklärung wurde durch den
-            Datenschutzerklärungs-Generator der DGD Deutsche Gesellschaft für
-            Datenschutz GmbH, die als{" "}
-            <span>
-              <a
-                href="https://dg-datenschutz.de/"
-                target="_blank"
-                rel="noreferrer"
-              >
-                Externer Datenschutzbeauftragter Niederbayern
-              </a>
-            </span>{" "}
-            tätig ist, in Kooperation mit den{" "}
-            <span>
-              <a
-                href="https://www.wbs.legal/it-und-internet-recht/datenschutzrecht/"
-                target="_blank"
-                rel="noreferrer"
-              >
-                Datenschutz Anwälten der Kanzlei WILDE BEUGER SOLMECKE |
-                Rechtsanwälte
-              </a>
-            </span>{" "}
-            erstellt.
+            Zu einer automatisierten Entscheidungsfindung, einschließlich
+            Profiling, kann es kommen, wenn dies (1) für den Abschluss oder die
+            Erfüllung eines Vertrags zwischen der betroffenen Person und uns
+            erforderlich ist, oder (2) dies aufgrund von Rechtsvorschriften der
+            Union oder der Mitgliedstaaten, denen wir unterliegen, zulässig ist
+            und diese Rechtsvorschriften angemessene Maßnahmen zur Wahrung der
+            Rechte und Freiheiten sowie der berechtigten Interessen der
+            betroffenen Person enthalten, oder (3) dies mit ausdrücklicher
+            Einwilligung der betroffenen Person erfolgt.
           </p>
+          <p>
+            In den in Art. 22 (2) (a) und (c) DS-GVO genannten Fällen treffen
+            wir angemessene Maßnahmen, um die Rechte und Freiheiten sowie die
+            berechtigten Interessen der betroffenen Person zu wahren. Im diesen
+            Fällen haben Sie das Recht auf Erwirkung des Eingreifens einer
+            Person seitens des Verantwortlichen, auf Darlegung des eigenen
+            Standpunkts und auf Anfechtung der Entscheidung.
+          </p>
+          <p>
+            Aussagekräftige Informationen über die involvierte Logik sowie die
+            Tragweite und die angestrebten Auswirkungen einer derartigen
+            Verarbeitung für die betroffene Person werden gegebenenfalls in
+            dieser Datenschutzerklärung aufgeführt.
+          </p>
+          <h2>
+            13. Empfänger in einem Drittland und geeignete oder angemessene
+            Garantien und die Möglichkeit, wie eine Kopie von ihnen zu erhalten
+            ist, oder wo sie verfügbar sind.
+          </h2>
+          <p>
+            Gemäß Art. 46 (1) DS-GVO darf der Verantwortliche oder ein
+            Auftragsverarbeiter nur dann personenbezogene Daten an ein Drittland
+            übermitteln, wenn der Verantwortliche oder der Auftragsverarbeiter
+            geeignete Garantien vorgesehen hat und sofern den betroffenen
+            Personen durchsetzbare Rechte und wirksame Rechtsbehelfe zur
+            Verfügung stehen. Geeignete Garantien können, ohne dass es hierzu
+            einer besonderen Genehmigung einer Aufsichtsbehörde bedarf, durch
+            Standarddatenschutzklauseln abgebildet werden, Art. 46 (2) (c)
+            DS-GVO.
+          </p>
+          <p>
+            Mit allen Empfängern aus Drittländern werden vor der ersten
+            Übermittlung personenbezogener Daten die
+            EU-Standarddatenschutzklauseln oder andere geeignete Garantien
+            vereinbart, oder die Übermittlungen basieren auf
+            Angemessenheitsbeschlüssen. Folglich ist sichergestellt, dass für
+            sämtliche Verarbeitungen von personenbezogenen Daten geeignete
+            Garantien, durchsetzbare Rechte und wirksame Rechtsbehelfe
+            gewährleistet sind. Jede betroffene Person kann eine Kopie der
+            Standarddatenschutzklauseln oder Angemessenheitsbeschlüsse von uns
+            erhalten. Zudem sind die Standarddatenschutzklauseln und
+            Angemessenheitsbeschlüsse im Amtsblatt der Europäischen Union
+            verfügbar.
+          </p>
+          <p>
+            Art. 45 (3) DS-GVO ermächtigt die Europäische Kommission, im Wege
+            eines Durchführungsrechtsakts zu beschließen, dass ein
+            Nicht-EU-Staat ein angemessenes Schutzniveau gewährleistet. Dies
+            bedeutet ein Schutzniveau für personenbezogene Daten, das im
+            Wesentlichen dem Schutzniveau innerhalb der EU entspricht.
+            Angemessenheitsbeschlüsse haben zur Folge, dass personenbezogene
+            Daten ohne weitere Hindernisse aus der EU (sowie aus Norwegen,
+            Liechtenstein und Island) in ein Drittland fließen können. Ähnliche
+            Vorschriften gelten für das Vereinigte Königreich, die Schweiz und
+            einige andere Staaten.
+          </p>
+          <p>
+            In allen Fällen, in denen die Europäische Kommission, oder eine
+            Regierung oder zuständige Behörde eines anderen Staates, entschieden
+            hat, dass ein Drittland ein angemessenes Schutzniveau gewährleistet
+            und/oder ein gültiges Rahmenwerk besteht (z.B. EU-U.S. Data Privacy
+            Framework, Swiss-U.S. Data Privacy Framework, UK Extension to the
+            EU-U.S. Data Privacy Framework), basieren alle Übermittlungen von
+            uns an die Mitglieder solcher Rahmenwerke (z.B. selbst zertifizierte
+            Einrichtungen) ausschließlich auf der Mitgliedschaft dieser
+            Einrichtung in dem jeweiligen Rahmenwerk oder auf den jeweiligen
+            Angemessenheitsbeschlüssen. Wenn wir oder eines unserer
+            Konzernunternehmen Mitglied eines solchen Rahmenwerks sind, basieren
+            alle Übermittlungen an uns oder unser Konzernunternehmen
+            ausschließlich auf der Mitgliedschaft des jeweiligen Unternehmens in
+            diesem Rahmenwerk. Wenn wir oder eines unserer Konzernunternehmen in
+            einem Drittland mit einem angemessenen Schutzniveau ansässig sind,
+            basieren alle Übermittlungen an uns oder unser Konzernunternehmen
+            ausschließlich auf den jeweiligen Angemessenheitsbeschlüssen.
+          </p>
+          <p>
+            Jede betroffene Person kann eine Kopie der Rahmenwerke von uns
+            erhalten. Zudem sind die Rahmenwerke auch im Amtsblatt der
+            Europäischen Union oder in den publizierten Gesetzesmaterialien oder
+            auf den Webseiten von Datenschutz-Aufsichtsbehörden oder anderen
+            Behörden oder Institutionen verfügbar.
+          </p>
+          <h2>14. Beschwerderecht bei einer Datenschutz-Aufsichtsbehörde</h2>
+          <p>
+            Als Verantwortlicher sind wir verpflichtet, dem Betroffenen das
+            Bestehen eines Beschwerderechts bei einer Aufsichtsbehörde
+            mitzuteilen. Das Beschwerderecht wird in Art. 77 (1) DS-GVO
+            geregelt. Nach dieser Vorschrift hat jede betroffene Person
+            unbeschadet eines anderweitigen verwaltungsrechtlichen oder
+            gerichtlichen Rechtsbehelfs das Recht auf Beschwerde bei einer
+            Aufsichtsbehörde, insbesondere in dem Mitgliedstaat ihres
+            Aufenthaltsorts, ihres Arbeitsplatzes oder des Orts des mutmaßlichen
+            Verstoßes, wenn die betroffene Person der Ansicht ist, dass die
+            Verarbeitung der sie betreffenden personenbezogenen Daten gegen die
+            Datenschutz-Grundverordnung verstößt. Das Beschwerderecht wurde
+            durch den unionalen Gesetzgeber ausschließlich dahingehend
+            beschränkt, dass es nur gegenüber einer einzigen Aufsichtsbehörde
+            ausgeübt werden kann (Erwägungsgrund 141 Satz 1 DS-GVO). Diese
+            Regelung soll Doppelbeschwerden in gleicher Sache durch die gleiche
+            betroffene Person vermeiden. Sofern sich eine betroffene Person über
+            uns beschweren möchte, wird deshalb darum gebeten, dass nur eine
+            einzige Aufsichtsbehörde kontaktiert wird.
+          </p>
+          <h2>
+            15. Registrierung oder Ausfüllen von Eingabemasken auf unserer
+            Webseite und Ihre Einwilligung
+          </h2>
+          <p>
+            Sie haben die Möglichkeit, sich auf unseren Webseiten unter Angabe
+            von personenbezogenen Daten zu registrieren und/oder Eingabemasken
+            auszufüllen. Welche personenbezogenen Daten dabei an uns übermittelt
+            werden, ergibt sich aus der jeweiligen Eingabemaske, die für die
+            Registrierung oder Eingabe verwendet wird. Die von Ihnen
+            eingegebenen personenbezogenen Daten werden ausschließlich für die
+            interne Verwendung bei uns und für eigene Zwecke verarbeitet. Wir
+            können Ihre personenbezogenen Daten jedoch an einen oder mehrere
+            Auftragsverarbeiter weitergeben, beispielsweise an
+            Paketdienstleister, die Ihre personenbezogenen Daten ebenfalls
+            ausschließlich für Zwecke nutzen, die uns als Verantwortlichen
+            zuzurechnen sind. Eine Weitergabe kann auch stattfinden, wenn Sie
+            die Weitergabe bei uns beauftragt haben, Rechtsgrundlage ist dann
+            Art. 6 (1) (b) DS-GVO.
+          </p>
+          <p>
+            Durch eine Registrierung oder Eingabe auf unserer Webseite kann
+            zudem die von Ihrem Internet-Service-Provider (ISP) vergebene
+            IP-Adresse, das Datum sowie die Uhrzeit der Registrierung oder
+            Eingabe gespeichert werden. Die Speicherung dieser Daten erfolgt vor
+            dem Hintergrund, dass nur so der Missbrauch unserer Dienste
+            verhindert werden kann, und diese Daten im Bedarfsfall ermöglichen,
+            begangene Straftaten aufzuklären. Insofern ist die Speicherung
+            dieser Daten zu unserer Absicherung erforderlich. Zweck dieser
+            Verarbeitung ist die Gefahrenabwehr und Aufdeckung von Missbrauch
+            und die Aufklärung von Straftaten, sowie die vorerwähnten Zwecke.
+            Rechtsgrundlage ist Art. 6 (1) (f) DS-GVO. Unser berechtigtes
+            Interesse ist insbesondere der Schutz unserer
+            informationstechnologischen Systeme und die Aufklärung von
+            Straftaten. Eine Weitergabe dieser Daten an Dritte erfolgt
+            grundsätzlich nicht, sofern keine gesetzliche Pflicht zur Weitergabe
+            besteht oder die Weitergabe der Strafverfolgung dient.
+          </p>
+          <p>
+            Die Registrierung, Eingabe und Übermittlung Ihrer personenbezogenen
+            Daten dient uns auch dazu, Ihnen Inhalte oder Leistungen anzubieten,
+            die aufgrund der Natur der Sache nur registrierten oder uns
+            bekannten Personen angeboten werden können. Ihnen steht die
+            Möglichkeit frei, die bei der Registrierung angegebenen
+            personenbezogenen Daten jederzeit abändern oder vollständig aus
+            unserem Datenbestand löschen zu lassen. Zwecke der Verarbeitung sind
+            der Datenempfang durch uns und die Nutzung Ihrer Daten zu
+            Weiterverarbeitung, zur Kommunikation mit Ihnen und die Abbildung
+            oder Umsetzung der Registrierung oder der Eingabezwecke.
+            Rechtsgrundlage ist Ihre Einwilligung nach Art. 6 (1) (a) DS-GVO
+            und/oder Art. 49 (1) (1) (a) DS-GVO.
+          </p>
+          <p>
+            <strong>
+              Mit der Eingabe und Übermittlung Ihrer Daten willigen Sie
+              freiwillig in die Verarbeitung Ihrer eingegebenen
+              personenbezogenen Daten ein. Indem Sie Ihre Daten eingeben und an
+              uns übermitteln, erteilen Sie auch freiwillig eine ausdrückliche
+              Einwilligung gem. Art. 49 (1) (1) (a) DS-GVO in
+              Datenübermittlungen an Drittländer zu den und durch die in dieser
+              Datenschutzerklärung genannten Unternehmen und die genannten
+              Zwecke, insbesondere für solche Übermittlungen an Drittländer für
+              die ein oder kein Angemessenheitsbeschluss der EU/EWR vorliegt
+              sowie an Unternehmen oder sonstige Stellen, die einem bestehenden
+              Angemessenheitsbeschluss nicht aufgrund einer Selbstzertifizierung
+              oder anderer Beitrittskriterien unterfallen, und in denen oder für
+              die erhebliche Risiken und keine geeigneten Garantien für den
+              Schutz Ihrer personenbezogenen Daten bestehen (z.B. wegen § 702
+              FISA, Executive Order EO12333 und dem CloudAct in den USA). Bei
+              Abgabe Ihrer freiwilligen und ausdrücklichen Einwilligung war
+              Ihnen bekannt, dass in Drittländern unter Umständen kein
+              angemessenes Datenschutzniveau gegeben ist und das Ihre
+              Betroffenenrechte gegebenenfalls nicht durchgesetzt werden können.
+              Sie können Ihre datenschutzrechtliche Einwilligung jederzeit mit
+              Wirkung für die Zukunft widerrufen. Durch den Widerruf der
+              Einwilligung wird die Rechtmäßigkeit der aufgrund der Einwilligung
+              bis zum Widerruf erfolgten Verarbeitung nicht berührt. Mit einer
+              einzelnen Handlung (der Eingabe und Übermittlung), erteilen Sie
+              mehrere Einwilligungen. Dabei handelt es sich sowohl um
+              Einwilligungen nach dem EU/EWR-Datenschutzrecht als auch um die
+              des CCPA/CPRA, ePrivacy und Telemedienrechts, und anderer
+              internationaler Rechtsvorschriften, die unter anderem als
+              Rechtsgrundlage für eine geplante weitere Verarbeitung Ihrer
+              personenbezogenen Daten erforderlich sind. Mit Ihrer Handlung
+              bestätigen Sie ebenfalls, diese Datenschutzerklärung gelesen und
+              zur Kenntnis genommen zu haben.
+            </strong>
+          </p>
+          <p>
+            Wir erteilen jeder betroffenen Person jederzeit auf Anfrage Auskunft
+            darüber, welche personenbezogenen Daten über die betroffene Person
+            gespeichert sind. Ferner berichtigen oder löschen wir
+            personenbezogene Daten auf Wunsch oder Hinweis der betroffenen
+            Person, soweit dem keine gesetzlichen Aufbewahrungspflichten oder
+            andere eine Verarbeitung rechtfertigende Gründe entgegenstehen. All
+            unsere Mitarbeiter stehen Ihnen in diesem Zusammenhang gerne als
+            Ansprechpartner zur Verfügung.
+          </p>
+          <h2>
+            16. Datenschutzbestimmungen zu Einsatz und Verwendung von Linode
+          </h2>
+          <p>
+            Linode ist ein Anbieter von Cloud-Hosting-Diensten, der es Kunden
+            ermöglicht, virtuelle private Server (VPS) zu konfigurieren und zu
+            verwalten, um eine Vielzahl von Anwendungen und Diensten zu hosten.
+            Linode bietet eine breite Palette von Cloud-Diensten, einschließlich
+            Computing-Instanzen, Speicheroptionen, Networking-Lösungen und
+            Managed Services, die darauf ausgerichtet sind, die Leistung,
+            Sicherheit und Skalierbarkeit von Online-Präsenzen und Anwendungen
+            ihrer Kunden zu verbessern.
+          </p>
+          <p>
+            Bei der Nutzung von Linode-Diensten werden personenbezogene Daten
+            wie Namen, E-Mail-Adressen, Zahlungsinformationen, Interaktionsdaten
+            mit dem Service, Nutzungsstatistiken und Log-Daten verarbeitet.
+            Diese Informationen sind notwendig, um die angeforderten
+            Dienstleistungen zu erbringen, Kundenkonten zu verwalten,
+            Supportanfragen zu stellen und die Sicherheit der Dienste zu
+            gewährleisten.
+          </p>
+          <p>
+            Betreibergesellschaft des Dienstes und damit Empfänger der
+            personenbezogenen Daten ist: Akamai Technologies, Inc., 145
+            Broadway, Cambridge, MA 02142, USA. Für betroffene Personen in der
+            EU und der EEA fungiert die Akamai Technologies Ireland Limited,
+            Hume Street House, 3–8 Hume Street, Dublin 2, D02 C624, Irland als
+            Ansprechpartner und Vertreter im Sinne des Art. 27 DS-GVO. Der
+            Vertreter nach dem nationalen Recht in Großbritannien ist: Akamai
+            Technologies Limited, 7 Air Street, 2nd Floor, Soho, London W1B 5AD,
+            Vereinigtes Königreich. Vertreter nach Art. 14 des Bundesgesetzes
+            über den Datenschutz (DSG) in der Schweiz ist: Akamai Technologies
+            International AG, Grafenauweg 8, CH-6300 Zug, Schweiz.
+          </p>
+          <p>
+            Zwecke, für die die personenbezogenen Daten verarbeitet werden
+            sollen, sowie die Rechtsgrundlage für die Verarbeitung: Der Zweck
+            der Verarbeitung liegt in der Nutzung, Bereitstellung und Verwaltung
+            der Cloud-Hosting-Dienste. Die Verarbeitung beruht auf der Erfüllung
+            eines Vertrags (Art. 6 (1) (b) DS-GVO), dessen Vertragspartei die
+            betroffene Person ist, sowie auf berechtigten Interessen (Art. 6 (1)
+            (f) DS-GVO), wie der Verbesserung unserer Dienstleistungen, dem
+            effizienten Hosting und der Sicherstellung der Netzwerk- und
+            Informationssicherheit.
+          </p>
+          <p>
+            Die Betreibergesellschaft des Dienstes sitzt in einem Drittland,
+            nämlich in den USA. Übermittlungen in Drittländer können auf dem
+            Abschluss von Standardvertragsklauseln oder auf sonstigen geeigneten
+            oder angemessenen Garantien, die in Art. 46 (2) DS-GVO genannt sind,
+            beruhen Die Betreibergesellschaft des Dienstes ist gegebenenfalls
+            zertifiziertes Mitglied in einem oder mehreren der Data Privacy
+            Frameworks. Nähere Angaben finden Sie unter
+            {" "}
+            <a
+              href="https://www.dataprivacyframework.gov/list"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              https://www.dataprivacyframework.gov/list.
+            </a>
+            {" "}
+            Eine Kopie der geeigneten oder angemessenen Garantien können Sie bei
+            uns anfordern.
+          </p>
+          <p>
+            Die Kriterien für die Festlegung der Dauer, für die die
+            personenbezogenen Daten verarbeitet werden, sind das
+            Vertragsverhältnis zwischen uns und der Betreibergesellschaft des
+            Dienstes oder gesetzliche oder vertragliche Aufbewahrungsfristen.
+            Die Bereitstellung der personenbezogenen Daten ist weder gesetzlich
+            oder vertraglich vorgeschrieben noch für einen Vertragsabschluss
+            erforderlich. Sie sind nicht verpflichtet, uns oder der
+            Betreibergesellschaft des Dienstes personenbezogene Daten
+            bereitzustellen. Bei der Nichtbereitstellung können unsere Services
+            oder die der Betreibergesellschaft des Dienstes jedoch
+            gegebenenfalls nicht in Anspruch genommen werden.
+          </p>
+          <p>
+            Weitere Informationen und die geltenden Datenschutzbestimmungen von
+            Linode, LLC können unter
+            {" "}
+            <a
+              href="https://www.linode.com"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              https://www.linode.com
+            </a>
+            {" "}
+            eingesehen werden.
+          </p>
+          <h2>
+            17. Datenschutzbestimmungen zu Einsatz und Verwendung von Cloudflare
+          </h2>
+          <p>
+            Cloudflare bietet eine breite Palette an Diensten zur Verbesserung
+            der Sicherheit, Leistung und Zuverlässigkeit von Webseiten und
+            Webanwendungen. Zu den Kernfunktionen gehören DDoS-Schutz,
+            Webanwendungs-Firewall, Content Delivery Network Dienste, sichere
+            DNS-Dienste und mehr. Durch den Einsatz von Cloudflare können wir
+            unsere Online-Präsenz vor Cyberangriffen schützen, die
+            Ladegeschwindigkeit unserer Webseite verbessern und die allgemeine
+            Verfügbarkeit unserer Dienste sicherstellen.
+          </p>
+          <p>
+            Bei der Nutzung von Cloudflare-Diensten werden Daten wie
+            IP-Adressen, Systemkonfigurationen und Netzwerkverkehrsinformationen
+            verarbeitet. Diese Informationen sind notwendig, um Bedrohungen
+            abzuwehren, den Datenverkehr zu optimieren und Einblicke in die
+            Webseitennutzung zu bieten.
+          </p>
+          <p>
+            Betreibergesellschaft des Dienstes und damit Empfänger der
+            personenbezogenen Daten ist: Cloudflare, Inc., 101 Townsend Street,
+            San Francisco, CA 94107, USA. Für betroffene Personen in der EU und
+            der EEA fungiert die Cloudflare Netherlands B.V., Keizersgracht 62,
+            1015CS Amsterdam, Niederlande als Ansprechpartner und Vertreter im
+            Sinne des Art. 27 DS-GVO. Der Vertreter nach dem nationalen Recht in
+            Großbritannien ist: Cloudflare, Ltd., County Hall/The Riverside
+            Building, Belvedere Road, London, SE1 7PB, Vereinigtes Königreich.
+          </p>
+          <p>
+            Zwecke, für die die personenbezogenen Daten verarbeitet werden
+            sollen, sowie die Rechtsgrundlage für die Verarbeitung: Der Zweck
+            der Verarbeitung liegt in der Nutzung von Diensten zur Sicherung und
+            Optimierung von Webseiten und Webanwendungen. Die Verarbeitung
+            beruht auf Art. 6 (1) (f) DS-GVO, wobei das berechtigte Interesse in
+            der Gewährleistung der Sicherheit, Leistung und Zuverlässigkeit
+            unserer Online-Präsenz besteht.
+          </p>
+          <p>
+            Die Betreibergesellschaft des Dienstes sitzt in einem Drittland,
+            nämlich in den USA. Übermittlungen in Drittländer können auf dem
+            Abschluss von Standardvertragsklauseln oder auf sonstigen geeigneten
+            oder angemessenen Garantien die in Art. 46 (2) DS-GVO genannt sind,
+            beruhen. Die Betreibergesellschaft des Dienstes ist gegebenenfalls
+            zertifiziertes Mitglied in einem oder mehreren der Data Privacy
+            Frameworks. Nähere Angaben finden Sie unter
+            {" "}
+            <a
+              href="https://www.dataprivacyframework.gov/list"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              https://www.dataprivacyframework.gov/list.
+            </a>
+            {" "}
+            Eine Kopie der geeigneten oder angemessenen Garantien können Sie bei
+            uns anfordern.
+          </p>
+          <p>
+            Die Kriterien für die Festlegung der Dauer, für die die
+            personenbezogenen Daten verarbeitet werden, sind das
+            Vertragsverhältnis zwischen uns und der Betreibergesellschaft des
+            Dienstes oder gesetzliche oder vertragliche Aufbewahrungsfristen.
+            Die Bereitstellung der personenbezogenen Daten ist weder gesetzlich
+            oder vertraglich vorgeschrieben noch für einen Vertragsabschluss
+            erforderlich. Sie sind nicht verpflichtet, uns oder der
+            Betreibergesellschaft des Dienstes personenbezogene Daten
+            bereitzustellen. Bei der Nichtbereitstellung können unsere Services
+            oder die der Betreibergesellschaft des Dienstes jedoch
+            gegebenenfalls nicht in Anspruch genommen werden.
+          </p>
+          <p>
+            Weitere Informationen und die geltenden Datenschutzbestimmungen von
+            Cloudflare, Inc. können unter
+            {" "}
+            <a
+              href="https://www.cloudflare.com"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              https://www.cloudflare.com
+            </a>
+            {" "}
+            abgerufen werden.
+          </p>
+          <p>
+            Die Erstellung dieser Datenschutzerklärung erfolgte mithilfe eines
+            Generators, der in Kooperation von
+            {" "}
+            <a
+              href="https://www.wbs.legal/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Fachanwälten für Internetrecht
+            </a>
+            ,
+            {" "}
+            <a
+              href="https://dg-datenschutz.de/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Datenschutzberatern
+            </a>
+            {" "}
+            und der
+            {" "}
+            <a
+              href="https://cert-authority.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              ISO 42001 Zertifizierungsstelle
+            </a>
+            {" "}
+            entwickelt wurde.
+          </p>
+          <p>
+            Quelle: DGD Deutsche Gesellschaft für Datenschutz EOOD – Web:
+            {" "}
+            <a
+              href="https://dg-datenschutz.de"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              https://dg-datenschutz.de
+            </a>
+            {" "}
+            – E-Mail:
+            {" "}
+            <a href="mailto:info@dg-datenschutz.de">info@dg-datenschutz.de</a>
+          </p>
+
+          <h2>Ergänzende Hinweise</h2>
+          <h3>Hosting</h3>
+          <p>
+            Unser Webserver wird bei Linode (Akamai Technologies) in einem
+            Rechenzentrum in Frankfurt am Main, Deutschland, betrieben.
+          </p>
+          <h3>Kontaktformular (EmailJS)</h3>
+          <p>
+            Für den Versand der Nachrichten aus dem Kontaktformular nutzen wir
+            den Dienst EmailJS. Wenn Sie das Formular absenden, übermittelt Ihr
+            Browser die eingegebenen Daten (Name, E-Mail-Adresse und Nachricht)
+            direkt an die Server von EmailJS. Dabei werden technisch bedingt
+            auch Ihre IP-Adresse und Angaben zu Ihrem Browser übertragen.
+            EmailJS leitet die Nachricht als E-Mail an uns weiter. Die weitere
+            Kommunikation mit Ihnen führen wir anschließend direkt per E-Mail.
+          </p>
+          <p>
+            Betreibergesellschaft des Dienstes und damit Empfänger der
+            personenbezogenen Daten ist die EmailJS Pte. Ltd., Singapur. Die
+            Server von EmailJS befinden sich in den USA (Amazon Web Services).
+          </p>
+          <p>
+            Zweck der Verarbeitung ist die Übermittlung und Bearbeitung Ihrer
+            Anfrage. Rechtsgrundlage ist Art. 6 (1) (b) DS-GVO, soweit Ihre
+            Anfrage auf einen Vertrag mit uns zielt, im Übrigen Art. 6 (1) (f)
+            DS-GVO; unser berechtigtes Interesse ist die Beantwortung von
+            Anfragen.
+          </p>
+          <p>
+            Singapur und die USA sind Drittländer. Die Übermittlung erfolgt auf
+            Grundlage der EU-Standardvertragsklauseln (Art. 46 (2) (c) DS-GVO),
+            die Bestandteil des Auftragsverarbeitungsvertrags mit EmailJS sind.
+            Eine Kopie können Sie bei uns anfordern.
+          </p>
+          <p>
+            Der Nachrichtenverlauf bei EmailJS ist deaktiviert; EmailJS
+            speichert den Inhalt Ihrer Nachricht nicht über den Versand hinaus.
+            Nach Angaben von EmailJS können IP-Adressen vorübergehend zur Abwehr
+            von Missbrauch gespeichert werden.
+          </p>
+          <p>
+            Ihre Anfrage selbst bewahren wir in unserem E-Mail-Postfach auf,
+            solange dies für die Bearbeitung erforderlich ist, und löschen sie
+            anschließend, sofern keine gesetzlichen Aufbewahrungsfristen
+            entgegenstehen. Weitere Informationen:
+            {" "}
+            <a
+              href="https://www.emailjs.com/legal/privacy-policy/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              https://www.emailjs.com/legal/privacy-policy/
+            </a>
+          </p>
+          <h3>Links zu anderen Websites</h3>
+          <p>
+            Unsere Webseite enthält Links zu Google Maps, Instagram, Facebook
+            und WhatsApp. Diese Dienste werden erst aufgerufen, wenn Sie einen
+            solchen Link anklicken; vorher werden keine Daten an die jeweiligen
+            Anbieter übermittelt. Danach gelten die Datenschutzbestimmungen des
+            jeweiligen Anbieters.
+          </p>
+          <p>Stand: Dezember 2026</p>
         </div>
       </div>
     </div>
