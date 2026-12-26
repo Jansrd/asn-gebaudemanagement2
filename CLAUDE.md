@@ -7,13 +7,13 @@ Repo owner: Jansrd. Expected load: a small business site.
 
 ## Commands (package manager: bun, lockfile bun.lock)
 - Install: `bun install --frozen-lockfile`
-- Dev server: `bun run start`
+- Dev server: `bun run start` (Vite, http://localhost:3000)
 - Lint one file: `./node_modules/.bin/eslint --max-warnings=0 <file>`
-- Lint all: `./node_modules/.bin/eslint --max-warnings=0 --ext .js,.jsx src`
-- Build: `CI=true bun run build` (output in `build/`)
-- Tests: none yet. `bun run test` finds no tests and fails.
-Build tool is Create React App (react-scripts 5, unmaintained). The Vite migration replaces it
-and must update this section and `.claude/hooks/`.
+- Lint all: `bun run lint` (ESLint 10 flat config in `eslint.config.js`: react-hooks, jsx-a11y)
+- Build: `bun run build` (Vite 8, output in `build/`); preview it with `bun run preview`
+- Tests: none yet. Vitest (with jsdom and testing-library) is approved for the first test;
+  adding it must also add a `test` script and run it in `.claude/hooks/fixer-checks.sh`.
+Scripts call plain `vite` (runs on Node locally), not `bunx --bun vite`.
 
 ## Deployment (manual today)
 The server runs `docker-compose.yaml`, which pulls `ghcr.io/salt-mountain/asn-gebaudemanagement2:latest`.
@@ -47,9 +47,10 @@ or public interfaces (URLs, form fields, the EmailJS template), adding dependenc
 restructuring, publishing or releasing (deploys, image pushes), or anything hard to undo.
 
 Hooks (`.claude/settings.json`): every Edit/Write of a .js/.jsx file runs ESLint on that file.
-When the fixer stops, lint on all of src and the build run; failures go back to it once.
+When the fixer stops, `bun run lint` and `bun run build` run; failures go back to it once.
 Anything only testable by hand (layout, the real EmailJS send, the deploy) is never reported as
-verified: give the user a short manual test list instead.
+verified: give the user a short manual test list instead, and add it to `docs/manual-tests.md`
+(the running list the user works through on `main` before any deploy).
 
 Docs: CHANGELOG.md (user-visible changes and why), docs/decisions.md (major decisions,
 alternatives considered and reasons). Extend them, never overwrite them. Small, focused commits
