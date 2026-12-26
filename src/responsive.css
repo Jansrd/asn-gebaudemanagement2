@@ -506,6 +506,9 @@
   #privacy-content {
     width: 85%;
   }
+  #privacy-content p {
+    text-align: left;
+  }
 
   /*page not found*/
   #page-not-found-content {
@@ -754,6 +757,9 @@
 
   #privacy-content h1 {
     font-size: 26px;
+  }
+  #privacy-content p {
+    text-align: left;
   }
 
   #service-icon-bottom h3 {
@@ -1019,6 +1025,9 @@
 
   #privacy-content h1 {
     font-size: 22px;
+  }
+  #privacy-content p {
+    text-align: left;
   }
 
   #service-icon-bottom h3 {

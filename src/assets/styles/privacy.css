@@ -25,13 +25,15 @@
   text-decoration: underline;
   text-decoration-color: rgb(10, 135, 31);
   margin-top: 35px;
-  word-break: break-all;
+  overflow-wrap: break-word;
+  hyphens: auto;
 }
 
 .privacy-content p {
   margin-top: 30px;
   margin-bottom: 35px;
   text-align: justify;
+  hyphens: auto;
 }
 
 .privacy-company {
@@ -57,6 +59,12 @@
   color: rgb(10, 135, 31);
   text-decoration: underline;
   word-break: break-all;
+}
+
+/* no inserted hyphens in URLs and e-mail addresses */
+.privacy-content a,
+.privacy-content #imprint-email {
+  hyphens: manual;
 }
 
 .privacy-content a:hover {
