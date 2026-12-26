@@ -201,7 +201,9 @@ In the browser at `/datenschutzerklärung`, desktop and phone width:
 - [ ] Then step 2 (separate PR): enforce the strict CSP, drop the old one, HSTS `max-age=31536000`.
 
 ## Security headers, step 2 (branch fix/security-headers-step2) — after the release that ships it
-- [ ] Before the release: the privacy policy mentions Cloudflare Web Analytics (or it is switched off).
+- [x] Before the release: the privacy policy mentions Cloudflare Web Analytics (or it is switched off).
+      Done 2026-12-27 (#94): own subsection before "Links zu anderen Websites"; headless at
+      320/375/1280px, no sideways scrolling.
 - [ ] `curl -sI https://asn-ulm.de/` shows exactly one `Content-Security-Policy` (with
       `static.cloudflareinsights.com` in `script-src`), no `Content-Security-Policy-Report-Only`, and
       one `Strict-Transport-Security: max-age=31536000`.
@@ -212,3 +214,5 @@ In the browser at `/datenschutzerklärung`, desktop and phone width:
 - [ ] Contact form still sends (EmailJS is now behind an enforced `connect-src`): only with one
       announced test enquiry if Slavisa agrees; otherwise watch for real enquiries arriving.
 - [ ] Watchtower deployed this release by itself within ~5 minutes (`docker logs asn-watchtower`).
+- [ ] Where Cloudflare injects the beacon: it leaves no cookies or storage entries (DevTools →
+      Application), as the privacy policy says.

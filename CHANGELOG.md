@@ -15,6 +15,8 @@ User-visible changes to asn-ulm.de and why they were made. Newest first.
 - Security headers (step 2 of 2): the strict Content-Security-Policy is now enforced and the old
   permissive one is gone, so the browser only runs scripts from the site itself and Cloudflare Web
   Analytics. HSTS now lasts one year (still without subdomains, which carry mail).
+- Privacy policy: a short section on Cloudflare Web Analytics (page views and load times, no cookies),
+  which the site keeps using.
 - Impressum: the VAT ID (Umsatzsteuer-Identifikationsnummer DE432998926), which § 5 DDG requires
   because the business has one.
 - Footer: "© 2026 ASN Gebäudemanagement." instead of "©Copyright 2026 …" (© already means
