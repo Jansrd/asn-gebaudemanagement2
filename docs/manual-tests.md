@@ -12,8 +12,8 @@ before any deploy. Tick items off when they pass; remove them once released.
       the logo, spacing matches the live site. Desktop looks unchanged. Done 2026-12-26 (390 and 320 px).
 - [x] Scrolling shrinks the header and hides the logo; the mobile menu opens, navigates and closes.
       Done 2026-12-26. The menu slides in but closes without animation: unchanged since 2024, as live.
-- [ ] Footer service links open Dienstleistungen at the top. Behaviour change to confirm: clicking
-      the empty space beside a link no longer scrolls up.
+- [x] Footer service links open Dienstleistungen at the top. Behaviour change to confirm: clicking
+      the empty space beside a link no longer scrolls up. Done 2026-12-26 (from Home and Impressum).
 - [ ] Impressum, browser-settings paragraph: the `>` characters display normally.
 - [ ] Full Docker image builds and runs (`docker build -f Dockerfile.caddy .`); through Caddy,
       direct loads of `/kontakt` and `/über-uns` work.
