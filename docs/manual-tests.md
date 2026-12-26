@@ -34,9 +34,9 @@ The form is at the bottom of the home page (`/`); the Kontakt page has none, and
 - [x] `/%zz` through Caddy in the Docker image (Caddy may answer that URL itself). Done 2026-12-26:
       Caddy rejects it before the app with a plain "400 Bad Request"; fine for a malformed URL.
 - [x] Home page looks as before. Done 2026-12-26 (see Vite section: desktop and phone widths).
-- [ ] With throttled network (dev tools, "Slow 3G"), double-click "Absenden": exactly one mail
+- [x] With throttled network (dev tools, "Slow 3G"; Firefox: "GPRS"/"2G"), double-click "Absenden": exactly one mail
       arrives; the button does nothing while sending and works again after the success or
-      error message.
+      error message. Done 2026-12-26 (one mail; button works again once the alert is closed).
 - [x] (2026-12-26) Message box shows mixed-case text exactly as typed; the "Nachricht" placeholder looks as before.
 - [x] (2026-12-26) While sending (throttle to "Slow 3G"), the button reads "Wird gesendet…" on one line at phone
       (320–390px) and desktop widths, same size as before, with a wait cursor; afterwards it reads
