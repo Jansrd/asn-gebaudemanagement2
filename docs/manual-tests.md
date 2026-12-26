@@ -63,7 +63,10 @@ The form is at the bottom of the home page (`/`); the Kontakt page has none, and
 - [x] "Inhaber:" and "Kontakt" bold, email green as before; spacing acceptable (no blank line
       before "Kontakt"; say if one is wanted). Done 2026-12-26 (desktop and 375px).
 - [x] The much shorter page looks right on desktop and phone, footer placement acceptable. Done 2026-12-26.
-- [ ] Open point for the owner: VAT ID (USt-IdNr.)? If yes, it must be added.
+- [x] Open point for the owner: VAT ID (USt-IdNr.)? If yes, it must be added. Done 2026-12-26: the owner
+      has DE432998926 (USt-IdNr.); added below the contact block (branch fix/impressum-ustid). Headless
+      at 320/375/1280px: bold label, no sideways scrolling.
+- [ ] On the live site after the release: /impressum shows the VAT ID block below the contact details.
 
 ## Privacy policy (branch fix/privacy)
 Before deploying (not testable in code):
@@ -125,21 +128,29 @@ In the browser at `/datenschutzerklärung`, desktop and phone width:
 - [x] Actions → "Pin check" → Run workflow: passes and opens no issue.
 - [x] Repo labels `security`, `content`, `ignore-for-release` exist (for the release-note groups).
       Created 2026-12-26 with `gh label create`; Dependabot adds `dependencies` and `docker` itself.
-- [ ] Only after the whole list above this section is ticked on `main`: publish release `v1.0.0`
+- [x] Only after the whole list above this section is ticked on `main`: publish release `v1.0.0`
       (Releases → Draft → tag v1.0.0 → "Generate release notes"). GHCR shows `1.0.0`, `1.0`,
       `latest`; release notes are grouped.
-- [ ] The package is public. Check first: `docker pull ghcr.io/jansrd/asn-gebaudemanagement2:latest`
+      Done 2026-12-26 as `v2.0.0` (old 2024 tags `1.0.0`–`v1.0.3` exist, so 2.0.0 sorts after them):
+      publish run pushed `2.0.0`, `2.0`, `latest`. The `unknown/unknown` entry next to `linux/amd64` on
+      the package page is the build-provenance attestation, not an image.
+- [x] The package is public. Check first: `docker pull ghcr.io/jansrd/asn-gebaudemanagement2:latest`
       works without logging in (a package pushed by a public repo's workflow is probably public
       already). If refused: only a package admin can change it (package settings → Danger Zone →
       Change visibility; irreversible, UI only). That is Jansrd; a collaborator can only if Jansrd
       gives them the admin role on the package (package settings → Manage access).
-- [ ] On the server, before switching, keep the running version as a fallback (in the deployment
+      Done 2026-12-26: public on first push; anonymous registry request for `latest` returns 200.
+- [x] On the server, before switching, keep the running version as a fallback (in the deployment
       folder, before any `git pull` there, which would delete the old compose file):
       - `docker ps --format '{{.Names}} {{.Image}}'`: `asn-web` runs image `asn-gebaudemanagement-web`.
       - `cp docker-compose.caddy.yaml docker-compose.rollback.yaml`, in that same folder: Compose
         names the project and its volumes after the file's folder, so a copy elsewhere would point
         at empty volumes. An untracked file there survives `git pull`.
       - Don't run `docker image prune -a` while the fallback may be needed.
+      Done 2026-12-26, adapted to the real server: `asn-web` ran `ghcr.io/salt-mountain/…:latest` from
+      a `docker-compose.yaml` in a Git checkout. Tagged that image `asn-web:rollback`, copied the compose
+      file to `docker-compose.rollback.yaml` with `image: asn-web:rollback`, then `git pull` (v2.0.0)
+      and `docker compose pull`; the live container kept running unchanged. Switch planned for 2–3 am.
 - [ ] Switch, in the same folder (Docker names the certificate volumes after it): copy the new
       `docker-compose.yaml`, then `docker compose pull && docker compose up -d`. Compose replaces
       the old `asn-web` container (stopping it alone would not do: both use the name `asn-web` and
