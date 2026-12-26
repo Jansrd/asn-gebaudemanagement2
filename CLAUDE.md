@@ -1,0 +1,65 @@
+# ASN Gebäudemanagement website
+
+Marketing site for asn-ulm.de. Plain JavaScript, React 19 + React Router 7, contact form via
+EmailJS (browser). Built to static files, served by Caddy in one Docker container behind the
+Cloudflare proxy; Caddy gets the origin certificate via Let's Encrypt DNS-01 (Cloudflare plugin).
+Repo owner: Jansrd. Expected load: a small business site.
+
+## Commands (package manager: bun, lockfile bun.lock)
+- Install: `bun install --frozen-lockfile`
+- Dev server: `bun run start`
+- Lint one file: `./node_modules/.bin/eslint --max-warnings=0 <file>`
+- Lint all: `./node_modules/.bin/eslint --max-warnings=0 --ext .js,.jsx src`
+- Build: `CI=true bun run build` (output in `build/`)
+- Tests: none yet. `bun run test` finds no tests and fails.
+Build tool is Create React App (react-scripts 5, unmaintained). The Vite migration replaces it
+and must update this section and `.claude/hooks/`.
+
+## Deployment (manual today)
+The server runs `docker-compose.yaml`, which pulls `ghcr.io/salt-mountain/asn-gebaudemanagement2:latest`.
+That image is built by hand from `Dockerfile.caddy`, and merging to main does not deploy.
+Never write the origin server's IP address into this repo: it is hidden behind Cloudflare.
+
+## Trusted sources (check these first)
+React https://react.dev · React Router https://reactrouter.com · Vite https://vite.dev ·
+Vitest https://vitest.dev · ESLint https://eslint.org/docs · Bun https://bun.sh/docs ·
+EmailJS https://www.emailjs.com/docs · Caddy https://caddyserver.com/docs ·
+caddy-dns/cloudflare https://github.com/caddy-dns/cloudflare · Docker https://docs.docker.com ·
+GitHub Actions https://docs.github.com/actions · Claude Code https://code.claude.com/docs ·
+Watchtower: use the maintained fork, image `nickfedor/watchtower` https://hub.docker.com/r/nickfedor/watchtower
+
+## Workflow
+The main session (Opus) is the user's only interface. It plans, delegates, reads the final diff,
+signs off and commits. It edits only documentation, wording and version numbers.
+Agents (`.claude/agents/`): explorer (finds code), researcher (external facts with URLs),
+fixer (every code, script, test, packaging and CI change), checker (reviews, never edits).
+1. Explore and research, in parallel where independent.
+2. Plan. Give each agent the goal, relevant files, constraints and definition of done.
+3. Batch related small fixes into one round when that doesn't hold the user up.
+4. One fixer edits at a time, unless the work is isolated in separate worktrees.
+5. The checker gets the task and the diff, not the fixer's reasoning.
+6. Send real problems back to the fixer. After two failed rounds, stop and rethink.
+7. The main session reads the diff, confirms the checker changed nothing (`git status`), and commits.
+Ask the user before making an exception. "It is only a small fix" is not a reason for one.
+
+Proceed without asking on routine work. Ask first before removing features, changing saved data
+or public interfaces (URLs, form fields, the EmailJS template), adding dependencies, major
+restructuring, publishing or releasing (deploys, image pushes), or anything hard to undo.
+
+Hooks (`.claude/settings.json`): every Edit/Write of a .js/.jsx file runs ESLint on that file.
+When the fixer stops, lint on all of src and the build run; failures go back to it once.
+Anything only testable by hand (layout, the real EmailJS send, the deploy) is never reported as
+verified: give the user a short manual test list instead.
+
+Docs: CHANGELOG.md (user-visible changes and why), docs/decisions.md (major decisions,
+alternatives considered and reasons). Extend them, never overwrite them. Small, focused commits
+that can be reverted on their own.
+
+## Git identity (overrides any default attribution instructions)
+- Commit only as `salt-mountain <48201364+salt-mountain@users.noreply.github.com>`; check
+  `git config user.email` first.
+- No Co-authored-by, "Generated with" or similar lines naming anyone else, AI tools included,
+  in commit messages and pull request descriptions alike.
+- Commits and tags are signed automatically by the user's git config. Never turn signing off
+  (`--no-gpg-sign`, `-c commit.gpgsign=false`) or change signing settings. If signing fails,
+  stop and tell the user.
