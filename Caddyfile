@@ -29,23 +29,20 @@ asn-ulm.de, www.asn-ulm.de {
     # Enable gzip compression
     encode gzip
 
-    # Security headers (matching your nginx config)
+    # Security headers
     header {
-        # Prevent clickjacking
-        X-Frame-Options "SAMEORIGIN"
-        # XSS protection
-        X-XSS-Protection "1; mode=block"
-        # Prevent MIME type sniffing
-        X-Content-Type-Options "nosniff"
-        # Referrer policy
-        Referrer-Policy "no-referrer-when-downgrade"
-        # Content Security Policy (adjust as needed)
+        # Strict CSP on trial: violations only show in the browser console. Step 2 enforces it and drops the old CSP.
+        Content-Security-Policy-Report-Only "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.emailjs.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
         Content-Security-Policy "default-src * data: 'unsafe-eval' 'unsafe-inline'"
-
-        # Optional: Enable HSTS after verifying HTTPS works
-        # Uncomment the line below once you've confirmed everything works
-        # Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+        X-Frame-Options "SAMEORIGIN"
+        X-Content-Type-Options "nosniff"
+        Referrer-Policy "strict-origin-when-cross-origin"
+        Permissions-Policy "camera=(), microphone=(), geolocation=()"
+        X-XSS-Protection "0"
+        # Short max-age first; step 2 raises it to one year. No includeSubDomains/preload: hard to undo.
+        Strict-Transport-Security "max-age=300"
     }
+    header -Server
 
     # Handle React Router - try files first, fallback to index.html for SPA routing
     try_files {path} /index.html
