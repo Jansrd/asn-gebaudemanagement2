@@ -69,3 +69,16 @@
   `/cdn-cgi/rum` (Cloudflare FAQ), covered by `connect-src 'self'`. Alternatives: switch Web
   Analytics off (no statistics), or stay Report-Only (no protection; the enforced old CSP allowed
   everything). HSTS is now one year, still without includeSubDomains/preload.
+
+
+## 2026-12-27: Certificate expiry check on the server, warnings via ntfy
+- Decision: `scripts/cert-check.sh` runs daily by cron on the origin server and pushes to an ntfy.sh
+  topic when the origin certificate has fewer than 14 days left or cannot be read; a monthly `--ok`
+  push shows the check itself still runs.
+- Why: Caddy renews about 30 days before expiry, but a failure (expired Cloudflare token, DNS change,
+  full disk) would stay silent; Let's Encrypt ended its expiry emails on 2025-06-04. An outside
+  monitor only sees Cloudflare's edge certificate, so the check must run on the server.
+- Alternatives: healthchecks.io-style dead man's switch (also catches a dead server, one more
+  account), email via SMTP (more setup). ntfy is what the user already uses.
+- Topic and token live in `~/.config/asn-cert-check.env` (chmod 600), never in the repo; they reach
+  curl on stdin so `ps` cannot show them.

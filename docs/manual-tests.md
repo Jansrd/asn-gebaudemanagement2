@@ -216,3 +216,16 @@ In the browser at `/datenschutzerklärung`, desktop and phone width:
 - [ ] Watchtower deployed this release by itself within ~5 minutes (`docker logs asn-watchtower`).
 - [ ] Where Cloudflare injects the beacon: it leaves no cookies or storage entries (DevTools →
       Application), as the privacy policy says.
+
+## Certificate expiry check (branch feat/cert-check) — on the server, after `git pull`
+Let's Encrypt stopped expiry emails on 2025-06-04; this is the only warning if a renewal fails.
+- [ ] `curl --version` works on the server.
+- [ ] Config: `mkdir -p ~/.config && install -m 600 /dev/null ~/.config/asn-cert-check.env`, then put
+      `NTFY_TOPIC=<long random topic>` in it (and `NTFY_TOKEN=tk_...` only if the topic is protected).
+      Subscribe to the topic in the ntfy app.
+- [ ] `scripts/cert-check.sh --ok` sends a low-priority "certificate OK" push whose expiry date matches
+      the origin certificate.
+- [ ] `WARN_DAYS=999 scripts/cert-check.sh` sends an urgent push.
+- [ ] Both cron lines from the script's header are in `crontab -e` (as webadmin). After the next
+      07:00 run: `journalctl -u cron` shows it ran; `journalctl -t asn-cert-check` shows no topic or token.
+- [ ] On the 1st of the next month, the "certificate OK" push arrives (the check is alive).
