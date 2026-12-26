@@ -21,7 +21,7 @@ export default function FooterTopLeft() {
         </div>
       </div>
       <div className="footer-top-left-bottom">
-        <p>Verbinde dich mit uns:</p>
+        <p>Folgen Sie uns:</p>
         <div className="footer-social">
           <SocialContact />
         </div>
