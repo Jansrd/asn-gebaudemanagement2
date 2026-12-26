@@ -5,7 +5,18 @@ set -eu
 script=$(cd "$(dirname "$0")" && pwd)/cert-check.sh
 tmp=$(mktemp -d)
 pids=
-trap 'kill $pids 2>/dev/null || true; rm -rf "$tmp"' EXIT
+# Setup errors go to setup.log, printed on any failure so that set -e never exits silently.
+cleanup() {
+    rc=$?
+    if [ "$rc" -ne 0 ]; then
+        echo "cert-check test: failed (exit $rc)" >&2
+        cat "$tmp/setup.log" >&2 2>/dev/null || true
+    fi
+    # shellcheck disable=SC2086 # one word per pid
+    kill $pids 2>/dev/null || true
+    rm -rf "$tmp"
+}
+trap cleanup EXIT
 trap 'exit 1' INT TERM
 unset NTFY_TOPIC NTFY_TOKEN NTFY_URL CERT_HOST CERT_NAME WARN_DAYS
 log=$tmp/pushes
@@ -27,12 +38,24 @@ free_port() {
     python3 -I -c 'import socket; s = socket.socket(); s.bind(("127.0.0.1", 0)); print(s.getsockname()[1])'
 }
 
+# sign <name> <validity options>
+sign() {
+    n=$1
+    shift
+    openssl x509 -req -in "$tmp/$n.csr" -signkey "$tmp/$n.key" -out "$tmp/$n.crt" "$@" 2>>"$tmp/setup.log"
+}
+
 # serve <days>: starts a TLS server with a certificate valid that long (-1: expired), sets $port
 serve() {
-    # not "req -x509": it rejects negative -days
+    # not "req -x509": it cannot make an expired certificate
     openssl req -new -newkey rsa:2048 -nodes -subj /CN=asn-ulm.de \
-        -keyout "$tmp/$1.key" -out "$tmp/$1.csr" 2>/dev/null
-    openssl x509 -req -in "$tmp/$1.csr" -signkey "$tmp/$1.key" -days "$1" -out "$tmp/$1.crt" 2>/dev/null
+        -keyout "$tmp/$1.key" -out "$tmp/$1.csr" 2>>"$tmp/setup.log"
+    if [ "$1" -ge 0 ]; then
+        sign "$1" -days "$1"
+    else
+        # OpenSSL 3.5 rejects negative -days, 3.0 lacks -not_before/-not_after
+        sign "$1" -not_before 20200101000000Z -not_after 20200102000000Z || sign "$1" -days "$1"
+    fi
     port=$(free_port)
     openssl s_server -accept "127.0.0.1:$port" -cert "$tmp/$1.crt" -key "$tmp/$1.key" -www >/dev/null 2>&1 &
     pids="$pids $!"
@@ -60,9 +83,10 @@ with open(sys.argv[2], "w") as f:
     f.write(str(server.server_port))
 server.serve_forever()
 PY
-python3 -I "$tmp/ntfy.py" "$log" "$tmp/ntfy.port" 2>/dev/null &
+python3 -I "$tmp/ntfy.py" "$log" "$tmp/ntfy.port" 2>>"$tmp/setup.log" &
 pids="$pids $!"
 for _ in $(seq 50); do [ -s "$tmp/ntfy.port" ] && break; sleep 0.1; done
+[ -s "$tmp/ntfy.port" ] || die "fake ntfy did not start"
 url=http://127.0.0.1:$(cat "$tmp/ntfy.port")
 printf 'NTFY_TOPIC=secret-topic\nNTFY_URL=%s\n' "$url" > "$tmp/config"
 { cat "$tmp/config"; echo NTFY_TOKEN=secret-token; } > "$tmp/config-token"
