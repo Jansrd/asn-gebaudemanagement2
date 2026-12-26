@@ -45,8 +45,8 @@ The form is at the bottom of the home page (`/`); the Kontakt page has none, and
 ## Static map (branch fix/static-map)
 - [x] At desktop width, about 800px and phone width (about 375px): the pin's tip is on Eckstraße 7
       and "Route in Google Maps öffnen" is readable. Done 2026-12-26.
-- [ ] At the same widths, "© OpenStreetMap contributors" is fully visible, not hidden under the
-      form, and no half-cropped second credit from the image itself shows next to it.
+- [x] At the same widths, "© OpenStreetMap contributors" is fully visible, not hidden under the
+      form, and no half-cropped second credit from the image itself shows next to it. Done 2026-12-26.
 - [ ] Clicking the map or label opens Google Maps (the business's place page) in a new tab; the
       credit opens the OpenStreetMap copyright page.
 - [ ] Tabbing to the map shows a visible focus outline.
