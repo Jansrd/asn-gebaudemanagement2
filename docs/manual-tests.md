@@ -47,3 +47,11 @@ Never send test mail to the business inbox: set up `.env.development.local` firs
 - [ ] Dev tools → Network, reload the home page: no request to google.com or openstreetmap.org.
 - [ ] On a wide screen the map image looks acceptable (it's enlarged from a 1091px export; if soft,
       export a wider image from openstreetmap.org and replace src/assets/images/map-eckstrasse.webp).
+
+## Impressum (branch fix/impressum)
+- [ ] `/impressum` shows exactly: Angaben gemäß § 5 DDG, ASN Gebäudemanagement, Inhaber: Slavisa
+      Radivojac, Eckstraße 7, 89250 Senden, Kontakt, Telefon, E-Mail; umlauts and ß correct.
+- [ ] "Inhaber:" and "Kontakt" bold, email green as before; spacing acceptable (no blank line
+      before "Kontakt"; say if one is wanted).
+- [ ] The much shorter page looks right on desktop and phone, footer placement acceptable.
+- [ ] Open point for the owner: VAT ID (USt-IdNr.)? If yes, it must be added.

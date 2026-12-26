@@ -16,6 +16,9 @@ User-visible changes to asn-ulm.de and why they were made. Newest first.
   "Route in Google Maps öffnen" link. Visitors' browsers no longer contact Google just by opening the
   page; Google Maps opens only when they click. (Privacy: the embed sent every visitor's IP address
   to Google without consent.)
+- Impressum: now cites the current law (§ 5 DDG instead of the replaced TMG) and contains only the
+  required business details. Removed text that described Google Analytics and Google AdSense, which
+  the site never used, and optional generator disclaimers.
 - Contact form: the message box shows text as typed instead of in capitals (it was only displayed
   in capitals; the sent text was always correct). While a message is sending, the button reads
   "Wird gesendet…" so visitors know something is happening.
