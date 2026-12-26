@@ -105,7 +105,7 @@ In the browser at `/datenschutzerklärung`, desktop and phone width:
 ## Wording and company.js (branch fix/wording)
 - [x] Header at phone, tablet and desktop width: "Kontaktieren Sie uns: +49 …" doesn't wrap badly.
       Done 2026-12-26: one line on desktop; hidden below ~1025px (phones, tablets), same as live since 2024.
-- [ ] Footer: both buttons fit; "Senden bei Ulm" opens the map, the other goes to /kontakt.
+- [x] Footer: both buttons fit; "Senden bei Ulm" opens the map, the other goes to /kontakt. Done 2026-12-26.
 - [ ] Home and Kontakt: the heading "Kontaktieren Sie uns" fits on a narrow phone.
 - [ ] WhatsApp icon opens a chat with +49 17684560147. Link checked 2026-12-26: https://wa.me/4917684560147;
       opening the chat still to try on a phone.
