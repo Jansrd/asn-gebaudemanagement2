@@ -15,7 +15,7 @@ const FooterBottom = () => {
         </div>
         <div className="footer-bottom-bottom">
           <p>
-            &copy;Copyright {new Date().getFullYear()} ASN Gebäudemanagement.
+            &copy; {new Date().getFullYear()} ASN Gebäudemanagement.
           </p>
         </div>
       </div>

@@ -12,6 +12,8 @@ User-visible changes to asn-ulm.de and why they were made. Newest first.
   URL (e.g. `/%zz`) showed a blank page. Both now render correctly.
 
 ### Changed
+- Footer: "© 2026 ASN Gebäudemanagement." instead of "©Copyright 2026 …" (© already means
+  copyright; the year still updates itself).
 - Privacy policy layout: headings no longer break in the middle of a word, text is hyphenated and
   left-aligned on phones (no more wide gaps between words), and the address in section 2 is one
   compact block. The wording is unchanged.
