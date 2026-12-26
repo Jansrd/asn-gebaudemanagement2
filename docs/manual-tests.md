@@ -66,7 +66,8 @@ The form is at the bottom of the home page (`/`); the Kontakt page has none, and
 - [x] Open point for the owner: VAT ID (USt-IdNr.)? If yes, it must be added. Done 2026-12-26: the owner
       has DE432998926 (USt-IdNr.); added below the contact block (branch fix/impressum-ustid). Headless
       at 320/375/1280px: bold label, no sideways scrolling.
-- [ ] On the live site after the release: /impressum shows the VAT ID block below the contact details.
+- [x] On the live site after the release: /impressum shows the VAT ID block below the contact details.
+      Done 2026-12-27 (v2.0.1, headless): `DE432998926` shown.
 
 ## Privacy policy (branch fix/privacy)
 Before deploying (not testable in code):
@@ -151,14 +152,23 @@ In the browser at `/datenschutzerklärung`, desktop and phone width:
       a `docker-compose.yaml` in a Git checkout. Tagged that image `asn-web:rollback`, copied the compose
       file to `docker-compose.rollback.yaml` with `image: asn-web:rollback`, then `git pull` (v2.0.0)
       and `docker compose pull`; the live container kept running unchanged. Switch planned for 2–3 am.
-- [ ] Switch, in the same folder (Docker names the certificate volumes after it): copy the new
+- [x] Switch, in the same folder (Docker names the certificate volumes after it): copy the new
       `docker-compose.yaml`, then `docker compose pull && docker compose up -d`. Compose replaces
       the old `asn-web` container (stopping it alone would not do: both use the name `asn-web` and
       ports 80/443). `web` becomes healthy, https://asn-ulm.de serves the new site (e.g. the new
       Impressum), and the security headers are live (section "Security headers, step 1").
-- [ ] Only if something is wrong, flip back: `docker compose stop watchtower web`, then
+      Done 2026-12-27 00:23 CET with v2.0.1 (after a Linode snapshot and a backup of `.env`, the compose
+      files and both Caddy volumes on the server): `web` and `watchtower` healthy; same volumes
+      (`asn-gebaudemanagement2_caddy_data`/`_config`); origin certificate unchanged (Let's Encrypt,
+      valid to 2027-03-14, same serial), so it was loaded from the volume; the token is set in the
+      container. Caddy logs to `/data/caddy-internal.log` (not `docker logs`): "enabling automatic TLS
+      certificate management" for both names, no permission errors, renewal planned for ~2027-02-12.
+      Before the switch, the new image obtained a certificate from Let's Encrypt staging via DNS-01
+      as user `caddy` (UID 100, same as the old image and the volume's files).
+- [x] Only if something is wrong, flip back: `docker compose stop watchtower web`, then
       `docker compose -f docker-compose.rollback.yaml up -d --no-build web`. It starts the old image
       with the same certificate volumes. Fix forward with a new release, then switch again.
+      Not needed on 2026-12-27; `asn-web:rollback` and `docker-compose.rollback.yaml` stay on the server.
 - [ ] Next release: Watchtower updates `web` within ~5 minutes and removes the old image
       (`docker logs asn-watchtower`; no Docker API version error).
 - [x] Dependabot accepts the config and lists the new ecosystems (Insights → Dependency graph →
@@ -167,14 +177,23 @@ In the browser at `/datenschutzerklärung`, desktop and phone width:
       (and it already opened #84).
 
 ## Security headers, step 1 (branch fix/security-headers) — after the release that ships it
-- [ ] `curl -sI https://asn-ulm.de/` shows `Content-Security-Policy-Report-Only`,
+- [x] `curl -sI https://asn-ulm.de/` shows `Content-Security-Policy-Report-Only`,
       `Strict-Transport-Security: max-age=300`, `Referrer-Policy: strict-origin-when-cross-origin`,
       `Permissions-Policy`, `X-XSS-Protection: 0`; only one HSTS header (Cloudflare's HSTS setting
       stays off).
+      Done 2026-12-27: all present, one HSTS header (`max-age=300`).
 - [ ] Browser console open (desktop and phone): Home, Über uns, Dienstleistungen, Kontakt,
       Impressum, Datenschutzerklärung and a 404 page show no "Report Only" CSP messages.
+      2026-12-27, headless desktop: all seven pages show one Report-Only message: Cloudflare injects its
+      Web Analytics script (`static.cloudflareinsights.com/beacon.min.js`), which `script-src 'self'`
+      would block. Nothing else. Phone not checked yet.
 - [ ] Contact form on the live site: only if Slavisa agrees to receive one announced test enquiry;
       otherwise skip (the trial policy cannot block the send).
 - [x] With JavaScript switched off, the page shows "Bitte aktivieren Sie JavaScript, um diese
       Seite zu nutzen." Done 2026-12-26 on the dev server (headless, JavaScript off).
+- [ ] Before step 2: decide on Cloudflare Web Analytics: switch it off in the Cloudflare dashboard,
+      or allow it in the CSP and mention it in the privacy policy (section 17 covers Cloudflare only
+      in general).
+- [ ] Mid-February 2027: the origin certificate was renewed by the new container (`openssl s_client
+      -connect 127.0.0.1:443 -servername asn-ulm.de` on the server shows a new `notBefore`).
 - [ ] Then step 2 (separate PR): enforce the strict CSP, drop the old one, HSTS `max-age=31536000`.
