@@ -12,6 +12,8 @@ User-visible changes to asn-ulm.de and why they were made. Newest first.
   URL (e.g. `/%zz`) showed a blank page. Both now render correctly.
 
 ### Changed
+- Impressum: the VAT ID (Umsatzsteuer-Identifikationsnummer DE432998926), which § 5 DDG requires
+  because the business has one.
 - Footer: "© 2026 ASN Gebäudemanagement." instead of "©Copyright 2026 …" (© already means
   copyright; the year still updates itself).
 - Privacy policy layout: headings no longer break in the middle of a word, text is hyphenated and
