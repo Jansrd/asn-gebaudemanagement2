@@ -49,3 +49,17 @@
   workflow opens an issue when they fall behind (user asked that every pin gets an update signal).
 - Risk accepted: Watchtower mounts the Docker socket, which gives it root-level control of the
   server; it is limited to containers labelled for it.
+
+## 2026-12-26: Security headers in two steps; HSTS without subdomains
+- Decision: the Caddyfile sends a strict CSP (`default-src 'self'`, `connect-src` adds
+  `https://api.emailjs.com`, `object-src 'none'`, `base-uri`/`form-action`/`frame-ancestors 'self'`).
+  Step 1 sends it as Report-Only while the old permissive CSP stays enforced; step 2 (next release
+  after the console stays clean on the live site) enforces it and drops the old one. HSTS starts at
+  `max-age=300` and goes to one year in step 2.
+- Why two steps: Cloudflare can inject scripts (Rocket Loader, Web Analytics, bot checks) that only
+  appear on the live site. None were present on 2026-12-26, and the build passed a local browser
+  check with the strict policy enforced, but the trial catches what only some visitors get.
+- HSTS: no `includeSubDomains` and no `preload`. Subdomains of asn-ulm.de carry mail services, and a
+  web host there without HTTPS would become unreachable in browsers; preload takes months to undo.
+- `header -Server` is its own directive: a deletion inside the main `header` block makes Caddy defer
+  the whole block, and error responses then lose every security header.

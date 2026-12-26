@@ -110,3 +110,16 @@ In the browser at `/datenschutzerklärung`, desktop and phone width:
       (`docker logs asn-watchtower`; no Docker API version error).
 - [ ] Dependabot accepts the config and lists the new ecosystems (Insights → Dependency graph →
       Dependabot).
+
+## Security headers, step 1 (branch fix/security-headers) — after the release that ships it
+- [ ] `curl -sI https://asn-ulm.de/` shows `Content-Security-Policy-Report-Only`,
+      `Strict-Transport-Security: max-age=300`, `Referrer-Policy: strict-origin-when-cross-origin`,
+      `Permissions-Policy`, `X-XSS-Protection: 0`; only one HSTS header (Cloudflare's HSTS setting
+      stays off).
+- [ ] Browser console open (desktop and phone): Home, Über uns, Dienstleistungen, Kontakt,
+      Impressum, Datenschutzerklärung and a 404 page show no "Report Only" CSP messages.
+- [ ] Contact form on the live site: only if Slavisa agrees to receive one announced test enquiry;
+      otherwise skip (the trial policy cannot block the send).
+- [ ] With JavaScript switched off, the page shows "Bitte aktivieren Sie JavaScript, um diese
+      Seite zu nutzen."
+- [ ] Then step 2 (separate PR): enforce the strict CSP, drop the old one, HSTS `max-age=31536000`.
