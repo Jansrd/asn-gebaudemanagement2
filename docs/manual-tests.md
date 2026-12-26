@@ -149,8 +149,10 @@ In the browser at `/datenschutzerklärung`, desktop and phone width:
       with the same certificate volumes. Fix forward with a new release, then switch again.
 - [ ] Next release: Watchtower updates `web` within ~5 minutes and removes the old image
       (`docker logs asn-watchtower`; no Docker API version error).
-- [ ] Dependabot accepts the config and lists the new ecosystems (Insights → Dependency graph →
+- [x] Dependabot accepts the config and lists the new ecosystems (Insights → Dependency graph →
       Dependabot).
+      Done 2026-12-26: Dependabot runs for docker, docker_compose, github_actions and bun all succeeded
+      (and it already opened #84).
 
 ## Security headers, step 1 (branch fix/security-headers) — after the release that ships it
 - [ ] `curl -sI https://asn-ulm.de/` shows `Content-Security-Policy-Report-Only`,
@@ -161,6 +163,6 @@ In the browser at `/datenschutzerklärung`, desktop and phone width:
       Impressum, Datenschutzerklärung and a 404 page show no "Report Only" CSP messages.
 - [ ] Contact form on the live site: only if Slavisa agrees to receive one announced test enquiry;
       otherwise skip (the trial policy cannot block the send).
-- [ ] With JavaScript switched off, the page shows "Bitte aktivieren Sie JavaScript, um diese
-      Seite zu nutzen."
+- [x] With JavaScript switched off, the page shows "Bitte aktivieren Sie JavaScript, um diese
+      Seite zu nutzen." Done 2026-12-26 on the dev server (headless, JavaScript off).
 - [ ] Then step 2 (separate PR): enforce the strict CSP, drop the old one, HSTS `max-age=31536000`.
