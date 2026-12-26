@@ -13,7 +13,7 @@ export const services = [
     id: 1,
     icon: <LiaBroomSolid />,
     title: "Unterhaltsreinigung",
-    text: "Ob Privatobjekt oder Gewerbe unsere Unterhaltsreinigung sorgt dafür, dass die Innenflächen immer sauber sind.",
+    text: "Ob Privatobjekt oder Gewerbe, unsere Unterhaltsreinigung sorgt dafür, dass die Innenflächen immer sauber sind.",
   },
   {
     id: 2,

@@ -3,6 +3,7 @@ import { GrInstagram } from "react-icons/gr";
 import { FaFacebookSquare } from "react-icons/fa";
 import { FaSquareWhatsapp } from "react-icons/fa6";
 import "../assets/styles/social-network.css";
+import { PHONE } from "../company";
 
 function SocialContact({ mobile }) {
   const iconSize = mobile ? "22px" : "17px";
@@ -22,7 +23,7 @@ function SocialContact({ mobile }) {
         iconSize={iconSize}
       />
       <SocialNetwork
-        link="https://wa.me/4917684560147"
+        link={`https://wa.me/${PHONE.replace(/\D/g, "")}`}
         icon={<FaSquareWhatsapp />}
         iconColor="rgb(37, 211, 102)"
         iconSize={iconSize}

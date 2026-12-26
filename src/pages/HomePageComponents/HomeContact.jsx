@@ -4,6 +4,7 @@ import emailjs from "@emailjs/browser";
 import { Link } from "react-router-dom";
 import { MdLocationOn } from "react-icons/md";
 import map from "../../assets/images/map-eckstrasse.webp";
+import { EMAIL, PHONE } from "../../company";
 
 export default function HomeContact() {
   const form = useRef();
@@ -38,7 +39,7 @@ export default function HomeContact() {
           (error) => {
             console.error("EmailJS send failed", error);
             alert(
-              "Die Nachricht konnte leider nicht gesendet werden. Bitte rufen Sie uns an (+49 17684560147) oder schreiben Sie an info@asn-ulm.de."
+              `Die Nachricht konnte leider nicht gesendet werden. Bitte rufen Sie uns an (${PHONE}) oder schreiben Sie an ${EMAIL}.`
             );
           }
         )
@@ -54,7 +55,7 @@ export default function HomeContact() {
     <div className="home-contact">
       <div className="home-contact-top">
         <Title
-          title="Kontaktiere uns"
+          title="Kontaktieren Sie uns"
           subtitle="Kontaktieren Sie uns und wir werden uns bald bei Ihnen melden."
         />
       </div>
@@ -94,7 +95,7 @@ export default function HomeContact() {
               />
               <input
                 type="email"
-                placeholder="E-mail Adresse"
+                placeholder="E-Mail-Adresse"
                 name="user_email"
                 required
               />

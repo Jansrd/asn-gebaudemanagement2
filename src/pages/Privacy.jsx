@@ -1,5 +1,6 @@
 import "../assets/styles/privacy.css";
 import Title from "../components/Title";
+import { EMAIL, PHONE } from "../company";
 
 const Privacy = () => {
   return (
@@ -234,9 +235,9 @@ const Privacy = () => {
             <p>Inhaber: Slavisa Radivojac</p>
             <p>Eckstraße 7</p>
             <p>89250 Senden</p>
-            <p>Tel.: +49 17684560147</p>
+            <p>Tel.: {PHONE}</p>
             <p>
-              E-Mail: <span id="imprint-email">info@asn-ulm.de</span>
+              E-Mail: <span id="imprint-email">{EMAIL}</span>
             </p>
             <p>
               Website:

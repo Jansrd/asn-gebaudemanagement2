@@ -1,5 +1,6 @@
 import "../assets/styles/imprint.css";
 import Title from "../components/Title";
+import { EMAIL, PHONE } from "../company";
 
 const Imprint = () => {
   return (
@@ -26,9 +27,9 @@ const Imprint = () => {
             <br />
             <span>Kontakt</span>
             <br />
-            Telefon: +49 17684560147
+            Telefon: {PHONE}
             <br />
-            E-Mail: <span id="imprint-email">info@asn-ulm.de</span>
+            E-Mail: <span id="imprint-email">{EMAIL}</span>
           </p>
         </div>
       </div>

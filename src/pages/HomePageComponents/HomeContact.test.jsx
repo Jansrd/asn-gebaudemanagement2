@@ -27,7 +27,7 @@ function submitForm() {
       <HomeContact />
     </MemoryRouter>
   );
-  const fields = ["Name", "E-mail Adresse", "Nachricht"].map((p) =>
+  const fields = ["Name", "E-Mail-Adresse", "Nachricht"].map((p) =>
     screen.getByPlaceholderText(p)
   );
   const values = ["Max", "max@example.com", "Hallo"];
