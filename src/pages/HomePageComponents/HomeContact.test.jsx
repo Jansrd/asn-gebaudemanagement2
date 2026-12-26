@@ -88,3 +88,23 @@ test("sends only once while a send is pending", async () => {
   await waitFor(() => expect(button.disabled).toBe(false));
   expect(button.textContent).toBe("Absenden");
 });
+
+test("shows a self-hosted map that only links out to Google and OSM", () => {
+  const { container } = render(
+    <MemoryRouter>
+      <HomeContact />
+    </MemoryRouter>
+  );
+  expect(container.querySelector("iframe")).toBeNull();
+  const link = screen.getByRole("link", { name: /Route in Google Maps öffnen/ });
+  expect(link.getAttribute("href")).toBe(
+    "https://www.google.com/maps/place/Eckstra%C3%9Fe+7,+89250+Senden,+Germany/@48.3273409,10.0266518,17z/data=!3m1!4b1!4m6!3m5!1s0x479960f39c166e1b:0xb005c6235cb46f6a!8m2!3d48.3273374!4d10.0292267!16s%2Fg%2F11c24t_m6z?entry=ttu"
+  );
+  expect(
+    screen.getByAltText("Karte: ASN Gebäudemanagement, Eckstraße 7, 89250 Senden")
+  ).toBeTruthy();
+  const credit = screen.getByRole("link", { name: /OpenStreetMap/ });
+  expect(credit.getAttribute("href")).toBe(
+    "https://www.openstreetmap.org/copyright"
+  );
+});

@@ -12,6 +12,10 @@ User-visible changes to asn-ulm.de and why they were made. Newest first.
   URL (e.g. `/%zz`) showed a blank page. Both now render correctly.
 
 ### Changed
+- Home page map: the embedded Google Maps map is replaced by a map image (OpenStreetMap) with a
+  "Route in Google Maps öffnen" link. Visitors' browsers no longer contact Google just by opening the
+  page; Google Maps opens only when they click. (Privacy: the embed sent every visitor's IP address
+  to Google without consent.)
 - Contact form: the message box shows text as typed instead of in capitals (it was only displayed
   in capitals; the sent text was always correct). While a message is sending, the button reads
   "Wird gesendet…" so visitors know something is happening.
