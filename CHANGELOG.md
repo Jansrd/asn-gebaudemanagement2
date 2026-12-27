@@ -4,6 +4,10 @@ User-visible changes to asn-ulm.de and why they were made. Newest first.
 
 ## Unreleased
 
+### Fixed
+- Accessibility: the home page has one main heading ("ASN Gebäudemanagement", read by screen readers
+  only) instead of three; the section titles are subheadings. The look is unchanged.
+
 ## v2.1.1 (2026-12-27)
 
 ### Fixed
