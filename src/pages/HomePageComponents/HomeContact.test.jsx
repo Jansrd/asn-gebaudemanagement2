@@ -34,7 +34,9 @@ function submitForm() {
   fields.forEach((field, i) =>
     fireEvent.change(field, { target: { value: values[i] } })
   );
-  const checkbox = screen.getByRole("checkbox");
+  const checkbox = screen.getByRole("checkbox", {
+    name: /Datenschutzerklärung zur Kenntnis genommen/,
+  });
   fireEvent.click(checkbox);
   fireEvent.click(screen.getByRole("button", { name: "Absenden" }));
   const current = () => fields.map((field) => field.value);

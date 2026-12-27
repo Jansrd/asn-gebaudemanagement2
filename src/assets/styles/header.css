@@ -132,6 +132,18 @@
   animation: rotate 0.5s;
 }
 
+.mobile-menu-show,
+.mobile-menu-exit {
+  background: none;
+  border: none;
+}
+
+/* no inline baseline gap: the button is exactly as big as the icon */
+.mobile-menu-show svg,
+.mobile-menu-exit svg {
+  display: block;
+}
+
 .mobile-menu {
   position: absolute;
   top: 99px;

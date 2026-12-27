@@ -6,9 +6,7 @@ const Imprint = () => {
   return (
     <div className="imprint">
       <div className="imprint-content" id="imprint-content">
-        <h1>
-          <Title title="Impressum" />
-        </h1>
+        <Title title="Impressum" />
 
         <div className="imprint-company">
           <p>

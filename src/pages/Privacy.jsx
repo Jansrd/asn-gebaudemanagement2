@@ -6,9 +6,7 @@ const Privacy = () => {
   return (
     <div className="privacy">
       <div className="privacy-content" id="privacy-content">
-        <h1>
-          <Title title="Datenschutzerklärung" />
-        </h1>
+        <Title title="Datenschutzerklärung" />
 
         <div className="privacy-content-list">
           <p>

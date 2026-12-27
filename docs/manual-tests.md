@@ -259,3 +259,16 @@ Let's Encrypt stopped expiry emails on 2025-06-04; this is the only warning if a
 - [x] Next release: exactly one push "deployed asn-web: <old> → <new>" within ~5 minutes, nothing on
       later polls.
       Done 2026-12-27 with v2.1.0: one push "deployed asn-web: 127a51ce1244 → aa314832f29e".
+
+## Accessibility (branch fix/a11y) — after the release that ships it
+Layout, tab order and names were checked in a headless browser against a build of `main` (2026-12-27);
+these need a real device.
+- [ ] Phone (iOS Safari if possible): the menu icon looks as before (no grey button background or
+      border), opens and closes the menu, and rotates as before.
+- [ ] Desktop, keyboard only: Tab starts at the Instagram, Facebook and WhatsApp icons, then the menu
+      links. At a narrow window, Tab reaches the menu button; Enter opens the menu, the focus ring is
+      visible, and the next Tab goes into the menu links.
+- [ ] With a screen reader (VoiceOver: Cmd+F5 on a Mac, or on the phone): the menu button reads
+      "Menü öffnen, Taste, reduziert" (or similar), the icons read "ASN auf Instagram" etc., the contact
+      form checkbox reads "Ich habe die Datenschutzerklärung zur Kenntnis genommen".
+- [ ] Impressum and Datenschutzerklärung: the title looks and sits as before.

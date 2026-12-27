@@ -46,21 +46,21 @@ export default function HeaderBottom() {
           style={{ visibility: logoVisibility }}
         />
         <Navigation />
+        <button
+          type="button"
+          className={clicked ? "mobile-menu-exit" : "mobile-menu-show"}
+          id={clicked ? "mobile-menu-exit" : "mobile-menu-show"}
+          aria-label={clicked ? "Menü schließen" : "Menü öffnen"}
+          aria-expanded={clicked}
+          onClick={handleClick}
+        >
+          {clicked ? (
+            <IoCloseSharp aria-hidden="true" />
+          ) : (
+            <GiHamburgerMenu aria-hidden="true" />
+          )}
+        </button>
         {clicked ? <MobileMenu onNavigate={handleClick} /> : null}
-
-        {!clicked ? (
-          <GiHamburgerMenu
-            className="mobile-menu-show"
-            id="mobile-menu-show"
-            onClick={handleClick}
-          />
-        ) : (
-          <IoCloseSharp
-            className="mobile-menu-exit"
-            id="mobile-menu-exit"
-            onClick={handleClick}
-          />
-        )}
       </div>
     </div>
   );
