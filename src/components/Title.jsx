@@ -1,10 +1,10 @@
 import "../assets/styles/title.css";
 
-const Title = ({ title, subtitle }) => {
+const Title = ({ title, subtitle, as: Heading = "h1" }) => {
   return (
-    <div className="title" id="title">
-      <h1 id="section-title">{title}</h1>
-      <p id="section-subtitle">{subtitle}</p>
+    <div className="title">
+      <Heading className="section-title">{title}</Heading>
+      <p className="section-subtitle">{subtitle}</p>
     </div>
   );
 };

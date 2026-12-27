@@ -7,6 +7,7 @@ export default function HomeService() {
     <div className="home-service">
       <div className="home-service-top" id="home-service-title">
         <Title
+          as="h2"
           title="Dienstleistungen"
           subtitle="Erfahren Sie mehr über unsere Angebote und Leistungen."
         />
