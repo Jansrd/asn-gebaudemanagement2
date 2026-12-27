@@ -122,3 +122,11 @@
   `caddy-internal.log`), or masking IPs with `format filter` and `ip_mask`. The user chose 7 days.
 - Not covered: `caddy-internal.log` (10 MB rolls, default 90 days) may hold visitor IPs in error
   entries; decided separately after a look on the server.
+- Update 2026-12-27: the internal log held thousands of request entries under `http.log.access`:
+  requests matching no site, i.e. scanners calling the origin directly by IP (paths like `/.env`).
+  The global `log` block now has `exclude http.log.access` (prefix match: it also covers the site's
+  `log0`, which has its own log). Those requests are now logged nowhere; Caddy's own messages stay.
+  Error entries (5xx) still include the request and its IP, kept up to 90 days; few in number.
+  Alternative: the server option `skip_unmapped_hosts`, more precise but not available in the
+  Caddyfile without a catch-all site block that would change how unknown hosts are answered.
+  Old entries already in `caddy-internal.log` and its rolled files are removed by hand.

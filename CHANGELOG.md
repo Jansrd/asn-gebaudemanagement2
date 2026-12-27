@@ -10,7 +10,8 @@ User-visible changes to asn-ulm.de and why they were made. Newest first.
 
 ### Changed
 - Server: the access log, which records visitors' IP addresses, now keeps entries for at most 7 days.
-  Before, at the site's traffic, they stayed for months.
+  Before, at the site's traffic, they stayed for months. Requests from scanners that call the server
+  directly are no longer recorded in the server's internal log.
 
 ## v2.1.1 (2026-12-27)
 

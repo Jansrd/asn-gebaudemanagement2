@@ -290,3 +290,8 @@ Compared in a headless browser against a build of `main` (2026-12-27): 6 pages a
       naming, never deleted automatically).
 - [ ] The day after: `docker exec asn-web ls -la /data` shows an `access-<date>T00-00-00…-time.log.gz`.
 - [ ] About 8 days after the deploy: no `access-*-time.log.gz` older than 5 days is left.
+- [ ] A day after the deploy: `docker exec asn-web sh -c 'grep -c "\"logger\":\"http.log.access\"" /data/caddy-internal.log'`
+      does not grow, and `grep -c tls /data/caddy-internal.log` still finds Caddy's own messages.
+- [ ] After all pending releases (user's choice): remove the old request entries from the internal log.
+      Empty the current file (`: > /data/caddy-internal.log`) and delete the rolled
+      `caddy-internal-2026-*.log.gz` files (old naming, never deleted automatically).
