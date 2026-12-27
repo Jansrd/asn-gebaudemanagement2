@@ -239,11 +239,12 @@ Let's Encrypt stopped expiry emails on 2025-06-04; this is the only warning if a
 - [ ] On the 1st of the next month, the "certificate OK" push arrives (the check is alive).
 
 ## Audit fixes (branch fix/audit-delta)
-- [ ] CI on the PR is green (its Docker build now runs `caddy validate` on the Caddyfile).
-- [ ] On the server, after `git pull`: add the www line from the header of `scripts/cert-check.sh`
-      to `crontab -e` (as webadmin), next to the existing two.
-- [ ] `CERT_NAME=www.asn-ulm.de scripts/cert-check.sh --ok` sends "www.asn-ulm.de: certificate OK"
-      with the www certificate's expiry date.
+- [x] CI on the PR is green (its Docker build now runs `caddy validate` on the Caddyfile). Done:
+      #98 green.
+- [x] On the server, after `git pull`: add the www line from the header of `scripts/cert-check.sh`
+      to `crontab -e` (as webadmin), next to the existing two. Done 2026-12-27: 3 cert-check lines.
+- [x] `CERT_NAME=www.asn-ulm.de scripts/cert-check.sh --ok` sends "www.asn-ulm.de: certificate OK"
+      with the www certificate's expiry date. Done 2026-12-27: exit 0, push arrived.
 - [ ] After the release: on the live site, submit the contact form without ticking the checkbox; the
       alert says "Akzeptieren Sie die Datenschutzerklärung …" and nothing is sent.
 
