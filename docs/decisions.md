@@ -82,3 +82,25 @@
   account), email via SMTP (more setup). ntfy is what the user already uses.
 - Topic and token live in `~/.config/asn-cert-check.env` (chmod 600), never in the repo; they reach
   curl on stdin so `ps` cannot show them.
+- Update 2026-12-27: also checked for www.asn-ulm.de (Caddy holds a separate certificate per name),
+  as a second daily cron line with `CERT_NAME`.
+
+## 2026-12-27: No keepalive for the weekly pin check
+- Decision: `pin-check.yml` stays a plain weekly schedule. GitHub disables scheduled workflows in a
+  public repo after 60 days without repository activity, and emails a warning with a link to keep it
+  ([docs](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows)).
+  Merged Dependabot PRs are commits on `main` and very likely reset the timer.
+- Alternatives: a keepalive (a scheduled job that commits or calls the enable API). Rejected: the reset
+  is undocumented, and GitHub disabled the best-known keepalive action for a terms violation.
+- If it gets disabled: `gh workflow enable pin-check.yml`, or "Enable workflow" in the Actions tab.
+  GitHub's docs disagree on who gets the warning (the workflow's creator, the last person to change its
+  cron line, or the last to enable it); whoever re-enables it is a likely recipient.
+
+## 2026-12-27: Keep eslint-plugin-jsx-a11y 6.10.2 on ESLint 10
+- 6.10.2 is still the latest release; its peer range stops at ESLint 9. ESLint 10 support is an open
+  issue and PR upstream
+  ([#1075](https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/issues/1075),
+  [#1081](https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/pull/1081)). The rules run fine here
+  (bun does not enforce the peer range). Dependabot will bring the release that adds ESLint 10.
+- Alternative: the fork `eslint-plugin-jsx-a11y-x`. Rejected: different rule prefix, a less known
+  maintainer, for no gain while the original works.
