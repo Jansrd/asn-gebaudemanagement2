@@ -10,6 +10,10 @@ User-visible changes to asn-ulm.de and why they were made. Newest first.
   and their text stays in the form. Before, failures were silent and inquiries could be lost.
 - Pages opened with a trailing slash (e.g. `/kontakt/`) showed no header or footer, and a malformed
   URL (e.g. `/%zz`) showed a blank page. Both now render correctly.
+- Accessibility: screen readers and keyboard users can now use the site fully. The mobile menu
+  button can be reached with the Tab key, the privacy checkbox and the Instagram, Facebook and
+  WhatsApp icons have names, and the Impressum and Datenschutzerklärung have one main heading
+  instead of one nested inside another. The look is unchanged.
 
 ### Changed
 - Server: Watchtower can send a push notification (ntfy) when it deploys a new release or a deploy
