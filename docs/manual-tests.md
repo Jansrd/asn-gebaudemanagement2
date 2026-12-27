@@ -238,6 +238,15 @@ Let's Encrypt stopped expiry emails on 2025-06-04; this is the only warning if a
       07:00 run: `journalctl -u cron` shows it ran; `journalctl -t asn-cert-check` shows no topic or token.
 - [ ] On the 1st of the next month, the "certificate OK" push arrives (the check is alive).
 
+## Audit fixes (branch fix/audit-delta)
+- [ ] CI on the PR is green (its Docker build now runs `caddy validate` on the Caddyfile).
+- [ ] On the server, after `git pull`: add the www line from the header of `scripts/cert-check.sh`
+      to `crontab -e` (as webadmin), next to the existing two.
+- [ ] `CERT_NAME=www.asn-ulm.de scripts/cert-check.sh --ok` sends "www.asn-ulm.de: certificate OK"
+      with the www certificate's expiry date.
+- [ ] After the release: on the live site, submit the contact form without ticking the checkbox; the
+      alert says "Akzeptieren Sie die Datenschutzerklärung …" and nothing is sent.
+
 ## Watchtower notifications (branch feat/watchtower-ntfy) — on the server
 - [x] `git pull`, then add `WATCHTOWER_NOTIFICATION_URL=ntfy://:tk_...@ntfy.sh/<topic>?title=asn-ulm.de+Watchtower&tags=whale`
       to `.env` (token part only for a protected topic). Not right after publishing a release: recreating

@@ -5,6 +5,8 @@ User-visible changes to asn-ulm.de and why they were made. Newest first.
 ## Unreleased
 
 ### Fixed
+- Contact form: the alert for an unticked checkbox named "Nutzungsbedingungen", which the site
+  doesn't have; it now names the Datenschutzerklärung, like the checkbox.
 - Contact form: the "Nachricht wurde gesendet" message now appears only after the message was
   actually sent. If sending fails, visitors see an error with the phone number and email address,
   and their text stays in the form. Before, failures were silent and inquiries could be lost.
@@ -14,7 +16,9 @@ User-visible changes to asn-ulm.de and why they were made. Newest first.
 ### Changed
 - Server: Watchtower can send a push notification (ntfy) when it deploys a new release or a deploy
   fails, so a release is confirmed without logging in. A daily check on the server also warns
-  two weeks before the HTTPS certificate would expire.
+  two weeks before the HTTPS certificate would expire, now for www.asn-ulm.de too (Caddy holds a
+  separate certificate per name). A broken Caddyfile now fails the image build instead of taking the
+  site down after a deploy.
 - Security headers (step 2 of 2): the strict Content-Security-Policy is now enforced and the old
   permissive one is gone, so the browser only runs scripts from the site itself and Cloudflare Web
   Analytics. HSTS now lasts one year (still without subdomains, which carry mail).
