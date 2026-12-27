@@ -104,3 +104,21 @@
   (bun does not enforce the peer range). Dependabot will bring the release that adds ESLint 10.
 - Alternative: the fork `eslint-plugin-jsx-a11y-x`. Rejected: different rule prefix, a less known
   maintainer, for no gain while the original works.
+
+## 2026-12-27: Access log: entries kept at most 7 days
+- Decision: the access log (`/data/access.log`, with visitor IPs) rolls daily at 00:00 UTC and rolled
+  files are deleted after 4 days (`roll_at 00:00`, `roll_keep_for 4d`, Caddy 2.11). Before, it rolled
+  only at 10 MB, which at this site's traffic means months. The privacy policy text stays as it is
+  (user's decision): it says logs are deleted once their purpose is met.
+- Why 4 days for a 7-day limit: a rolled file is named with its roll time, so it holds up to a day of
+  older entries; deletion often slips one day (the roll is a few ms after midnight); and after a
+  container restart the first midnight is skipped until a request is logged. Worst case: about 6 days
+  normally, 7 after a restart (source: timberjack v1.4.8, the rolling library in Caddy 2.11.9).
+- Exceptions: entries already in `access.log` at the first deploy are deleted only about a week later
+  (delete the file by hand to remove them at once); each further day without a logged request after a
+  restart, or with the container stopped, adds a day; rolled files from Caddy before 2.11 (names
+  without `-size`/`-time`) are never deleted automatically.
+- Alternatives: no access log at all (Cloudflare Web Analytics already counts visits; errors stay in
+  `caddy-internal.log`), or masking IPs with `format filter` and `ip_mask`. The user chose 7 days.
+- Not covered: `caddy-internal.log` (10 MB rolls, default 90 days) may hold visitor IPs in error
+  entries; decided separately after a look on the server.
