@@ -200,7 +200,8 @@ In the browser at `/datenschutzerklärung`, desktop and phone width:
       Decided 2026-12-27: keep it; step 2 allows `https://static.cloudflareinsights.com` in `script-src`.
 - [ ] Mid-February 2027: the origin certificate was renewed by the new container (`openssl s_client
       -connect 127.0.0.1:443 -servername asn-ulm.de` on the server shows a new `notBefore`).
-- [ ] Then step 2 (separate PR): enforce the strict CSP, drop the old one, HSTS `max-age=31536000`.
+- [x] Then step 2 (separate PR): enforce the strict CSP, drop the old one, HSTS `max-age=31536000`.
+      Done: #92, live with v2.1.0.
 
 ## Security headers, step 2 (branch fix/security-headers-step2) — after the release that ships it
 - [x] Before the release: the privacy policy mentions Cloudflare Web Analytics (or it is switched off).
