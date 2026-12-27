@@ -13,6 +13,8 @@
         }
         format json
         level INFO
+        # Requests matching no site (scanners, visitor IPs) would land here; the prefix covers all access loggers.
+        exclude http.log.access
     }
 }
 
