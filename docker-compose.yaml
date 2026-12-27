@@ -30,9 +30,22 @@ services:
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
     environment:
-      - WATCHTOWER_LABEL_ENABLE=true
-      - WATCHTOWER_CLEANUP=true
-      - WATCHTOWER_POLL_INTERVAL=300
+      WATCHTOWER_LABEL_ENABLE: "true"
+      WATCHTOWER_CLEANUP: "true"
+      WATCHTOWER_POLL_INTERVAL: "300"
+      # Optional ntfy push, only when a container was updated or an update failed (see .env.example)
+      WATCHTOWER_NOTIFICATIONS: shoutrrr
+      WATCHTOWER_NOTIFICATION_URL: ${WATCHTOWER_NOTIFICATION_URL:-}
+      WATCHTOWER_NO_STARTUP_MESSAGE: "true"
+      WATCHTOWER_NOTIFICATION_REPORT: "true"
+      WATCHTOWER_NOTIFICATION_SKIP_TITLE: "true"
+      # .Report is nil for startup/log notifications, so guard it first; empty output sends nothing
+      WATCHTOWER_NOTIFICATION_TEMPLATE: |-
+        {{- if .Report -}}{{- with .Report -}}{{- if (or .Updated .Failed) -}}
+        asn-ulm.de – production
+        {{range .Updated}}deployed {{.Name}}: {{.CurrentImageID.ShortID}} → {{.LatestImageID.ShortID}}
+        {{end}}{{range .Failed}}FAILED {{.Name}} ({{.State}}): {{.Error}}
+        {{end}}{{- end -}}{{- end -}}{{- end -}}
 
 volumes:
   # Persistent storage for Caddy (certificates auto-renew here)

@@ -12,6 +12,9 @@ User-visible changes to asn-ulm.de and why they were made. Newest first.
   URL (e.g. `/%zz`) showed a blank page. Both now render correctly.
 
 ### Changed
+- Server: Watchtower can send a push notification (ntfy) when it deploys a new release or a deploy
+  fails, so a release is confirmed without logging in. A daily check on the server also warns
+  two weeks before the HTTPS certificate would expire.
 - Security headers (step 2 of 2): the strict Content-Security-Policy is now enforced and the old
   permissive one is gone, so the browser only runs scripts from the site itself and Cloudflare Web
   Analytics. HSTS now lasts one year (still without subdomains, which carry mail).
