@@ -12,19 +12,22 @@ function SocialContact({ mobile }) {
     <div className="social-contact">
       <SocialNetwork
         link="https://www.instagram.com/asn_gebaeudemanagement/"
-        icon={<GrInstagram />}
+        label="ASN auf Instagram"
+        icon={<GrInstagram aria-hidden="true" />}
         iconColor="rgb(193, 53, 132)"
         iconSize={mobile ? "20px" : undefined}
       />
       <SocialNetwork
         link="https://www.facebook.com/profile.php?id=61561726511044"
-        icon={<FaFacebookSquare />}
+        label="ASN auf Facebook"
+        icon={<FaFacebookSquare aria-hidden="true" />}
         iconColor="rgb(24, 119, 242)"
         iconSize={iconSize}
       />
       <SocialNetwork
         link={`https://wa.me/${PHONE.replace(/\D/g, "")}`}
-        icon={<FaSquareWhatsapp />}
+        label="WhatsApp-Nachricht an ASN"
+        icon={<FaSquareWhatsapp aria-hidden="true" />}
         iconColor="rgb(37, 211, 102)"
         iconSize={iconSize}
       />
