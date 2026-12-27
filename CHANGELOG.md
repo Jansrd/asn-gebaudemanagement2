@@ -4,32 +4,51 @@ User-visible changes to asn-ulm.de and why they were made. Newest first.
 
 ## Unreleased
 
+## v2.1.1 (2026-12-27)
+
 ### Fixed
 - Contact form: the alert for an unticked checkbox named "Nutzungsbedingungen", which the site
   doesn't have; it now names the Datenschutzerklärung, like the checkbox.
-- Contact form: the "Nachricht wurde gesendet" message now appears only after the message was
-  actually sent. If sending fails, visitors see an error with the phone number and email address,
-  and their text stays in the form. Before, failures were silent and inquiries could be lost.
-- Pages opened with a trailing slash (e.g. `/kontakt/`) showed no header or footer, and a malformed
-  URL (e.g. `/%zz`) showed a blank page. Both now render correctly.
 - Accessibility: screen readers and keyboard users can now use the site fully. The mobile menu
   button can be reached with the Tab key, the privacy checkbox and the Instagram, Facebook and
   WhatsApp icons have names, and the Impressum and Datenschutzerklärung have one main heading
   instead of one nested inside another. The look is unchanged.
 
 ### Changed
+- Server: the daily certificate check now covers www.asn-ulm.de too (Caddy holds a separate
+  certificate per name). A broken Caddyfile now fails the image build instead of taking the site
+  down after a deploy.
+
+## v2.1.0 (2026-12-27)
+
+### Changed
 - Server: Watchtower can send a push notification (ntfy) when it deploys a new release or a deploy
   fails, so a release is confirmed without logging in. A daily check on the server also warns
-  two weeks before the HTTPS certificate would expire, now for www.asn-ulm.de too (Caddy holds a
-  separate certificate per name). A broken Caddyfile now fails the image build instead of taking the
-  site down after a deploy.
+  two weeks before the HTTPS certificate would expire.
 - Security headers (step 2 of 2): the strict Content-Security-Policy is now enforced and the old
   permissive one is gone, so the browser only runs scripts from the site itself and Cloudflare Web
   Analytics. HSTS now lasts one year (still without subdomains, which carry mail).
 - Privacy policy: a short section on Cloudflare Web Analytics (page views and load times, no cookies),
   which the site keeps using.
+
+## v2.0.1 (2026-12-26)
+
+### Changed
 - Impressum: the VAT ID (Umsatzsteuer-Identifikationsnummer DE432998926), which § 5 DDG requires
   because the business has one.
+
+## v2.0.0 (2026-12-26)
+
+The first release built and deployed by CI, after the move from Create React App to Vite.
+
+### Fixed
+- Contact form: the "Nachricht wurde gesendet" message now appears only after the message was
+  actually sent. If sending fails, visitors see an error with the phone number and email address,
+  and their text stays in the form. Before, failures were silent and inquiries could be lost.
+- Pages opened with a trailing slash (e.g. `/kontakt/`) showed no header or footer, and a malformed
+  URL (e.g. `/%zz`) showed a blank page. Both now render correctly.
+
+### Changed
 - Footer: "© 2026 ASN Gebäudemanagement." instead of "©Copyright 2026 …" (© already means
   copyright; the year still updates itself).
 - Privacy policy layout: headings no longer break in the middle of a word, text is hyphenated and
