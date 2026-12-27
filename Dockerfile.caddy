@@ -40,6 +40,11 @@ COPY --from=builder /app/build /srv
 
 # Copy Caddyfile configuration
 COPY Caddyfile /etc/caddy/Caddyfile
+# Fail the build, not the deploy, on a broken Caddyfile. Dummy values (the token only needs the
+# right format, no network used); rm drops the root-owned logs that validate creates.
+RUN ACME_EMAIL=ci@example.invalid CLOUDFLARE_API_TOKEN=0000000000000000000000000000000000000000 \
+    caddy validate --config /etc/caddy/Caddyfile --adapter caddyfile \
+    && rm -rf /data /config
 
 # Create Caddy user and set permissions
 RUN addgroup -S caddy && adduser -S -G caddy caddy \

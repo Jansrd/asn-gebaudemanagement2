@@ -46,7 +46,7 @@ export default function HomeContact() {
         .finally(() => setSending(false));
     } else {
       alert(
-        "Akzeptieren Sie die Nutzungsbedingungen und versuchen Sie es erneut."
+        "Akzeptieren Sie die Datenschutzerklärung und versuchen Sie es erneut."
       );
     }
   };

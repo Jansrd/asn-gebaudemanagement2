@@ -131,6 +131,10 @@ has '^Priority: 5'
 has '^Tags: warning'
 has '^Title: asn-ulm.de: certificate expires in [45] days'
 
+CERT_NAME=www.asn-ulm.de check config "$expiring"
+pushes 1
+has '^Title: www.asn-ulm.de: certificate expires in [45] days'
+
 check config "$expired"
 [ "$status" -eq 1 ] || die "expired: exit $status"
 pushes 1

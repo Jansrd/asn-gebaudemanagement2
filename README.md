@@ -261,7 +261,8 @@ The `Caddyfile` handles:
 - **Automatic issuance** on first run
 - **Automatic renewal** 30 days before expiry
 - **Stored in Docker volume** (`caddy_data`)
-- **Expiry warning**: `scripts/cert-check.sh` runs daily by cron on the server and pushes to ntfy
+- **Expiry warning**: `scripts/cert-check.sh` runs daily by cron on the server, once per name (`asn-ulm.de`,
+  `www.asn-ulm.de`; Caddy holds a certificate for each), and pushes to ntfy
   if fewer than 14 days are left or the certificate can't be read; a monthly `--ok` push shows the
   check is alive. Setup: the script's header and `docs/manual-tests.md`. It has to run on the
   server: from outside, only Cloudflare's certificate is visible.
