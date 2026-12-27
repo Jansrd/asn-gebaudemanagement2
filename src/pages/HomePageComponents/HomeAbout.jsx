@@ -6,6 +6,7 @@ export default function HomeAbout() {
     <div className="home-about">
       <div className="home-about-left">
         <Title
+          as="h2"
           title="Warum wir?"
           subtitle="Entdecken Sie, was uns zu Ihrem idealen Partner macht."
         />

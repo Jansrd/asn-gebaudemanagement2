@@ -596,11 +596,11 @@
     height: 170px;
   }
 
-  #title h1 {
+  div.title .section-title {
     font-size: 30px;
   }
 
-  #title p {
+  div.title .section-subtitle {
     font-size: 16px;
   }
   #home-content-start {
@@ -865,11 +865,11 @@
     height: 140px;
   }
 
-  #title h1 {
+  div.title .section-title {
     font-size: 30px;
   }
 
-  #title p {
+  div.title .section-subtitle {
     font-size: 16px;
   }
   #home-content-start {

@@ -55,6 +55,7 @@ export default function HomeContact() {
     <div className="home-contact">
       <div className="home-contact-top">
         <Title
+          as="h2"
           title="Kontaktieren Sie uns"
           subtitle="Kontaktieren Sie uns und wir werden uns bald bei Ihnen melden."
         />

@@ -8,6 +8,7 @@ const Home = () => {
   return (
     <div className="home">
       <div className="home-content" id="home-content">
+        <h1 className="visually-hidden">ASN Gebäudemanagement</h1>
         <HomeStart />
         <HomeService />
         <HomeAbout />

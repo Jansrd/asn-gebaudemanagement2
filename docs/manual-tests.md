@@ -274,3 +274,11 @@ these need a real device.
       "Menü öffnen, Taste, reduziert" (or similar), the icons read "ASN auf Instagram" etc., the contact
       form checkbox reads "Ich habe die Datenschutzerklärung zur Kenntnis genommen".
 - [ ] Impressum and Datenschutzerklärung: the title looks and sits as before.
+
+## Home page headings (branch fix/home-headings) — after the release that ships it
+Compared in a headless browser against a build of `main` (2026-12-27): 6 pages at 10 widths from
+320 to 1900px, identical titles, hero and page size.
+- [ ] Phone and desktop: the home page looks as before (no stray "ASN Gebäudemanagement" text at the
+      top, no extra space above the hero).
+- [ ] With a screen reader's heading list (VoiceOver rotor): the home page has one level-1 heading,
+      "ASN Gebäudemanagement", and the sections are level 2.
