@@ -10,6 +10,7 @@
 #
 # Cron (crontab -e as webadmin):
 #   0 7 * * * /home/webadmin/automated-website/asn-gebaudemanagement2/scripts/cert-check.sh 2>&1 | logger -t asn-cert-check
+#   0 7 * * * CERT_NAME=www.asn-ulm.de /home/webadmin/automated-website/asn-gebaudemanagement2/scripts/cert-check.sh 2>&1 | logger -t asn-cert-check
 #   30 7 1 * * /home/webadmin/automated-website/asn-gebaudemanagement2/scripts/cert-check.sh --ok 2>&1 | logger -t asn-cert-check
 
 case $#:${1:-} in
