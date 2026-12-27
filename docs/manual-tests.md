@@ -284,8 +284,8 @@ Compared in a headless browser against a build of `main` (2026-12-27): 6 pages a
       "ASN Gebäudemanagement", and the sections are level 2.
 
 ## Access log retention (branch fix/access-log-retention) — on the server, after the release
-- [ ] Right after the deploy: delete the old log so months of IPs go at once:
-      `docker exec asn-web sh -c 'rm -f /data/access.log; ls -la /data'`. Delete any
+- [ ] Right after the deploy: empty the old log so months of IPs go at once (empty, not delete: Caddy
+      keeps the file open): `docker exec asn-web sh -c ': > /data/access.log; ls -la /data'`. Delete any
       `/data/access-*.log.gz` whose name doesn't end in `-size.log.gz` or `-time.log.gz` (older Caddy
       naming, never deleted automatically).
 - [ ] The day after: `docker exec asn-web ls -la /data` shows an `access-<date>T00-00-00…-time.log.gz`.
