@@ -169,8 +169,10 @@ In the browser at `/datenschutzerklärung`, desktop and phone width:
       `docker compose -f docker-compose.rollback.yaml up -d --no-build web`. It starts the old image
       with the same certificate volumes. Fix forward with a new release, then switch again.
       Not needed on 2026-12-27; `asn-web:rollback` and `docker-compose.rollback.yaml` stay on the server.
-- [ ] Next release: Watchtower updates `web` within ~5 minutes and removes the old image
+- [x] Next release: Watchtower updates `web` within ~5 minutes and removes the old image
       (`docker logs asn-watchtower`; no Docker API version error).
+      Done 2026-12-27 with v2.1.0: publish run done 00:30:47 UTC, new headers live 00:33:14 UTC, no
+      manual step on the server.
 - [x] Dependabot accepts the config and lists the new ecosystems (Insights → Dependency graph →
       Dependabot).
       Done 2026-12-26: Dependabot runs for docker, docker_compose, github_actions and bun all succeeded
@@ -204,18 +206,23 @@ In the browser at `/datenschutzerklärung`, desktop and phone width:
 - [x] Before the release: the privacy policy mentions Cloudflare Web Analytics (or it is switched off).
       Done 2026-12-27 (#94): own subsection before "Links zu anderen Websites"; headless at
       320/375/1280px, no sideways scrolling.
-- [ ] `curl -sI https://asn-ulm.de/` shows exactly one `Content-Security-Policy` (with
+- [x] `curl -sI https://asn-ulm.de/` shows exactly one `Content-Security-Policy` (with
       `static.cloudflareinsights.com` in `script-src`), no `Content-Security-Policy-Report-Only`, and
       one `Strict-Transport-Security: max-age=31536000`.
-- [ ] Browser console open (desktop and phone): Home, Über uns, Dienstleistungen, Kontakt,
+      Done 2026-12-27 (v2.1.0): one CSP with the new value, no Report-Only, HSTS one year.
+- [x] Browser console open (desktop and phone): Home, Über uns, Dienstleistungen, Kontakt,
       Impressum, Datenschutzerklärung and a 404 page show no CSP errors; layout and images look
       right; where the beacon is injected, it loads and its request goes to `/cdn-cgi/rum` on
       asn-ulm.de. (Cloudflare may not inject it for EU visitors.)
+      2026-12-27, headless desktop (v2.1.0): no CSP errors, no broken images on all seven pages; the
+      beacon loads and reports to asn-ulm.de/cdn-cgi/rum. Phone console not checked.
 - [ ] Contact form still sends (EmailJS is now behind an enforced `connect-src`): only with one
       announced test enquiry if Slavisa agrees; otherwise watch for real enquiries arriving.
-- [ ] Watchtower deployed this release by itself within ~5 minutes (`docker logs asn-watchtower`).
-- [ ] Where Cloudflare injects the beacon: it leaves no cookies or storage entries (DevTools →
+- [x] Watchtower deployed this release by itself within ~5 minutes (`docker logs asn-watchtower`).
+      Done 2026-12-27 (v2.1.0), see the Deployment section.
+- [x] Where Cloudflare injects the beacon: it leaves no cookies or storage entries (DevTools →
       Application), as the privacy policy says.
+      Done 2026-12-27 (v2.1.0, headless): no cookies, localStorage or sessionStorage.
 
 ## Certificate expiry check (branch feat/cert-check) — on the server, after `git pull`
 Let's Encrypt stopped expiry emails on 2025-06-04; this is the only warning if a renewal fails.
@@ -232,11 +239,14 @@ Let's Encrypt stopped expiry emails on 2025-06-04; this is the only warning if a
 - [ ] On the 1st of the next month, the "certificate OK" push arrives (the check is alive).
 
 ## Watchtower notifications (branch feat/watchtower-ntfy) — on the server
-- [ ] `git pull`, then add `WATCHTOWER_NOTIFICATION_URL=ntfy://:tk_...@ntfy.sh/<topic>?title=asn-ulm.de+Watchtower&tags=whale`
+- [x] `git pull`, then add `WATCHTOWER_NOTIFICATION_URL=ntfy://:tk_...@ntfy.sh/<topic>?title=asn-ulm.de+Watchtower&tags=whale`
       to `.env` (token part only for a protected topic). Not right after publishing a release: recreating
       Watchtower in the middle of an update can leave `asn-web` stopped.
-- [ ] `docker compose up -d watchtower`; `docker ps` shows `asn-watchtower` up (not restarting) and
+      Done 2026-12-27.
+- [x] `docker compose up -d watchtower`; `docker ps` shows `asn-watchtower` up (not restarting) and
       `asn-web` healthy; `docker logs asn-watchtower` has no `fatal` line (a malformed URL stops
       Watchtower and with it every deploy). No push arrives at startup.
-- [ ] Next release: exactly one push "deployed asn-web: <old> → <new>" within ~5 minutes, nothing on
+      Done 2026-12-27: healthy, empty log (the startup lines are suppressed too), no push, URL set.
+- [x] Next release: exactly one push "deployed asn-web: <old> → <new>" within ~5 minutes, nothing on
       later polls.
+      Done 2026-12-27 with v2.1.0: one push "deployed asn-web: 127a51ce1244 → aa314832f29e".
