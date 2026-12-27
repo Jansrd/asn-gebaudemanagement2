@@ -5,3 +5,8 @@ build
 *.md
 .env*
 .DS_Store
+.claude
+.playwright-mcp
+.github
+docs
+scripts
