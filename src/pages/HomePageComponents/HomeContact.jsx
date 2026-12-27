@@ -115,9 +115,10 @@ export default function HomeContact() {
                   type="checkbox"
                   checked={checked}
                   onChange={() => setChecked(!checked)}
+                  aria-labelledby="privacy-consent"
                 />
                 <Link to="/datenschutzerklärung" target="_blank">
-                  <p>
+                  <p id="privacy-consent">
                     Ich habe die Datenschutzerklärung zur Kenntnis genommen.
                   </p>
                 </Link>
