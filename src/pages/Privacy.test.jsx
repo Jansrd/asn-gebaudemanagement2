@@ -52,3 +52,9 @@ test("describes Cloudflare Web Analytics between EmailJS and the links", () => {
     "Wir nutzen Cloudflare Web Analytics der Cloudflare, Inc., um die Nutzung unserer Website statistisch auszuwerten (z. B. Seitenaufrufe und Ladezeiten). Dazu wird beim Aufruf einer Seite ein Skript von static.cloudflareinsights.com geladen. Es werden keine Cookies gesetzt und keine Daten im Browser gespeichert. Nach Angaben von Cloudflare werden keine personenbezogenen Daten der Besucher für die Auswertung verwendet und keine Besucher website-übergreifend verfolgt. Rechtsgrundlage ist unser berechtigtes Interesse an einer technisch fehlerfreien und optimierten Website (Art. 6 Abs. 1 lit. f DSGVO).",
   );
 });
+
+test("has exactly one level 1 heading", () => {
+  render(<Privacy />);
+  const headings = screen.getAllByRole("heading", { level: 1 });
+  expect(headings.map((h) => h.textContent)).toEqual(["Datenschutzerklärung"]);
+});

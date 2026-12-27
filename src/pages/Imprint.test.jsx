@@ -11,3 +11,9 @@ test("shows the VAT ID with its label", () => {
   );
   expect(container.textContent).toContain("DE432998926");
 });
+
+test("has exactly one level 1 heading", () => {
+  render(<Imprint />);
+  const headings = screen.getAllByRole("heading", { level: 1 });
+  expect(headings.map((h) => h.textContent)).toEqual(["Impressum"]);
+});
