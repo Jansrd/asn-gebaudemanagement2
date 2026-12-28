@@ -237,6 +237,9 @@ Let's Encrypt stopped expiry emails on 2025-06-04; this is the only warning if a
 - [x] Both cron lines from the script's header are in `crontab -e` (as webadmin). Installed 2026-12-27
       (server on UTC: 07:00 UTC = 08:00 CET); the first-run check below is still open. After the next
       07:00 run: `journalctl -u cron` shows it ran; `journalctl -t asn-cert-check` shows no topic or token.
+      First run done 2026-12-28: `sudo journalctl -u cron --since today | grep -c cert-check` gives 2
+      (without sudo, webadmin sees no system messages and gets 0). No topic or token in the log:
+      `sudo journalctl -t asn-cert-check | grep -cFf <(sed -n 's/^NTFY_\(TOPIC\|TOKEN\)=//p' ~/.config/asn-cert-check.env)` gives 0.
 - [ ] On the 1st of the next month, the "certificate OK" push arrives (the check is alive).
 
 ## Audit fixes (branch fix/audit-delta)
@@ -284,14 +287,17 @@ Compared in a headless browser against a build of `main` (2026-12-27): 6 pages a
       "ASN Gebäudemanagement", and the sections are level 2.
 
 ## Access log retention (branch fix/access-log-retention) — on the server, after the release
-- [ ] Right after the deploy: empty the old log so months of IPs go at once (empty, not delete: Caddy
+- [x] Right after the deploy: empty the old log so months of IPs go at once (empty, not delete: Caddy
       keeps the file open): `docker exec asn-web sh -c ': > /data/access.log; ls -la /data'`. Delete any
       `/data/access-*.log.gz` whose name doesn't end in `-size.log.gz` or `-time.log.gz` (older Caddy
-      naming, never deleted automatically).
-- [ ] The day after: `docker exec asn-web ls -la /data` shows an `access-<date>T00-00-00…-time.log.gz`.
+      naming, never deleted automatically). Done 2026-12-27 (v2.1.2): emptied 03:24 UTC, old files deleted.
+- [x] The day after: `docker exec asn-web ls -la /data` shows an `access-<date>T00-00-00…-time.log.gz`.
+      Done 2026-12-28: `access-2026-12-28T00-00-00.024-time.log.gz`.
 - [ ] About 8 days after the deploy: no `access-*-time.log.gz` older than 5 days is left.
-- [ ] A day after the deploy: `docker exec asn-web sh -c 'grep -c "\"logger\":\"http.log.access\"" /data/caddy-internal.log'`
+- [x] A day after the deploy: `docker exec asn-web sh -c 'grep -c "\"logger\":\"http.log.access\"" /data/caddy-internal.log'`
       does not grow, and `grep -c tls /data/caddy-internal.log` still finds Caddy's own messages.
-- [ ] After all pending releases (user's choice): remove the old request entries from the internal log.
+      Count done 2026-12-28: 2870, same as right after the deploy; tls still found (71).
+- [x] After all pending releases (user's choice): remove the old request entries from the internal log.
       Empty the current file (`: > /data/caddy-internal.log`) and delete the rolled
       `caddy-internal-2026-*.log.gz` files (old naming, never deleted automatically).
+      Done 2026-12-28: 7 old files (8 Oct to 22 Dec) deleted, `caddy-internal.log` emptied.
