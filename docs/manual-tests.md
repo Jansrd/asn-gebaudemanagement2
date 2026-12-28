@@ -238,7 +238,8 @@ Let's Encrypt stopped expiry emails on 2025-06-04; this is the only warning if a
       (server on UTC: 07:00 UTC = 08:00 CET); the first-run check below is still open. After the next
       07:00 run: `journalctl -u cron` shows it ran; `journalctl -t asn-cert-check` shows no topic or token.
       First run done 2026-12-28: `sudo journalctl -u cron --since today | grep -c cert-check` gives 2
-      (without sudo, webadmin sees no system messages and gets 0). Topic/token check still open.
+      (without sudo, webadmin sees no system messages and gets 0). No topic or token in the log:
+      `sudo journalctl -t asn-cert-check | grep -cFf <(sed -n 's/^NTFY_\(TOPIC\|TOKEN\)=//p' ~/.config/asn-cert-check.env)` gives 0.
 - [ ] On the 1st of the next month, the "certificate OK" push arrives (the check is alive).
 
 ## Audit fixes (branch fix/audit-delta)
@@ -293,9 +294,9 @@ Compared in a headless browser against a build of `main` (2026-12-27): 6 pages a
 - [x] The day after: `docker exec asn-web ls -la /data` shows an `access-<date>T00-00-00…-time.log.gz`.
       Done 2026-12-28: `access-2026-12-28T00-00-00.024-time.log.gz`.
 - [ ] About 8 days after the deploy: no `access-*-time.log.gz` older than 5 days is left.
-- [ ] A day after the deploy: `docker exec asn-web sh -c 'grep -c "\"logger\":\"http.log.access\"" /data/caddy-internal.log'`
+- [x] A day after the deploy: `docker exec asn-web sh -c 'grep -c "\"logger\":\"http.log.access\"" /data/caddy-internal.log'`
       does not grow, and `grep -c tls /data/caddy-internal.log` still finds Caddy's own messages.
-      Count done 2026-12-28: 2870, same as right after the deploy. The tls check is still open.
+      Count done 2026-12-28: 2870, same as right after the deploy; tls still found (71).
 - [ ] After all pending releases (user's choice): remove the old request entries from the internal log.
       Empty the current file (`: > /data/caddy-internal.log`) and delete the rolled
       `caddy-internal-2026-*.log.gz` files (old naming, never deleted automatically).
