@@ -297,6 +297,7 @@ Compared in a headless browser against a build of `main` (2026-12-27): 6 pages a
 - [x] A day after the deploy: `docker exec asn-web sh -c 'grep -c "\"logger\":\"http.log.access\"" /data/caddy-internal.log'`
       does not grow, and `grep -c tls /data/caddy-internal.log` still finds Caddy's own messages.
       Count done 2026-12-28: 2870, same as right after the deploy; tls still found (71).
-- [ ] After all pending releases (user's choice): remove the old request entries from the internal log.
+- [x] After all pending releases (user's choice): remove the old request entries from the internal log.
       Empty the current file (`: > /data/caddy-internal.log`) and delete the rolled
       `caddy-internal-2026-*.log.gz` files (old naming, never deleted automatically).
+      Done 2026-12-28: 7 old files (8 Oct to 22 Dec) deleted, `caddy-internal.log` emptied.
